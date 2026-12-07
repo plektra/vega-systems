@@ -752,7 +752,7 @@ nykyisen rinnalle.
 - [x] Kuorikytkimen halkaisija: **Ø240 pultinkantoineen**; etäisyys 284 mm vaihteiston lähtölaipan ulkopinnasta [omistaja 2026-12-07]
 - [x] Kuorikytkimen pituus 320 mm [omistaja 2026-12-07]
 - [x] 284 mm on mitattu kuorikytkimen etupäähän [omistaja 2026-12-07]
-- [ ] sijoitus omistajan malliin pumpun laippalevyn suhteen
+- [ ] Kuorikytkimen (284–604 mm lähtölaipasta) sijoitus omistajan malliin pumpun laippalevyn ja kannakkeen suhteen
 - [ ] Veneellä kannakkeen paikkaa varten: kaukalon vasemman reunan etäisyys PTO-akselista sivusuunnassa ja pedin yläpinnan leveys sen vasemmalla puolella; pedin ainepaksuus ja ylettyykö pultteihin alta; vaihteiston vasemman kiinnitysjalan ja putkien paikka
 - [ ] Pumpun paino vaa'alla (kannakkeen laskelma olettaa 36 kg) ja painopisteen paikka laipasta, esim. tasapainottamalla pyöröraudan päällä
 - [ ] Pumpusta: keskitysolakkeen halkaisija työntömitalla. Koodin mukaan pitäisi olla **127,0 mm** (SAE C); 125,0 mm tarkoittaisi metristä M-laippaa. Samalla reikäneliö: 114,5 mm (SAE C) vai 113,1 mm (ISO)
