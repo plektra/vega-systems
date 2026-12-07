@@ -1,6 +1,6 @@
 # Vega — merivesilinjojen nykytila
 
-> **Tila:** Runko, aloitettu 2026-12-07. Merivesilinjoja suunnitellaan; täydennä tietojen
+> **Tila:** Runko, aloitettu ja päivitetty 2026-12-07. Mitat ovat ulkohalkaisijoita. Merivesilinjoja suunnitellaan; täydennä tietojen
 > karttuessa.
 
 Merivesipumppu ja piirin jäähdyttimet: ks. [vessel/README.md](../vessel/README.md).
@@ -9,14 +9,14 @@ Merivesipumppu ja piirin jäähdyttimet: ks. [vessel/README.md](../vessel/README
 
 | Kohde | Arvo | Lähde |
 |---|---|---|
-| Veden lähtö pakosarjalta | Letkulähtö **1"** | [omistaja 2026-12-07] |
-| Merivesipumpulta lähtevä putki | **44,5 mm** (ulko- vai sisähalkaisija **⚠ tarkista**). 44,5 mm = 1 3/4"; jos kyse on ulkohalkaisijasta, sille sopii 1 3/4":n (noin 45 mm) letku [arvio] | [omistaja 2026-12-07] |
+| Veden lähtö pakosarjalta | Letkulähtö **1"**, ulkohalkaisija; sille sopii 1":n (sisähalk. noin 25 mm) letku [arvio] | [omistaja 2026-12-07] |
+| Merivesipumpulta lähtevä putki | **44,5 mm** ulkohalkaisija (= 1 3/4"); sille sopii 1 3/4":n (sisähalk. noin 45 mm) letku [arvio] | [omistaja 2026-12-07] |
 
 ## 2. Avoimet kysymykset
 
-- [ ] Pakosarjan lähdön tyyppi: letkunippa (ulkohalkaisija) vai kierre (kierrekoko)
+- [x] Pakosarjan lähdön koko: 1" ulkohalkaisija [omistaja 2026-12-07]
 - [ ] Minne pakosarjalta lähtevä vesi johdetaan (märkäpakoon vai laidan läpi) ja letkun pituus
 - [ ] Veden reitti koneessa: kulkeeko vesi jälkijäähdyttimen (ahtimen puoli) kautta pakosarjalle
 - [ ] Letkutyyppi: merivesiletku ennen pakoon suihkutusta, märkäpakoletku (SAE J2006) sen jälkeen
 - [ ] Talvityhjennyksen kohta linjassa
-- [ ] Merivesipumpun putken 44,5 mm: ulko- vai sisähalkaisija
+- [x] Merivesipumpun putken 44,5 mm on ulkohalkaisija [omistaja 2026-12-07]
