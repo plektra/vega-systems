@@ -7,7 +7,7 @@
 > on siirretty arkistoon ([archive/p2-fxdc-ls-unloading](archive/p2-fxdc-ls-unloading.md)), samoin
 > F1-61-selvitys ([archive/p2-pump-options](archive/p2-pump-options.md)). Pumpun tiedot: selvitys
 > 2026-10-25, asennusmitat ja porttikoot Eatonin luettelosta 2026-10-28, keskitys Ø127 ja Eatonin
-> jalkakannake 2026-11-01. 2026-11-14: [kannakkeen paikka](#kannakkeen-paikka-kuorikytkin-ja-konepeti-2026-11-14): pumpun alle tuleva jalka ei mahdu potkuriakselin kuorikytkimen takia; selvitetään kiinnitystä vasemmalta konepetiin.
+> jalkakannake 2026-11-01. 2026-11-14: [kannakkeen paikka](#kannakkeen-paikka-kuorikytkin-ja-konepeti-2026-11-14): pumpun alle tuleva jalka ei mahdu potkuriakselin kuorikytkimen takia; selvitetään kiinnitystä vasemmalta konepetiin. 2026-12-07: kuorikytkin on Ø240, joten kannakkeen oikea alanurkka viistetään ([kuorikytkimen välys](#kannakkeen-paikka-kuorikytkin-ja-konepeti-2026-11-14)).
 > Pätevän henkilön pitää tarkistaa säätöarvot, LS-kytkentä, kannake ja ohjauslogiikka ennen
 > rakentamista.
 
@@ -201,16 +201,16 @@ pienemmäksi ja avarra se, tai pyydä leikkaajalta mittatarkka reikä **⚠ tark
 ### Kannakkeen paikka: kuorikytkin ja konepeti (2026-11-14)
 
 **Tilanne [omistaja 2026-11-14]:** potkuriakseli (Ø90) liittyy merivaihteen lähtöakseliin
-kuorikytkimellä (vähintään noin Ø160 **⚠ mittaa**) samassa kohdassa pituussuunnassa kuin pumppu.
+kuorikytkimellä (**Ø240** [omistaja 2026-12-07]; aiempi arvio oli vähintään noin Ø160) samassa kohdassa pituussuunnassa kuin pumppu.
 Omistajan FreeCAD-mallissa potkuriakselin keskiö on noin 203 mm sivussa ja 155 mm alempana kuin
 pumpun akseli, perästä katsottuna oikealla. Konepeti jatkuu pumpun kohdalle; sen yläpinta on noin
 240 mm PTO-akselin alapuolella, ja PTO:n alla pedissä on kaukalo vaihteiston öljypohjalle
 ([vessel](../../vessel/README.md)).
 
-**Seuraus [laskelma]:** pumpun alle tuleva jalka ja pukit eivät mahdu. Ø160-kytkimellä luonnoksen
+**Seuraus [laskelma]:** pumpun alle tuleva jalka ja pukit eivät mahdu. Jo Ø160-kytkimellä luonnoksen
 pohjalevyn reunaan jäisi noin 13 mm ja sivutukeen noin 8 mm, ja oikean puolen pukit osuisivat
-kytkimen kohdalle. Pumppu itse mahtuu: sen rungosta ja pulttikuvion ympärille rajatusta
-laippalevystä (x ≈ −85 mm) kytkimeen jää noin 55–58 mm.
+kytkimen kohdalle; Ø240-kytkimellä ne olisivat kytkimen sisällä. Pumppu itse mahtuu (ks. alla
+Kuorikytkimen välys).
 
 **Selvitettävä ratkaisu:** kannake tuetaan **perästä katsottuna pumpun vasemmalta puolelta**
 konepetiin, poispäin kytkimestä [omistajan ehdotus 2026-11-14]. Omistajan hahmotelman mukaan
@@ -251,12 +251,23 @@ suoraan kannakkeen vasemman sivulevyn alla** (sivulevy noin 105–115 mm akselis
   ja kannake noin 50 mm taaksepäin. Siksi **alustalevy noin 50 mm jalkaa pidemmäksi taaksepäin** ja
   letkuihin noin 50 mm joustoa. Yläripa ja vasemman sivulevyn jatke ohittavat PTO:n navan
   liu'utettaessa (ripa vähintään 85 mm akselista, sivulevy 105 mm; navan säde 75 mm).
-- **Kuorikytkimen välys [laskelma, 2026-11-15]:** pumpun ääriviivan (Eatonin mittakuva omistajan
-  mallissa) mukaan pumpun oikea alanurkka on noin 90 mm akselista kytkimen puolelle ja noin 70 mm
-  akselin alapuolella; pumpun ja Ø160-kytkimen väliin jää noin 61 mm. Pohjalevyn oikea reuna
-  rajataan noin 88 mm:iin akselista, jolloin kannakkeesta kytkimeen jää **noin 40 mm (Ø160) tai
-  noin 20 mm (Ø200)**. Omistajan arvion mukaan kytkin on alle Ø200 [omistaja 2026-11-15];
-  halkaisija pultinkantoineen **⚠ mittaa**.
+- **Kuorikytkimen välys [laskelma, päivitetty 2026-12-07]:** kytkin on **Ø240** [omistaja 2026-12-07],
+  eli säde 120 mm (aiemmin laskettu Ø160:lle ja Ø200:lle). Kytkimen keskiö on noin 203 mm sivussa ja
+  155 mm alempana kuin pumpun akseli. Pumpun ääriviivan (Eatonin mittakuva omistajan mallissa) mukaan
+  pumpun oikea alanurkka on noin 90 mm akselista kytkimen puolelle ja noin 70 mm akselin alapuolella;
+  **pumpun ja kytkimen väliin jää noin 21 mm** (Ø160:lla 61 mm). Pumppu mahtuu, koska kone ja
+  vaihteisto ovat jäykästi runkoon kiinni eivätkä liiku kannakkeeseen nähden ([vessel](../../vessel/README.md#voimansiirto)).
+  **Kannakkeen oikea alanurkka sen sijaan osuu kytkimeen:** pohjalevyn kulma (noin 88 mm sivussa ja
+  noin 121 mm akselin alapuolella) jäisi noin 0 mm:n päähän ja laippalevyn alakulma (±95 mm) noin
+  3 mm kytkimen sisään. **Korjaus: kannakkeen oikea alanurkka viistetään** laippalevystä ja
+  pohjalevystä 45°:n linjalla, joka kulkee noin pisteiden (88, −72) ja (39, −121) kautta (mm, x
+  akselista kytkimen puolelle, y alaspäin negatiivinen). Silloin kannakkeesta kytkimeen jää noin
+  **20 mm**, saman verran kuin pumpusta. Viiste jää noin 32 mm:n päähän lähimmän pulttireiän
+  keskiöstä (aluslaatan reunasta noin 20 mm) eikä ulotu Ø127-keskitysreikään (noin 50 mm). Pohjalevyn
+  kantava osa jää vasemmalle tuelle päin, joten keikkumisen voimapari kulkee edelleen pohjalevyn
+  ja ylärivan kautta. Viiste koskee koko sitä pituutta, jolla kannake on kytkimen kohdalla; kytkimen
+  pituus ja paikka **⚠ mittaa**. Jos mitta 240 mm ei sisällä pultinkantoja, välys pienenee niiden
+  korkeuden verran **⚠ tarkista**. Pyörivän kytkimen ympärille tarvitaan suojus.
 - **Ylärivan ja HRC 150:n väli:** kytkimen säde on 75 mm ja laippalevyn yläreuna noin 95 mm akselin
   yläpuolella, joten yläripa jää noin 10 mm kytkimen yläpuolelle. Korota laippalevyä noin 15 mm
   (väli noin 25 mm). Yläripaa voi käyttää kytkimen suojakotelon kiinnitykseen.
@@ -735,7 +746,8 @@ nykyisen rinnalle.
 - [ ] Danfoss (Vickers): saako PVH57-mobiilia pyörittää yli 2400 rpm pienemmällä iskulla; valmiustilan häviöteho; kotelon suurin paine
 - [x] PVH57:n asennusmitat: laippa, imu 2", lähtö 1", vuoto 3/4-16 UNF, LS 9/16-18 UNF [Eatonin luettelo V-PUPI-TM008-E1 s. 20–22, 2026-10-28]. M-2206-S on osaluettelo eikä sisällä mittoja.
 - [ ] Pumpusta (pumppu nyt omistajilla 2026-11-01): kumpi pääportti on imu (2" = reikäväli 77,8 × 42,9 mm, 1" = 52,4 × 26,2 mm), onko ylempi vuotoportti avattu, paino
-- [ ] Veneellä kannakkeen paikkaa varten: kuorikytkimen halkaisija pultinkantoineen, pituus ja etäisyys vaihteiston takapinnasta; kaukalon vasemman reunan etäisyys PTO-akselista sivusuunnassa ja pedin yläpinnan leveys sen vasemmalla puolella; pedin ainepaksuus ja ylettyykö pultteihin alta; vaihteiston vasemman kiinnitysjalan ja putkien paikka
+- [x] Kuorikytkimen halkaisija: **Ø240** [omistaja 2026-12-07]; sisältääkö se pultinkannat **⚠ tarkista**
+- [ ] Veneellä kannakkeen paikkaa varten: kuorikytkimen pituus ja etäisyys vaihteiston takapinnasta; kaukalon vasemman reunan etäisyys PTO-akselista sivusuunnassa ja pedin yläpinnan leveys sen vasemmalla puolella; pedin ainepaksuus ja ylettyykö pultteihin alta; vaihteiston vasemman kiinnitysjalan ja putkien paikka
 - [ ] Pumpun paino vaa'alla (kannakkeen laskelma olettaa 36 kg) ja painopisteen paikka laipasta, esim. tasapainottamalla pyöröraudan päällä
 - [ ] Pumpusta: keskitysolakkeen halkaisija työntömitalla. Koodin mukaan pitäisi olla **127,0 mm** (SAE C); 125,0 mm tarkoittaisi metristä M-laippaa. Samalla reikäneliö: 114,5 mm (SAE C) vai 113,1 mm (ISO)
 - [ ] Pumpun kilvestä sarjanumero ja akselin mitat (halkaisija 1 1/4", kiilaura) kytkimen holkkien tilausta varten
