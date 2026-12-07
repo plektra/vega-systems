@@ -26,9 +26,12 @@ Merivesipumppu ja piirin jäähdyttimet: ks. [vessel/README.md](../vessel/README
 |---|---|---|
 | Kupariputket | Ulkohalkaisija **54 mm** (kupariputken vakiokoko; ulkohalkaisija oletettu, **⚠ tarkista**). Määrä, pituudet ja seinämävahvuus **⚠ ei tiedossa** | [omistaja 2026-12-07] |
 
+| Supistusletku (silikoni, sininen) ID 45/54 | Sisähalkaisijat 45 mm ja 54 mm: liittää 44–44,5 mm:n putket/päädyt 54 mm:n kupariputkeen. **Tarvitaan 3 kpl.** Kuva: [img/reducer-hose-45-54.jpg](img/reducer-hose-45-54.jpg) | [omistaja 2026-12-07] |
+
 Huomioita [arvio]:
 - 54 mm on hieman yli 2" (50,8 mm). Jos kupariputkea käytetään tulolinjassa, letkuliitoksiin tarvitaan
-  noin 54–55 mm:n sisähalkaisijan letku tai supistus 2":iin.
+  noin 54–55 mm:n sisähalkaisijan letku tai supistus 2":iin. 45/54-supistusletku hoitaa
+  liitoksen 44–44,5 mm:n osista kupariputkeen.
 - Kupari kestää merivettä, mutta sitä ei pidä yhdistää suoraan ruostumattomaan teräkseen tai
   alumiiniin (galvaaninen korroosio). Pronssi- ja messinkiosat sopivat kuparin kanssa paremmin.
 
@@ -39,6 +42,7 @@ Huomioita [arvio]:
 - [ ] Veden reitti koneessa: kulkeeko vesi jälkijäähdyttimen (ahtimen puoli) kautta pakosarjalle
 - [ ] Letkutyyppi: merivesiletku ennen pakoon suihkutusta, märkäpakoletku (SAE J2006) sen jälkeen
 - [ ] Talvityhjennyksen kohta linjassa
+- [ ] Hanki 3 kpl 45/54-supistusletkuja ja niihin kiristimet (2 kpl kumpaankin päähän, A4)
 - [ ] Kupariputkien (54 mm) määrä ja käyttökohde: pakosarjan lähtö liitetään niihin; mikä linja kupariputki on ja minne se johtaa
 - [ ] Pakosarjan lähdön liitos kupariputkeen: T-haara (tarkista tulkinta) ja sen toteutus
 - [ ] Meriveden tulolinjan 2": ulko- vai sisähalkaisija
