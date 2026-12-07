@@ -1,6 +1,6 @@
 # Vega — merivesilinjojen nykytila
 
-> **Tila:** Runko, aloitettu ja päivitetty 2026-12-07. Mitat ovat ulkohalkaisijoita. Merivesilinjoja suunnitellaan; täydennä tietojen
+> **Tila:** Runko, aloitettu 2026-12-07, päivitetty 2026-12-07. Mitat ovat ulkohalkaisijoita. Merivesilinjoja suunnitellaan; täydennä tietojen
 > karttuessa.
 
 Merivesipumppu ja piirin jäähdyttimet: ks. [vessel/README.md](../vessel/README.md).
@@ -18,7 +18,7 @@ Merivesipumppu ja piirin jäähdyttimet: ks. [vessel/README.md](../vessel/README
 
 | Liitos | Suunnitelma | Lähde |
 |---|---|---|
-| Merivesiläpivienti → tulolinja 2" | Läpivientiin tarvitaan **letkuyhde 2":n letkulle** (kirjattu sanelusta "Merviasi läpivientiin"; tulkittu meriveden tulon läpivienniksi, **⚠ tarkista**). Läpiviennin/venttiilin kierre **⚠ ei tiedossa**. Materiaaliksi pronssi tai DZR-messinki (ei tavallista messinkiä, joka sinkkikatoaa meressä) [arvio] | [omistaja 2026-12-07] |
+| Merivesiläpivienti → tulolinja 2" | Läpivientiin tarvitaan **letkuyhde 2":n letkulle** (kirjattu sanelusta "Merviasi läpivientiin"; tulkittu meriveden tulon läpivienniksi, **⚠ tarkista**). Läpiviennin kierre **2" NPT** [omistaja 2026-12-07]. NPT on amerikkalainen kartiokierre: eurooppalaiset veneosat ovat yleensä BSP-kierteisiä (2": 11 kierrettä/tuuma, NPT 11,5), eivätkä ne tiivisty keskenään, joten letkuyhteen pitää olla nimenomaan 2" NPT -ulkokierteinen [arvio]. Materiaaliksi pronssi tai DZR-messinki (ei tavallista messinkiä, joka sinkkikatoaa meressä) [arvio] | [omistaja 2026-12-07] |
 | Pakosarjan lähtö (1") → kupariputki 54 mm | Pakosarjalta tuleva linja liitetään **T-haaralla** 54 mm:n kupariputkeen (kirjattu sanelusta "THR:llä"; tulkittu T-haaraksi, **⚠ tarkista**). Tarvitaan supistava T (54 mm × 1") tai kupariputkeen juotettava/hitsattava 1":n haara [arvio] | [omistaja 2026-12-07] |
 
 ## 2. Veneellä olevat osat
@@ -43,7 +43,8 @@ Huomioita [arvio]:
 - [ ] Veden reitti koneessa: kulkeeko vesi jälkijäähdyttimen (ahtimen puoli) kautta pakosarjalle
 - [ ] Letkutyyppi: merivesiletku ennen pakoon suihkutusta, märkäpakoletku (SAE J2006) sen jälkeen
 - [ ] Talvityhjennyksen kohta linjassa
-- [ ] Hanki letkuyhde (2" letkulle) merivesiläpivientiin: selvitä läpiviennin/venttiilin kierrekoko
+- [x] Läpiviennin kierrekoko: 2" NPT [omistaja 2026-12-07]
+- [ ] Hanki letkuyhde merivesiläpivientiin: 2" NPT -ulkokierre × 2":n letku, pronssi tai DZR-messinki (ei BSP-kierteistä)
 - [ ] Hanki 4 kpl 90° kupariputken käyriä "2 tuuman" kupariputkeen [omistaja 2026-12-07]. Veneen kupariputket ovat 54 mm, joten käyrien pitää olla 54 mm:n kupariputkelle (juotettava tai puristettava), ei 2" (50,8 mm) [arvio]; **⚠ tarkista**, että tarkoitetaan 54 mm:n putkea
 - [ ] Hanki 3 kpl 45/54-supistusletkuja ja niihin kiristimet (2 kpl kumpaankin päähän, A4)
 - [ ] Kupariputkien (54 mm) määrä ja käyttökohde: pakosarjan lähtö liitetään niihin; mikä linja kupariputki on ja minne se johtaa
