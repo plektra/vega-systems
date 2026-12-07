@@ -221,6 +221,24 @@ tiivistelmästä, **⚠ tarkista** ennen tilausta):
 | EC-sarjan makean veden päätykansi (valurauta) | EC003-1040CI | noin 54–64 £ | samat |
 | Päätykansi EC80/EC100/EC120 (moottori- ja vaihteistojäähdyttimet) | EC2-786AL | **⚠ ei tiedossa** | [Bowman, Engine & Transmission Oil Coolers](https://ej-bowman.com/wp-content/uploads/2025/01/Engine-Transmission-Oil-Coolers-English-6.pdf) |
 
+**Kokonaan uusi jäähdytin, hakutulokset 2026-12-07** (hakukoneen tiivistelmä, **⚠ tarkista**):
+
+| Malli | Tiedot | Hinta | Lähde |
+|---|---|---|---|
+| Bowman EC120-3875-3BR (merivesi, pronssikannet, **3-vetoinen**) | 12 kW, öljy 60 l/min, 3/4" BSP | **293–315 £** (Lancing Marine) | [Lancing Marine price book](https://lancingmarine.com/price-book/page-26/), [s. 28](https://www.lancingmarine.com/price-book/page-28) |
+| Bowman EC120-3875-3 | sama, listahinta | 507,65 £ (kauppiaan listahinta) | [Flowtech](https://punchout.flowtech.co.uk/category/section-1-hydraulics/bowman-hydraulic-oil-coolers/water-coolers-bowman/complete-sea-water-ec-38-series) |
+
+Huomio [arvio]: **uusi kokonainen EC120 pronssikansin maksaa suunnilleen saman kuin kaksi uutta
+päätykantta EC100:aan.** 3-vetoinen ei kuitenkaan sovi sarjakytkentään (päätös 2026-12-07), koska
+koko pumpun tuotto (75–190 l/min) ylittää sen merivesirajan. Lancing Marinelta kannattaa kysyä
+**1-vetoisen pronssikantisen EC100:n tai EC120:n** hinta. Teho ei vaadi EC120:tä: lämpökuorma on
+noin 3–6 kW, ja EC100 riittää.
+
+**Halvat kiinalaiset putkilämmönvaihtimet** [arvio]: putket ovat yleensä kuparia tai messinkiä
+(ei 90/10-kupronikkelia), kannet alumiinia tai valurautaa, eikä merivesikestävyydestä tai
+paineluokasta ole luotettavaa tietoa. Koska koneen jäähdytysvesi kulkee sarjakytkennässä
+jäähdyttimen läpi, vuoto tai tukkeutuminen vaikuttaa koneeseen. Siksi niitä ei suositella tähän.
+
 Kysyttäessä kerrotaan tyyppikilven koodi **3249-2 (7/88)**, runko EC100 ja että tarvitaan
 1-vetoiset merivesikannet (pronssi), joiden vesiliitäntä on mahdollisimman suuri. Tori.fi:ssä ei 2026-12-07 ollut EC100:aan sopivia
 kansia.
@@ -444,6 +462,7 @@ koneella ei suositella, koska kone jää silloin ilman jäähdytystä.
 - [ ] Koodin 3249 merkitys (Bowman / Lancing Marine)
 - [x] Vetojen määrä: **1-vetoinen**, kansissa ei väliseiniä [omistaja 2026-12-07]
 - [x] Päätykansien materiaali: **valurauta**, syöpyneet [omistaja 2026-12-07]
+- [ ] Lancing Marinelta: 1-vetoisen pronssikantisen EC100:n/EC120:n hinta (vertailu uusiin kansiin)
 - [ ] Uudet päätykannet: sopiiko EC003-1040NB (tai muu pronssinen merivesikansi) koodin 3249-2 runkoon, onko 3-vetoista versiota ja hinta; vai kunnostetaanko nykyiset (vaihtoehdot A–C)
 - [ ] Nykyisten kansien seinämänvahvuus ruosteen poiston jälkeen
 - [ ] Tukkeutuneiden putkien määrä ja aukeavatko ne puhdistamalla (muuten tulppaus)
