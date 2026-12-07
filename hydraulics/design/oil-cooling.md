@@ -198,7 +198,7 @@ väliseinää [omistaja 2026-12-07].*
 Vaihtoehto C (sarjakytkentä) on päätetty 2026-12-07. Kansien materiaali on silti valittava A:n ja
 B:n välillä. Jäähdytin pysyy 1-vetoisena [omistaja 2026-12-07].
 
-| | A: uudet pronssiset 1-vetoiset merivesikannet | B: nykyiset kannet kunnostettuina | C: 1-vetoinen sarjaan päämerivesilinjaan ✅ päätetty 2026-12-07 |
+| | A: uudet pronssiset 1-vetoiset merivesikannet | B: nykyiset kannet kunnostettuina ❌ hylätty 2026-12-07 (kannet romutetaan) | C: 1-vetoinen sarjaan päämerivesilinjaan ✅ päätetty 2026-12-07 |
 |---|---|---|---|
 | Mitä tehdään | tilataan Bowmanin pronssiset merivesikannet | ruoste pois, seinämä tarkistetaan, sisäpinta epoksoidaan | koko merivesi jäähdyttimen läpi (ei rinnakkaishaaraa) |
 | Hinta | noin 157–212 £ / kansi (hakutuloksen tiivistelmä, **⚠ tarkista**; tarvitaan 2) | maali ja tarvikkeet | ei kansikustannusta, mutta korroosio-ongelma jää |
@@ -207,9 +207,9 @@ B:n välillä. Jäähdytin pysyy 1-vetoisena [omistaja 2026-12-07].
 
 **Suositus [arvio]:** C:n kanssa A, jos Bowman tai jälleenmyyjä vahvistaa, että pronssiset
 1-vetoiset merivesikannet sopivat tähän runkoon. Sarjakytkennässä kansien kunto on entistä
-tärkeämpi, koska vuotava tai tukkeutuva jäähdytin vaikuttaa koneen jäähdytykseen. Jos hinta on liian
-suuri, B ensimmäiseksi kaudeksi, kansien tarkistus kauden jälkeen ja öljyn lämpötilan seuranta
-(lämpötila-anturi on jo päätetty).
+tärkeämpi, koska vuotava tai tukkeutuva jäähdytin vaikuttaa koneen jäähdytykseen.
+**Päätetty 2026-12-07: nykyiset valurautakannet romutetaan** (B hylätty), joten tarvitaan uudet
+pronssiset 1-vetoiset kannet tai kokonaan uusi 1-vetoinen pronssikantinen jäähdytin.
 
 **Uudet päätykannet, hakutulokset 2026-12-07** (sivuja ei saatu auki; tiedot hakukoneen
 tiivistelmästä, **⚠ tarkista** ennen tilausta):
@@ -376,9 +376,10 @@ Seuraukset ja tarkistettavat asiat [arvio]:
   on jo nyt lähes tukossa) tai vesipuolen liitäntä on ahdas, koko koneen merivesivirtaus pienenee.
   Siksi putket puhdistetaan ennen asennusta ja jäähdytin tarkistetaan kausittain. **Koneen
   jäähdytys on turvallisuuskriittinen**: pätevän henkilön kannattaa tarkistaa kytkentä.
-- **Vesipuolen liitäntäkoko:** luettelon 3/4" BSP koskee 3-vetoista versiota. Nykyisten
-  1-vetoisten kansien keskiaukon koko on **⚠ ei tiedossa**; se mitataan. Jos aukko on selvästi
-  pienempi kuin päälinjan letku (45 mm), virtaus kuristuu ja painehäviö kasvaa.
+- **Vesipuolen liitäntäkoko:** luettelon 3/4" BSP koskee 3-vetoista versiota. Nykyiset kannet
+  romutetaan (päätös 2026-12-07), joten ratkaiseva on **uusien 1-vetoisten kansien** vesiyhteen
+  koko, **⚠ ei tiedossa**; se kysytään ennen tilausta. Jos yhde on selvästi pienempi kuin päälinjan
+  letku (45 mm; merivaihteen jäähdyttimen yhteet ovat 44 mm), virtaus kuristuu ja painehäviö kasvaa.
 - **Painehäviö** 1-vetoisessa täydellä virtauksella on **⚠ ei tiedossa** (luettelossa vain
   3-vetoisen arvot 0,05–0,19 bar). Se lisää merivesipumpun vastapainetta.
 - **Paikka sarjassa:** hydrauliikan lämpö (enintään noin 8 kW) nostaa meriveden lämpötilaa vain
@@ -453,15 +454,15 @@ koneella ei suositella, koska kone jää silloin ilman jäähdytystä.
 - [x] Vetojen määrä: **1-vetoinen**, kansissa ei väliseiniä [omistaja 2026-12-07]
 - [x] Päätykansien materiaali: **valurauta**, syöpyneet [omistaja 2026-12-07]
 - [ ] Lancing Marinelta: uuden 1-vetoisen pronssikantisen EC100:n hinta (vertailu uusiin kansiin)
-- [ ] Uudet päätykannet: sopiiko EC003-1040NB (tai muu pronssinen 1-vetoinen merivesikansi) koodin 3249-2 runkoon ja hinta; vai kunnostetaanko nykyiset (vaihtoehdot A–C)
-- [ ] Nykyisten kansien seinämänvahvuus ruosteen poiston jälkeen
+- [ ] Uudet päätykannet: sopiiko EC003-1040NB (tai muu pronssinen 1-vetoinen merivesikansi) koodin 3249-2 runkoon, vesiyhteen koko ja hinta (nykyiset romutetaan, päätös 2026-12-07)
+- [x] ~~Nykyisten kansien seinämänvahvuus~~: kannet romutetaan (päätös 2026-12-07)
 - [ ] Tukkeutuneiden putkien määrä ja aukeavatko ne puhdistamalla (muuten tulppaus)
 - [x] Koneen merivesipumpun tuotto: noin 70 l/min 650 rpm:llä [omistaja 2026-10-22]
 - [x] 650 rpm on koneen kierrosluku; pumppu on koneen etupään voimanulosotossa kiinteällä välityksellä
 - [ ] Vahvista merivesipumpun tuotto (verkkohaun arvo ~70 l/min 650 rpm) ja välityssuhde
 - [x] Merivaihteen (Advance 300) jäähdyttimen vaatima merivesivirtaus: vähintään 3 t/h (50 l/min) [manuaali Advance 300, s. 36]
 - [x] ~~Rinnakkaishaaran virtauksenrajoitus~~: rinnakkaishaaraa ei tehdä, jäähdytin sarjaan päälinjaan (päätös 2026-12-07)
-- [ ] Nykyisten päätykansien vesiliitännän koko (keskiaukko) ja mihin letkukokoon se sopii päälinjan 44–54 mm:n putkistossa
+- [ ] Uusien päätykansien vesiyhteen koko ja mihin letkukokoon se sopii päälinjan 44–54 mm:n putkistossa (nykyiset romutetaan)
 - [ ] Jäähdyttimen vesipuolen painehäviö koko pumpun virralla (75–190 l/min); ettei koneen jäähdytys heikkene
 - [ ] Jäähdyttimen paikka sarjassa (ennen merivaihteen jäähdytintä vai sen jälkeen)
 - [ ] Merivesipumpun todellinen tuotto 1800 rpm:llä (ylittääkö 1-vetoisen rajan 170 l/min)
