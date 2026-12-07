@@ -44,6 +44,7 @@ Huomioita [arvio]:
 - [ ] Letkutyyppi: merivesiletku ennen pakoon suihkutusta, märkäpakoletku (SAE J2006) sen jälkeen
 - [ ] Talvityhjennyksen kohta linjassa
 - [ ] Hanki letkuyhde (2" letkulle) merivesiläpivientiin: selvitä läpiviennin/venttiilin kierrekoko
+- [ ] Hanki 4 kpl 90° kupariputken käyriä "2 tuuman" kupariputkeen [omistaja 2026-12-07]. Veneen kupariputket ovat 54 mm, joten käyrien pitää olla 54 mm:n kupariputkelle (juotettava tai puristettava), ei 2" (50,8 mm) [arvio]; **⚠ tarkista**, että tarkoitetaan 54 mm:n putkea
 - [ ] Hanki 3 kpl 45/54-supistusletkuja ja niihin kiristimet (2 kpl kumpaankin päähän, A4)
 - [ ] Kupariputkien (54 mm) määrä ja käyttökohde: pakosarjan lähtö liitetään niihin; mikä linja kupariputki on ja minne se johtaa
 - [ ] Pakosarjan lähdön liitos kupariputkeen: T-haara (tarkista tulkinta) ja sen toteutus
