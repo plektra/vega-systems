@@ -11,6 +11,7 @@ Merivesipumppu ja piirin jäähdyttimet: ks. [vessel/README.md](../vessel/README
 |---|---|---|
 | Meriveden tulolinja (pohjaventtiililtä pumpulle) | **2"** (ulkohalkaisija oletettavasti kuten muissa mitoissa, **⚠ tarkista**). Tulolinja on pumpun lähtöputkea (44,5 mm) suurempi, mikä on imupuolella tavallista [arvio] | [omistaja 2026-12-07] |
 | Merivaihteen (Advance 300) öljynjäähdyttimen merivesipäädyt | **44 mm** ulkohalkaisija. Lähes sama kuin pumpun lähtöputki (44,5 mm), joten molempiin sopii sama 1 3/4":n (noin 45 mm) letku [arvio] | [omistaja 2026-12-07] |
+| Merivaihteen öljynjäähdytin | Valmistajan vakiojäähdytin **Q08—02—00A** (kiinaksi "yrityksen yleinen jäähdytin"), vaihteiston sivukannessa. Putkijäähdytin: valettu vaippa, irrotettava putkipaketti (Q08—02—100A), kaksi päätykantta (Q08—02—03A) O-renkain (Q08—02—02), tyhjennystulppa (Q08—02—05). Vesi tulee toisen päätykannen kautta ja lähtee toisesta, eli **1-vetoinen** (kansissa suora putkiyhde, ei väliseinää kuvassa). Vettä **vähintään 3 t/h (50 l/min)**. Öljy kulkee vaipan puolella: pumpulta jäähdyttimen ja suodattimen kautta jakajalle. **Sinkkianodia ei ole osaluettelossa.** Materiaalit, teho ja painehäviö **⚠ ei tiedossa**; kilpiä ei ole [omistaja 2026-12-07]. J300-versiossa on eri jäähdytin Q08—05—000 (ero **⚠ ei tiedossa**). Talvella vesi tyhjennetään | [manuaali Advance 300, s. 36, 39, 42, 64, 94–95], [omistaja 2026-12-07] |
 | Veden lähtö pakosarjalta | Letkulähtö **1"**, ulkohalkaisija; sille sopii 1":n (sisähalk. noin 25 mm) letku [arvio] | [omistaja 2026-12-07] |
 | Merivesipumpulta lähtevä putki | **44,5 mm** ulkohalkaisija (= 1 3/4"); sille sopii 1 3/4":n (sisähalk. noin 45 mm) letku [arvio] | [omistaja 2026-12-07] |
 
@@ -51,5 +52,6 @@ Huomioita [arvio]:
 - [ ] Kupariputkien (54 mm) määrä ja käyttökohde: pakosarjan lähtö liitetään niihin; mikä linja kupariputki on ja minne se johtaa
 - [ ] Pakosarjan lähdön liitos kupariputkeen: T-haara (tarkista tulkinta) ja sen toteutus
 - [ ] Meriveden tulolinjan 2": ulko- vai sisähalkaisija
+- [ ] Merivaihteen jäähdyttimen materiaalit (valurautaiset kannet syöpyvät merivedessä kuten EC100:n) ja kunto: avataan ja tarkistetaan
 - [ ] Hydrauliöljyn jäähdyttimen (EC100) paikka sarjassa ja liitokset päälinjaan; kansien vesiliitännän koko
 - [x] Merivesipumpun putken 44,5 mm on ulkohalkaisija [omistaja 2026-12-07]
