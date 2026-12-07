@@ -19,6 +19,7 @@ Merivesipumppu ja piirin jäähdyttimet: ks. [vessel/README.md](../vessel/README
 | Liitos | Suunnitelma | Lähde |
 |---|---|---|
 | Merivesiläpivienti → tulolinja 2" | Läpivientiin tarvitaan **letkuyhde 2":n letkulle** (kirjattu sanelusta "Merviasi läpivientiin"; tulkittu meriveden tulon läpivienniksi, **⚠ tarkista**). Läpiviennin/venttiilin kierre **⚠ ei tiedossa**. Materiaaliksi pronssi tai DZR-messinki (ei tavallista messinkiä, joka sinkkikatoaa meressä) [arvio] | [omistaja 2026-12-07] |
+| Hydrauliöljyn jäähdytin Bowman EC100 | **Sarjaan merivesipäälinjaan**, koko virtaus jäähdyttimen läpi; rinnakkaishaaraa ei tehdä (päätös 2026-12-07). 1-vetoinen; kansien vesiliitännän koko **⚠ ei tiedossa**. Paikka sarjassa (ennen tai jälkeen merivaihteen jäähdyttimen) **⚠ päättämättä**. Ks. [oil-cooling](../hydraulics/design/oil-cooling.md#merivesi) | [omistaja 2026-12-07] |
 | Pakosarjan lähtö (1") → kupariputki 54 mm | Pakosarjalta tuleva linja liitetään **T-haaralla** 54 mm:n kupariputkeen (kirjattu sanelusta "THR:llä"; tulkittu T-haaraksi, **⚠ tarkista**). Tarvitaan supistava T (54 mm × 1") tai kupariputkeen juotettava/hitsattava 1":n haara [arvio] | [omistaja 2026-12-07] |
 
 ## 2. Veneellä olevat osat
@@ -49,4 +50,5 @@ Huomioita [arvio]:
 - [ ] Kupariputkien (54 mm) määrä ja käyttökohde: pakosarjan lähtö liitetään niihin; mikä linja kupariputki on ja minne se johtaa
 - [ ] Pakosarjan lähdön liitos kupariputkeen: T-haara (tarkista tulkinta) ja sen toteutus
 - [ ] Meriveden tulolinjan 2": ulko- vai sisähalkaisija
+- [ ] Hydrauliöljyn jäähdyttimen (EC100) paikka sarjassa ja liitokset päälinjaan; kansien vesiliitännän koko
 - [x] Merivesipumpun putken 44,5 mm on ulkohalkaisija [omistaja 2026-12-07]

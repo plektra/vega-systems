@@ -184,7 +184,7 @@ keulapotkuri (noin 34 l/min, 250 bar).
 | Painobudjetti | TBD kg |
 | Putki- ja letkuvedot | Keulapotkurin A/B-linjat: 1/2" letku, asennettu (venttiileiltä keulaan; jatkossa PVG 32:n lohkosta 1). Muut TBD (laipiolävistykset, palo-osastot). |
 | Huollettavuus | TBD (suodattimet, tarkastuslasi, ilmauspisteet) |
-| Öljynjäähdytin | Bowman EC100 (varalla, malli vahvistettu [omistaja 2026-10-27]), merivesi koneen merivesipiiristä, yhteiseen paluulinjaan ohitusventtiilin kanssa; ks. [oil-cooling.md](design/oil-cooling.md) |
+| Öljynjäähdytin | Bowman EC100 (varalla, malli vahvistettu [omistaja 2026-10-27]), merivesi sarjassa koneen merivesipäälinjassa (päätös 2026-12-07), yhteiseen paluulinjaan ohitusventtiilin kanssa; ks. [oil-cooling.md](design/oil-cooling.md) |
 
 ## 9. Öljy, puhtaus ja huolto
 

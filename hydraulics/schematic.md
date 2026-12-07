@@ -80,12 +80,15 @@ Edellinen versio (F1-61 + BPV): [arkisto](design/archive/schematic-sheet-2-f1-61
 
 ![Paluu ja jäähdytys ISO 1219 -merkein](img/schematic-3-return-cooling.svg)
 
+> **Huom. 2026-12-07:** kuvassa on vielä merivesihaaran virtauksenrajoitin 3V3. Rinnakkaishaaraa ei
+> tehdä, vaan jäähdytin kytketään sarjaan merivesipäälinjaan; kuva päivitetään myöhemmin.
+
 | Tunnus | Osa | Tiedot | Lähde |
 |---|---|---|---|
-| 3E1 | Öljynjäähdytin Bowman EC100 (3249-2, 07/88) | suunnitteilla, ei päätetty; merivesi 25–50 l/min | [oil-cooling](design/oil-cooling.md) |
+| 3E1 | Öljynjäähdytin Bowman EC100 (3249-2, 07/88), 1-vetoinen | suunnitteilla; merivesi sarjassa päälinjassa, 85–170 l/min (päätös 2026-12-07) | [oil-cooling](design/oil-cooling.md#merivesi) |
 | 3V1 | Jäähdyttimen ohitusventtiili | 3–4 bar, rinnakkain jäähdyttimen kanssa | [oil-cooling](design/oil-cooling.md#paluulinja-asennus) |
-| 3V3 | Merivesihaaran virtauksenrajoitus | 30–40 l/min; vakiovirtausventtiili tai käsiventtiili **⚠ päättämättä** | [oil-cooling](design/oil-cooling.md#merivesi) |
-| 3V4 | Kuristus merivesipäälinjaan | ohjaa osan virtauksesta haaraan | [oil-cooling](design/oil-cooling.md#merivesi) |
+| ~~3V3~~ | ~~Merivesihaaran virtauksenrajoitus~~ | ei tehdä: jäähdytin sarjaan päälinjaan (päätös 2026-12-07) | [oil-cooling](design/oil-cooling.md#merivesi) |
+| ~~3V4~~ | ~~Kuristus merivesipäälinjaan~~ | ei tehdä (päätös 2026-12-07) | [oil-cooling](design/oil-cooling.md#merivesi) |
 | 3Z3 | Paluukeräin | paluut yhdistetään tavallisilla T-liittimillä venttiililohkon lähellä: 1" läpivirtaus, pienemmät paluut haaraan; BSPP + tiivistealuslevy; vuotolinjat eivät tule keräimeen | [oil-cooling](design/oil-cooling.md#paluiden-yhdistäminen) |
 | – | Paluulinja | **1"**, noin 5 m (keräin → jäähdytin → suodatin); supistus 3/4":iin jäähdyttimen liitännöissä | [omistaja 2026-10-26], [oil-cooling](design/oil-cooling.md#paluulinjan-letkukoko) |
 | 3G1 | Paluupaineen mittari (ehdotus) | keräimessä; näyttää kylmäkäynnistyksen paluupaineen ja jäähdyttimen tai suodattimen tukkeutumisen | [oil-cooling](design/oil-cooling.md#paluiden-yhdistäminen) |
@@ -185,7 +188,6 @@ flowchart LR
   FILT["Paluusuodatin"]
   TANK[("Säiliö")]
   RWP["Merivesipumppu<br/>~70 l/min @ 650 rpm"]
-  LIM["Virtauksenrajoitin<br/>30–40 l/min"]
   GBC["Merivaihteen<br/>jäähdytin"]
   EHX["Koneen<br/>lämmönvaihdin"]
 
@@ -197,12 +199,10 @@ flowchart LR
   RET -.-> BYP -.-> FILT
   FILT --> TANK
 
-  RWP --> GBC --> EHX
-  RWP -.-> LIM -.->|merivesi| COOL
-  COOL -.->|"palaa ennen koneen<br/>lämmönvaihdinta"| EHX
+  RWP -.->|"merivesi sarjassa<br/>(paikka ⚠)"| COOL -.-> GBC --> EHX
 
   classDef planned stroke-dasharray: 5 5
-  class COOL,BYP,LIM,GAU planned
+  class COOL,BYP,GAU planned
 ```
 
 ## Toimintatilat (apupiiri, PVH57 + PVG 32)
@@ -222,4 +222,4 @@ flowchart LR
 - Venttiilipöydän (noin 23–24 kg) kiinnityspaikka konehuoneessa ja letkujen reititys **⚠**
 - ~~Varapumpun P3 kytkentä~~: P1 ja P3 yhdistyvät T-haarassa kumpikin oman vastaventtiilin kautta RPF3:lle [omistaja 2026-10-23]
 - Imumittarit 1G2 ja 2G2 (päätös 2026-10-28) puuttuvat vielä SVG-kaavioista; mittaritaulun paikka **⚠**
-- Öljynjäähdytin ja merivesihaara ovat suunnitteilla. Iskuventtiileistä päätettiin 2026-10-23 F1-61-kokoonpanolle (ei lisätä); PVG 32:lla isku- ja imuventtiilit (2V2; peruslohkoissa ei PVLP-paikkoja, 2026-11-03) arvioi pätevä henkilö **⚠**
+- Öljynjäähdytin on suunnitteilla; merivesipuoli sarjaan päälinjaan (päätös 2026-12-07), paikka sarjassa **⚠**. Iskuventtiileistä päätettiin 2026-10-23 F1-61-kokoonpanolle (ei lisätä); PVG 32:lla isku- ja imuventtiilit (2V2; peruslohkoissa ei PVLP-paikkoja, 2026-11-03) arvioi pätevä henkilö **⚠**

@@ -291,7 +291,7 @@ imupaineraja ja imuaukon koko **⚠ ei tiedossa**; tämän osion Salamin käytt�
 | Säiliön kannen komponentit | Virtauksensäätöventtiilit, paluusuodatin, täyttö- ja huohotinkorkki | [blogi 2017-04-10] |
 | Paluusuodatin | **OMT OMTF112C10NA2**, 10 µm, säiliön kanteen asennettava, 1" BSP; painemittarillinen, nykyisessä paikassa vaikea lukea. Jälleenmyyjän mukaan 100 l/min, ohitusventtiili 1,7 bar, vaihtoelementti CR112C10R; `C10` = selluloosa, 10 µm nominaalinen **⚠ tarkista** OMT:n luettelosta | [blogi 2017-04-10], [omistaja 2026-10-26], [jälleenmyyjä Phoenix Hydraulics](https://www.phoenixhydraulics.co.uk/omtf112c10na2.html) |
 | Putkitus | Pitkät vedot 15×2-tarkkuusteräsputkella, muuten letkut | [blogi 2017-04-01] |
-| Öljynjäähdytin | Ei kummassakaan piirissä. **Varalla Bowman EC100** (valumerkintä EC10, koodi 3249-2, 07/88, runko 185 mm; pronssiset päätykannet, ex-Masson-vaihteisto, putket kunnossa), suunniteltu yhteiseen paluulinjaan, ks. [oil-cooling.md](design/oil-cooling.md) | [omistaja 2026-10-22], [omistaja 2026-10-27] |
+| Öljynjäähdytin | Ei kummassakaan piirissä. **Varalla Bowman EC100** (valumerkintä EC10, koodi 3249-2, 07/88, runko 185 mm; ex-Masson-vaihteisto; avattuna 2026-12-07: **valurautaiset päätykannet syöpyneet, 1-vetoinen, osa putkista lähes tukossa**), suunniteltu yhteiseen paluulinjaan, merivesi sarjassa päälinjassa (päätös 2026-12-07), ks. [oil-cooling.md](design/oil-cooling.md) | [omistaja 2026-10-22], [omistaja 2026-10-27], [omistaja 2026-12-07] |
 | Päivätankki (polttoaine) | 150 l, hydraulisäiliön alla | [blogi 2017-04-19] |
 | Päätoimittaja | SixTek (hydrauliikkapumppu.fi) 2017; **yritystä ei enää ole** [omistaja 2026-11-04] | [blogi 2017-04-01], [omistaja 2026-11-04] |
 
@@ -408,5 +408,5 @@ Avoimet:
 - [ ] Uuden P1:n imupaineraja ja uraholkin kunto (käytetty noin 100 h)
 - [x] P1:n tukilaakeri ja kannake: vanhat ryhmän 3 osat käytetään uuden ryhmän 3 pumpun kanssa (päätös 2026-11-13)
 - [ ] **Käyttöönoton säädöt:** PVH57:n paineenrajoitin 120 → 250 bariin mittarilla 2G1 (ks. [p2-variable-pump](design/p2-variable-pump.md#säätö-käyttöönotossa-ilman-virtausmittaria)); orbitrolin paineenrajoitus pienimpään arvoon, jolla peräsin kääntyy ääriasentoihin ajossa, kuitenkin enintään sylinterin ja letkujen painearvon
-- [ ] Öljynjäähdytys: Bowman EC100 paluulinjaan, merivesi koneen piiristä (malli vahvistettu EC100:ksi [omistaja 2026-10-27]; vetojen määrä ⚠, ks. [oil-cooling.md](design/oil-cooling.md#avoimet-kysymykset))
+- [ ] Öljynjäähdytys: Bowman EC100 paluulinjaan, merivesi sarjassa koneen päälinjassa (päätös 2026-12-07; 1-vetoinen, päätykannet syöpyneet, ks. [oil-cooling.md](design/oil-cooling.md#avoimet-kysymykset))
 - [ ] Muutokset vuoden 2021 jälkeen, joita blogi ei kata

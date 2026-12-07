@@ -5,7 +5,8 @@
 > **2026-11-03 (lämpökuormat päivitetty PVH57:lle ja PVG 32:lle; F1-61:n lämpölaskelmat siirretty
 > arkistoon [archive/oil-cooling-f1-61](archive/oil-cooling-f1-61.md))** ja **2026-12-07 (jäähdytin
 > avattu: päätykannet valurautaa ja syöpyneet, 1-vetoinen, osa putkista lähes tukossa, ks.
-> [Kunto](#kunto-avattuna-2026-12-07))**. Ei vielä päätöstä.
+> [Kunto](#kunto-avattuna-2026-12-07)) ja **sarjakytkentä merivesipäälinjaan päätetty
+> (2026-12-07)**, ks. [Merivesi](#merivesi). Muuten ei vielä päätöstä.
 > Laskelmat ovat arvioita [laskelma]; oletukset on kerrottu kunkin taulukon yhteydessä. Tausta:
 > [current-system.md](../current-system.md), [p2-variable-pump](p2-variable-pump.md).
 
@@ -25,8 +26,9 @@
   ne ovat syöpyneet. Kansissa ei ole väliseiniä, joten jäähdytin on **1-vetoinen**. Osa putkista on
   lähes tukossa. Merivesikäyttöön tarvitaan uudet pronssiset päätykannet tai muu ratkaisu, ks.
   [Kunto](#kunto-avattuna-2026-12-07).
-- **Suositus:** EC100 kaikkien piirien yhteiseen paluulinjaan ohitusventtiilin kanssa, merivesi
-  koneen merivesipiiristä, ja öljyn lämpötila-anturi. Lämmön takia kierroslukitusta ei PVH57:llä
+- **Suositus:** EC100 kaikkien piirien yhteiseen paluulinjaan ohitusventtiilin kanssa ja öljyn
+  lämpötila-anturi. **Merivesipuoli kytketään sarjaan koneen merivesipäälinjaan (päätös
+  2026-12-07)**; rinnakkaishaaraa ei tehdä, ks. [Merivesi](#merivesi). Lämmön takia kierroslukitusta ei PVH57:llä
   tarvita.
 
 ## Mistä lämpö tulee
@@ -182,28 +184,33 @@ väliseinää [omistaja 2026-12-07].*
    todennäköisesti ollut makean veden tai suljetun piirin käytössä. Merivedessä valurauta syöpyy
    nopeasti, joten nykyisiä kansia ei kannata käyttää merivesipiirissä pitkään.
 2. **1-vetoinen jäähdytin tarvitsee paljon vettä.** Bowmanin luettelon mukaan 1-vetoisen
-   merivesivirtaus on 85–170 l/min (3-vetoisen 25–50 l/min). Rinnakkaishaaran 30–40 l/min:n
-   virtauksella veden nopeus putkissa jää noin kolmasosaan 3-vetoisesta. Silloin teho on pienempi
-   kuin edellä laskettu 7–9 kW ja liete laskeutuu putkiin helpommin. Kuinka paljon teho putoaa, on
-   **⚠ ei tiedossa** (Bowmanin luettelossa ei ole 1-vetoisen arvoja näin pienellä virtauksella).
-   Aiemmat tehoarviot olettavat 3-vetoisen version.
+   merivesivirtaus on 85–170 l/min (3-vetoisen 25–50 l/min). Siksi jäähdytin kytketään **sarjaan
+   merivesipäälinjaan** (päätös 2026-12-07), jolloin se saa koko pumpun tuoton (arvio noin
+   75–190 l/min) ja veden nopeus putkissa on samaa luokkaa kuin 3-vetoisella sen omalla
+   virtauksella. Tehoarviot (7–9 kW) on laskettu 3-vetoisen luettelotiedoista; 1-vetoisen teho
+   täydellä virtauksella on **⚠ ei tiedossa**, mutta todennäköisesti samaa luokkaa [arvio].
 3. **Tukkeutuneet putket** avataan ja puhdistetaan (esim. muovinen tai messinkinen puhdistustanko
    ja harja, ei teräsporaa, joka vahingoittaa kupronikkeliputken seinämää). Jos putki ei aukea tai
    vuotaa, sen voi tulpata; muutaman putken tulppaus pienentää tehoa vain vähän.
 
 **Vaihtoehdot** [arvio; omistajat päättävät]:
 
-| | A: uudet pronssiset merivesikannet (mieluiten 3-vetoiset) | B: nykyiset kannet kunnostettuina | C: 1-vetoinen sarjaan päämerivesilinjaan |
+Vaihtoehto C (sarjakytkentä) on päätetty 2026-12-07. Kansien materiaali on silti valittava A:n ja
+B:n välillä; **3-vetoiset kannet eivät enää sovi** (enintään 50 l/min), joten uusien kansien pitää
+olla 1-vetoiset.
+
+| | A: uudet pronssiset 1-vetoiset merivesikannet | B: nykyiset kannet kunnostettuina | C: 1-vetoinen sarjaan päämerivesilinjaan ✅ päätetty 2026-12-07 |
 |---|---|---|---|
 | Mitä tehdään | tilataan Bowmanin pronssiset merivesikannet | ruoste pois, seinämä tarkistetaan, sisäpinta epoksoidaan | koko merivesi jäähdyttimen läpi (ei rinnakkaishaaraa) |
 | Hinta | noin 157–212 £ / kansi (hakutuloksen tiivistelmä, **⚠ tarkista**; tarvitaan 2) | maali ja tarvikkeet | ei kansikustannusta, mutta korroosio-ongelma jää |
-| Hyöty | korroosio ratkeaa; 3-vetoisina myös rinnakkaishaaran mitoitus pätee | halvin | 1-vetoinen toimii oikealla virtauksella |
+| Hyöty | korroosio ratkeaa | halvin | 1-vetoinen toimii oikealla virtauksella; ei virtauksenrajoitinta |
 | Haitta | kallein; sopivuus vanhaan (1988) runkoon **⚠ tarkista** | väliaikainen; valurauta syöpyy edelleen | 1800 rpm:llä virtaus noin 190 l/min > 170 l/min (eroosio); painehäviö päälinjassa **⚠ ei tiedossa**; valurauta merivedessä |
 
-**Suositus [arvio]:** A, jos Bowman tai jälleenmyyjä vahvistaa, että pronssiset merivesikannet
-sopivat tähän runkoon ja että niistä on 3-vetoinen versio. Kannet pitää vaihtaa joka tapauksessa
-ennen merivesikäyttöä, ja 3-vetoisina ne korjaavat myös vetojen määrän. Jos hinta on liian suuri,
-B ensimmäiseksi kaudeksi ja lämpötilan seuranta (lämpötila-anturi on jo päätetty).
+**Suositus [arvio]:** C:n kanssa A, jos Bowman tai jälleenmyyjä vahvistaa, että pronssiset
+1-vetoiset merivesikannet sopivat tähän runkoon. Sarjakytkennässä kansien kunto on entistä
+tärkeämpi, koska vuotava tai tukkeutuva jäähdytin vaikuttaa koneen jäähdytykseen. Jos hinta on liian
+suuri, B ensimmäiseksi kaudeksi, kansien tarkistus kauden jälkeen ja öljyn lämpötilan seuranta
+(lämpötila-anturi on jo päätetty).
 
 **Uudet päätykannet, hakutulokset 2026-12-07** (sivuja ei saatu auki; tiedot hakukoneen
 tiivistelmästä, **⚠ tarkista** ennen tilausta):
@@ -215,7 +222,7 @@ tiivistelmästä, **⚠ tarkista** ennen tilausta):
 | Päätykansi EC80/EC100/EC120 (moottori- ja vaihteistojäähdyttimet) | EC2-786AL | **⚠ ei tiedossa** | [Bowman, Engine & Transmission Oil Coolers](https://ej-bowman.com/wp-content/uploads/2025/01/Engine-Transmission-Oil-Coolers-English-6.pdf) |
 
 Kysyttäessä kerrotaan tyyppikilven koodi **3249-2 (7/88)**, runko EC100 ja että tarvitaan
-merivesikannet (pronssi), mieluiten 3-vetoiset. Tori.fi:ssä ei 2026-12-07 ollut EC100:aan sopivia
+1-vetoiset merivesikannet (pronssi), joiden vesiliitäntä on mahdollisimman suuri. Tori.fi:ssä ei 2026-12-07 ollut EC100:aan sopivia
 kansia.
 
 ## Asennustapa: paluulinja vai erillinen piiri
@@ -246,8 +253,8 @@ koneen ollessa sammutettuna (vaatisi oman merivesipumpun).
 2. **Ohitusventtiili** (takaiskuventtiili) jäähdyttimen rinnalle, avautuu noin 3–4 barissa. Suojaa
    jäähdytintä kylmältä, paksulta öljyltä ja virtapiikeiltä.
 3. **Merivesi** koneen merivesipiiristä **rinnakkaishaarana, jonka virtaus on rajoitettu**, ks.
-   [Merivesi](#merivesi). EC100 (3-vetoinen) tarvitsee 25–50 l/min. **Nykyiset kannet ovat
-   1-vetoiset** (85–170 l/min), ks. [Kunto avattuna](#kunto-avattuna-2026-12-07).
+   [Merivesi](#merivesi). **Päätetty 2026-12-07: sarjaan merivesipäälinjaan**, koska kannet
+   ovat 1-vetoiset (85–170 l/min).
 4. **Liian kylmä öljy:** 5-asteinen merivesi voi keväällä pitää öljyn kylmänä. Tarvittaessa
    merivesipuolelle käsiventtiili tai öljypuolelle termostaattinen ohitus (ohittaa jäähdyttimen alle
    noin 40–45 °C:ssa).
@@ -342,6 +349,42 @@ suhteessa: noin 75 l/min tyhjäkäynnillä (700 rpm), noin 110 l/min 1000 rpm:ll
 Samassa merivesipiirissä ovat jo **pääkoneen lämmönvaihdin ja merivaihteen (Advance 300) oma
 öljynjäähdytin** [omistaja 2026-10-22].
 
+### Päätös: sarjaan merivesipäälinjaan (2026-12-07)
+
+**Jäähdytin kytketään sarjaan koneen merivesipäälinjaan, eikä rinnakkaishaaraa tehdä**
+[omistaja 2026-12-07], ks. [decisions.md](../../decisions.md). Peruste: jäähdytin on 1-vetoinen
+(ks. [Kunto avattuna](#kunto-avattuna-2026-12-07)), ja 1-vetoisen merivesivirtaus on Bowmanin
+luettelon mukaan 85–170 l/min, eli suunnilleen koko pumpun tuotto.
+
+| Kierrokset | Pumpun tuotto [laskelma, **⚠ vahvistamatta**] | 1-vetoisen alue 85–170 l/min |
+|---|---|---|
+| 700 rpm (tyhjäkäynti) | noin 75 l/min | hieman alle minimin: teho hieman pienempi, ei vaaraa [arvio] |
+| 1000 rpm | noin 110 l/min | alueella |
+| 1800 rpm (matka) | noin 190 l/min | **noin 10 % yli maksimin**: putkien eroosio pitkällä aikavälillä [arvio]; hyväksytty [omistaja 2026-12-07] |
+
+Seuraukset ja tarkistettavat asiat [arvio]:
+
+- **Koneen jäähdytys kulkee nyt jäähdyttimen kautta.** Jos jäähdyttimen putket tukkeutuvat (osa
+  on jo nyt lähes tukossa) tai vesipuolen liitäntä on ahdas, koko koneen merivesivirtaus pienenee.
+  Siksi putket puhdistetaan ennen asennusta ja jäähdytin tarkistetaan kausittain. **Koneen
+  jäähdytys on turvallisuuskriittinen**: pätevän henkilön kannattaa tarkistaa kytkentä.
+- **Vesipuolen liitäntäkoko:** luettelon 3/4" BSP koskee 3-vetoista versiota. Nykyisten
+  1-vetoisten kansien keskiaukon koko on **⚠ ei tiedossa**; se mitataan. Jos aukko on selvästi
+  pienempi kuin päälinjan letku (45 mm), virtaus kuristuu ja painehäviö kasvaa.
+- **Painehäviö** 1-vetoisessa täydellä virtauksella on **⚠ ei tiedossa** (luettelossa vain
+  3-vetoisen arvot 0,05–0,19 bar). Se lisää merivesipumpun vastapainetta.
+- **Paikka sarjassa:** hydrauliikan lämpö (enintään noin 8 kW) nostaa meriveden lämpötilaa vain
+  noin 0,6–1,5 °C (75–190 l/min) [laskelma], joten järjestys ei ole kriittinen. Paikka
+  (ennen merivaihteen jäähdytintä vai sen jälkeen) valitaan putkireitityksen mukaan.
+- **Hätäohitus (harkittava):** käsiventtiilillä suljettava ohitusletku jäähdyttimen ympäri antaisi
+  mahdollisuuden ohittaa tukkeutunut tai vuotava jäähdytin ajossa. Kyse ei ole rinnakkaishaarasta
+  (venttiili on normaalisti kiinni). Päättämättä.
+- **Merivaihteen jäähdytin** saa edelleen koko virtauksen (vähintään 50 l/min), koska kaikki
+  jäähdyttimet ovat samassa sarjassa.
+
+<details>
+<summary>Hylätty vaihtoehto: rinnakkaishaara virtauksenrajoittimella (suunniteltu 3-vetoiselle)</summary>
+
 **Koko merivesivirtaus ei voi kulkea EC100:n läpi**, jos se on 3-vetoinen: suurin sallittu
 merivesivirtaus on silloin 50 l/min (2 m/s; ylitys kuluttaa putkia eroosiolla). 2-vetoisella raja on
 80 l/min ja 1-vetoisella 170 l/min, joten sarjakytkentä ei riitä millään versiolla 1800 rpm:llä.
@@ -375,6 +418,8 @@ olettaa 3-vetoiset kannet, ks. [Kunto avattuna](#kunto-avattuna-2026-12-07).
   ei saa pudottaa merivaihteen virtausta tämän alle [laskelma].
   **⚠ Tarkista.**
 
+</details>
+
 **Merivesivirtauksen varmistaminen:** Caterpillar-huolto tai varaosakirja (merivesipumpun malli ja
 välitys), tai mittaus esim. läpivirtausmittarilla. Letkun irrottamista ja ämpärimittausta käyvällä
 koneella ei suositella, koska kone jää silloin ilman jäähdytystä.
@@ -406,7 +451,12 @@ koneella ei suositella, koska kone jää silloin ilman jäähdytystä.
 - [x] 650 rpm on koneen kierrosluku; pumppu on koneen etupään voimanulosotossa kiinteällä välityksellä
 - [ ] Vahvista merivesipumpun tuotto (verkkohaun arvo ~70 l/min 650 rpm) ja välityssuhde
 - [x] Merivaihteen (Advance 300) jäähdyttimen vaatima merivesivirtaus: vähintään 3 t/h (50 l/min) [manuaali Advance 300, s. 36]
-- [ ] Rinnakkaishaaran virtauksenrajoitus: vakiovirtausventtiili vai säädettävä venttiili
+- [x] ~~Rinnakkaishaaran virtauksenrajoitus~~: rinnakkaishaaraa ei tehdä, jäähdytin sarjaan päälinjaan (päätös 2026-12-07)
+- [ ] Nykyisten päätykansien vesiliitännän koko (keskiaukko) ja mihin letkukokoon se sopii päälinjan 44–54 mm:n putkistossa
+- [ ] Jäähdyttimen vesipuolen painehäviö koko pumpun virralla (75–190 l/min); ettei koneen jäähdytys heikkene
+- [ ] Jäähdyttimen paikka sarjassa (ennen merivaihteen jäähdytintä vai sen jälkeen)
+- [ ] Merivesipumpun todellinen tuotto 1800 rpm:llä (ylittääkö 1-vetoisen rajan 170 l/min)
+- [ ] Tarvitaanko käsiventtiilillinen hätäohitus jäähdyttimen ympäri (tukkeutuminen tai vuoto ajossa)
 - [x] Merivaihde jäähdytetään samasta merivesipiiristä omalla lämmönvaihtimellaan
 - [ ] Paluulinjojen yhdistäminen ja ohitusventtiilin valinta
 - [ ] Tarvitaanko termostaattinen ohitus kylmän meriveden aikaan

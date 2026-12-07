@@ -46,7 +46,7 @@ omistajien suoraan antama tieto.
 | Koneen kiinnitys | Sekä vaihteisto että kone jäykästi runkoon. Koneen **elastiset kannakkeet vaihdettiin kiinteisiin merivaihteen vaihdon yhteydessä**. Linjaus kannattaa tarkistaa uudelleen vesillelaskun jälkeen (runko muuttaa muotoaan nostettuna) ja ensimmäisten käyttötuntien jälkeen, ja kannakepultit kiristää uudelleen. Caterpillarin asennusohjeen kanta 3126B:n kiinteään asennukseen **⚠ tarkista** | [blogi 2021-02-08], [omistaja 2026-10-23], [omistaja 2026-11-09] |
 | Potkuri | Oikeakätinen | [blogi 2019-01-24] |
 | Merivesipumppu (impelleri) | Koneen etupään omassa voimanulosotossa, kiinteä välitys (suhde **⚠ ei tiedossa**). Tuotto noin **70 l/min koneen 650 rpm:llä** verkkohaun mukaan, **⚠ vahvistamatta**. Kiinteällä välityksellä tuotto kasvaa suunnilleen koneen kierrosten suhteessa: arvio ~75 l/min 700 rpm, ~110 l/min 1000 rpm, ~190 l/min 1800 rpm. | [omistaja 2026-10-22, verkkohaun perusteella], [laskelma] |
-| Merivesipiirin jäähdyttimet | Pääkoneen lämmönvaihdin ja merivaihteen (Advance 300) oma öljynjäähdytin samassa merivesipiirissä | [omistaja 2026-10-22] |
+| Merivesipiirin jäähdyttimet | Pääkoneen lämmönvaihdin ja merivaihteen (Advance 300) oma öljynjäähdytin samassa merivesipiirissä. **Lisätään hydrauliöljyn jäähdytin Bowman EC100 (1-vetoinen) sarjaan samaan päälinjaan** (päätös 2026-12-07; paikka sarjassa **⚠ päättämättä**), ks. [oil-cooling](../hydraulics/design/oil-cooling.md#merivesi) | [omistaja 2026-10-22], [omistaja 2026-12-07] |
 
 ### Pyörimissuunnat
 
