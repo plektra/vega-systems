@@ -13,6 +13,12 @@ Merivesipumppu ja piirin jäähdyttimet: ks. [vessel/README.md](../vessel/README
 | Veden lähtö pakosarjalta | Letkulähtö **1"**, ulkohalkaisija; sille sopii 1":n (sisähalk. noin 25 mm) letku [arvio] | [omistaja 2026-12-07] |
 | Merivesipumpulta lähtevä putki | **44,5 mm** ulkohalkaisija (= 1 3/4"); sille sopii 1 3/4":n (sisähalk. noin 45 mm) letku [arvio] | [omistaja 2026-12-07] |
 
+### Suunnitellut liitokset
+
+| Liitos | Suunnitelma | Lähde |
+|---|---|---|
+| Pakosarjan lähtö (1") → kupariputki 54 mm | Pakosarjalta tuleva linja liitetään **T-haaralla** 54 mm:n kupariputkeen (kirjattu sanelusta "THR:llä"; tulkittu T-haaraksi, **⚠ tarkista**). Tarvitaan supistava T (54 mm × 1") tai kupariputkeen juotettava/hitsattava 1":n haara [arvio] | [omistaja 2026-12-07] |
+
 ## 2. Veneellä olevat osat
 
 | Osa | Tieto | Lähde |
@@ -32,6 +38,7 @@ Huomioita [arvio]:
 - [ ] Veden reitti koneessa: kulkeeko vesi jälkijäähdyttimen (ahtimen puoli) kautta pakosarjalle
 - [ ] Letkutyyppi: merivesiletku ennen pakoon suihkutusta, märkäpakoletku (SAE J2006) sen jälkeen
 - [ ] Talvityhjennyksen kohta linjassa
-- [ ] Kupariputkien (54 mm) määrä ja käyttökohde: tulolinja vai muu
+- [ ] Kupariputkien (54 mm) määrä ja käyttökohde: pakosarjan lähtö liitetään niihin; mikä linja kupariputki on ja minne se johtaa
+- [ ] Pakosarjan lähdön liitos kupariputkeen: T-haara (tarkista tulkinta) ja sen toteutus
 - [ ] Meriveden tulolinjan 2": ulko- vai sisähalkaisija
 - [x] Merivesipumpun putken 44,5 mm on ulkohalkaisija [omistaja 2026-12-07]
