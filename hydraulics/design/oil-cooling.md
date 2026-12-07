@@ -3,7 +3,9 @@
 > **Tila:** Selvitys, päivitetty 2026-10-23, 2026-10-26 (paluulinjan letkukoko ja paluiden
 > yhdistäminen), 2026-10-27 (jäähdyttimen asento, U11:n vuotolinja, malli EC100 tunnistettu) ja
 > **2026-11-03 (lämpökuormat päivitetty PVH57:lle ja PVG 32:lle; F1-61:n lämpölaskelmat siirretty
-> arkistoon [archive/oil-cooling-f1-61](archive/oil-cooling-f1-61.md))**. Ei vielä päätöstä.
+> arkistoon [archive/oil-cooling-f1-61](archive/oil-cooling-f1-61.md))** ja **2026-12-07 (jäähdytin
+> avattu: päätykannet valurautaa ja syöpyneet, 1-vetoinen, osa putkista lähes tukossa, ks.
+> [Kunto](#kunto-avattuna-2026-12-07))**. Ei vielä päätöstä.
 > Laskelmat ovat arvioita [laskelma]; oletukset on kerrottu kunkin taulukon yhteydessä. Tausta:
 > [current-system.md](../current-system.md), [p2-variable-pump](p2-variable-pump.md).
 
@@ -19,6 +21,10 @@
   riittää kaikkiin jatkuviin kuormiin ja keulapotkurin käyttöön tyhjäkäynnillä. Tyyppikilven ja
   rungon pituuden perusteella kyseessä on **EC100 eikä EC80** (2026-10-27), ks.
   [Malli](#malli-ec100-vai-ec80).
+- **Avattuna 2026-12-07:** päätykannet ovat **valurautaa** (makean veden versio), ei pronssia, ja
+  ne ovat syöpyneet. Kansissa ei ole väliseiniä, joten jäähdytin on **1-vetoinen**. Osa putkista on
+  lähes tukossa. Merivesikäyttöön tarvitaan uudet pronssiset päätykannet tai muu ratkaisu, ks.
+  [Kunto](#kunto-avattuna-2026-12-07).
 - **Suositus:** EC100 kaikkien piirien yhteiseen paluulinjaan ohitusventtiilin kanssa, merivesi
   koneen merivesipiiristä, ja öljyn lämpötila-anturi. Lämmön takia kierroslukitusta ei PVH57:llä
   tarvita.
@@ -66,9 +72,11 @@ konehuoneessa:
 
 ## Bowman EC100 -jäähdytin (omistajilla varalla)
 
-Omistajien tiedot [omistaja 2026-10-22]: Bowman EC100 -sarjan öljynjäähdytin, **pronssiset
-päätykannet** (marine-versio), ollut aiemmin käytössä **Masson-vaihteiston öljynjäähdyttimenä**.
-Putket ovat kunnossa ja puhtaat. Sinkkianodi voidaan vaihtaa tarvittaessa.
+Omistajien tiedot [omistaja 2026-10-22]: Bowman EC100 -sarjan öljynjäähdytin, ollut aiemmin
+käytössä **Masson-vaihteiston öljynjäähdyttimenä**. Sinkkianodi voidaan vaihtaa tarvittaessa.
+~~Pronssiset päätykannet (marine-versio); putket kunnossa ja puhtaat.~~ **Korjattu 2026-12-07:**
+avattuna päätykannet osoittautuivat valuraudaksi ja osa putkista lähes tukkeutuneiksi, ks.
+[Kunto avattuna](#kunto-avattuna-2026-12-07).
 
 Valmistajan tiedot ([Bowman EC Series Product Profile](https://ej-bowman.com/wp-content/uploads/2023/05/EC-Series-Product-Profile.pdf),
 s. 1–2, luettu kuvana ja tekstinä):
@@ -149,6 +157,67 @@ Se riittää:
 Vegan käytössä (satamamanööverit lyhyitä, matka-ajossa P2 valmiustilassa) EC80 todennäköisesti
 riittäisi, mutta EC100 antaa marginaalia. Uusi merivesi-EC100 maksaa noin **⚠ ei tiedossa**.
 
+### Kunto avattuna (2026-12-07)
+
+Jäähdytin avattiin ja putkipaketti vedettiin ulos vaipasta [omistaja 2026-12-07]:
+
+![EC100:n putkipaketti vaipasta irrotettuna](../img/oil-cooler-tube-stack.jpg)
+*Putkipaketti: putkilevyt päissä, välissä tukilevyt. Muutama putki on ruskea [omistaja 2026-12-07].*
+
+![Syöpynyt valurautainen päätykansi](../img/oil-cooler-end-cover-corrosion.jpg)
+*Päätykansi sisältä: punaiseksi maalattu valurauta, sisäpinta ruosteessa, yksi keskiaukko eikä
+väliseinää [omistaja 2026-12-07].*
+
+| Havainto | Tieto | Lähde |
+|---|---|---|
+| Päätykansien materiaali | **valurauta** (magneetti tarttuu, ruostuu); ei pronssia | [omistaja 2026-12-07] |
+| Päätykansien kunto | sisäpinnat ruosteessa ja syöpyneet; jäljellä oleva seinämänvahvuus **⚠ ei tiedossa** (mitataan, kun ruoste on poistettu) | [omistaja 2026-12-07], kuva |
+| Vetojen määrä | **1-vetoinen:** kummassakaan kannessa ei ole väliseinää | [omistaja 2026-12-07] |
+| Putket | suurin osa puhtaita; **ruskeat putket lähes tukossa**, määrä **⚠ ei tiedossa** (kuvassa näkyy ainakin yksi) | [omistaja 2026-12-07] |
+| Putkilevyt | messinki- tai pronssivärisiä, ei näkyvää syöpymistä [arvio kuvasta] | kuva |
+
+**Mitä tämä tarkoittaa** [arvio]:
+
+1. **Valurautakannet ovat makean veden versio.** Masson-vaihteiston jäähdyttimenä se on
+   todennäköisesti ollut makean veden tai suljetun piirin käytössä. Merivedessä valurauta syöpyy
+   nopeasti, joten nykyisiä kansia ei kannata käyttää merivesipiirissä pitkään.
+2. **1-vetoinen jäähdytin tarvitsee paljon vettä.** Bowmanin luettelon mukaan 1-vetoisen
+   merivesivirtaus on 85–170 l/min (3-vetoisen 25–50 l/min). Rinnakkaishaaran 30–40 l/min:n
+   virtauksella veden nopeus putkissa jää noin kolmasosaan 3-vetoisesta. Silloin teho on pienempi
+   kuin edellä laskettu 7–9 kW ja liete laskeutuu putkiin helpommin. Kuinka paljon teho putoaa, on
+   **⚠ ei tiedossa** (Bowmanin luettelossa ei ole 1-vetoisen arvoja näin pienellä virtauksella).
+   Aiemmat tehoarviot olettavat 3-vetoisen version.
+3. **Tukkeutuneet putket** avataan ja puhdistetaan (esim. muovinen tai messinkinen puhdistustanko
+   ja harja, ei teräsporaa, joka vahingoittaa kupronikkeliputken seinämää). Jos putki ei aukea tai
+   vuotaa, sen voi tulpata; muutaman putken tulppaus pienentää tehoa vain vähän.
+
+**Vaihtoehdot** [arvio; omistajat päättävät]:
+
+| | A: uudet pronssiset merivesikannet (mieluiten 3-vetoiset) | B: nykyiset kannet kunnostettuina | C: 1-vetoinen sarjaan päämerivesilinjaan |
+|---|---|---|---|
+| Mitä tehdään | tilataan Bowmanin pronssiset merivesikannet | ruoste pois, seinämä tarkistetaan, sisäpinta epoksoidaan | koko merivesi jäähdyttimen läpi (ei rinnakkaishaaraa) |
+| Hinta | noin 157–212 £ / kansi (hakutuloksen tiivistelmä, **⚠ tarkista**; tarvitaan 2) | maali ja tarvikkeet | ei kansikustannusta, mutta korroosio-ongelma jää |
+| Hyöty | korroosio ratkeaa; 3-vetoisina myös rinnakkaishaaran mitoitus pätee | halvin | 1-vetoinen toimii oikealla virtauksella |
+| Haitta | kallein; sopivuus vanhaan (1988) runkoon **⚠ tarkista** | väliaikainen; valurauta syöpyy edelleen | 1800 rpm:llä virtaus noin 190 l/min > 170 l/min (eroosio); painehäviö päälinjassa **⚠ ei tiedossa**; valurauta merivedessä |
+
+**Suositus [arvio]:** A, jos Bowman tai jälleenmyyjä vahvistaa, että pronssiset merivesikannet
+sopivat tähän runkoon ja että niistä on 3-vetoinen versio. Kannet pitää vaihtaa joka tapauksessa
+ennen merivesikäyttöä, ja 3-vetoisina ne korjaavat myös vetojen määrän. Jos hinta on liian suuri,
+B ensimmäiseksi kaudeksi ja lämpötilan seuranta (lämpötila-anturi on jo päätetty).
+
+**Uudet päätykannet, hakutulokset 2026-12-07** (sivuja ei saatu auki; tiedot hakukoneen
+tiivistelmästä, **⚠ tarkista** ennen tilausta):
+
+| Osa | Osanumero | Hinta | Lähde |
+|---|---|---|---|
+| EC-sarjan merivesipäätykansi (pronssi) | EC003-1040NB | noin 157–212 £ | [Flowtech](https://punchout.flowtech.co.uk/category/section-1-hydraulics/bowman-hydraulic-oil-coolers/water-coolers-bowman/replacement-parts-ec-series), [hoses.co.uk](https://hoses.co.uk/product/hydraulics/accessories-miscellaneous/hydraulic-oil-coolers/ec-series-spares-replacement-parts-hydraulic-oil-coolers/) |
+| EC-sarjan makean veden päätykansi (valurauta) | EC003-1040CI | noin 54–64 £ | samat |
+| Päätykansi EC80/EC100/EC120 (moottori- ja vaihteistojäähdyttimet) | EC2-786AL | **⚠ ei tiedossa** | [Bowman, Engine & Transmission Oil Coolers](https://ej-bowman.com/wp-content/uploads/2025/01/Engine-Transmission-Oil-Coolers-English-6.pdf) |
+
+Kysyttäessä kerrotaan tyyppikilven koodi **3249-2 (7/88)**, runko EC100 ja että tarvitaan
+merivesikannet (pronssi), mieluiten 3-vetoiset. Tori.fi:ssä ei 2026-12-07 ollut EC100:aan sopivia
+kansia.
+
 ## Asennustapa: paluulinja vai erillinen piiri
 
 | | Paluulinjaan (suositus) | Erillinen sivuvirtapiiri sähköpumpulla |
@@ -177,7 +246,8 @@ koneen ollessa sammutettuna (vaatisi oman merivesipumpun).
 2. **Ohitusventtiili** (takaiskuventtiili) jäähdyttimen rinnalle, avautuu noin 3–4 barissa. Suojaa
    jäähdytintä kylmältä, paksulta öljyltä ja virtapiikeiltä.
 3. **Merivesi** koneen merivesipiiristä **rinnakkaishaarana, jonka virtaus on rajoitettu**, ks.
-   [Merivesi](#merivesi). EC100 (3-vetoinen) tarvitsee 25–50 l/min.
+   [Merivesi](#merivesi). EC100 (3-vetoinen) tarvitsee 25–50 l/min. **Nykyiset kannet ovat
+   1-vetoiset** (85–170 l/min), ks. [Kunto avattuna](#kunto-avattuna-2026-12-07).
 4. **Liian kylmä öljy:** 5-asteinen merivesi voi keväällä pitää öljyn kylmänä. Tarvittaessa
    merivesipuolelle käsiventtiili tai öljypuolelle termostaattinen ohitus (ohittaa jäähdyttimen alle
    noin 40–45 °C:ssa).
@@ -275,7 +345,8 @@ Samassa merivesipiirissä ovat jo **pääkoneen lämmönvaihdin ja merivaihteen 
 **Koko merivesivirtaus ei voi kulkea EC100:n läpi**, jos se on 3-vetoinen: suurin sallittu
 merivesivirtaus on silloin 50 l/min (2 m/s; ylitys kuluttaa putkia eroosiolla). 2-vetoisella raja on
 80 l/min ja 1-vetoisella 170 l/min, joten sarjakytkentä ei riitä millään versiolla 1800 rpm:llä.
-**⚠ Tarkista vetojen määrä tyyppikilvestä.**
+**Nykyiset kannet ovat 1-vetoiset** [omistaja 2026-12-07]; alla oleva rinnakkaishaaran mitoitus
+olettaa 3-vetoiset kannet, ks. [Kunto avattuna](#kunto-avattuna-2026-12-07).
 
 **Ratkaisu: EC100 rinnakkaishaaraan, jonka virtaus rajoitetaan.**
 
@@ -325,7 +396,12 @@ koneella ei suositella, koska kone jää silloin ilman jäähdytystä.
 - [ ] PVH57:n valmiustilan häviöteho (Danfoss tai mittaus ensimmäisellä kaudella)
 - [ ] Jäähdyttimen tarkka paikka ja paluulinjan letkupituus (arvio 2–3 m säiliöstä [omistaja 2026-10-26]); paluiden yhdistämiskohta
 - [x] Onko varalla oleva jäähdytin EC100 vai EC80: **EC100** (valumerkintä EC10, koodi 3249-2, 07/88, runko 185 mm) [omistaja 2026-10-27]
-- [ ] Koodin 3249 merkitys ja vetojen määrä (Bowman / Lancing Marine, tai päätykannen väliseinistä)
+- [ ] Koodin 3249 merkitys (Bowman / Lancing Marine)
+- [x] Vetojen määrä: **1-vetoinen**, kansissa ei väliseiniä [omistaja 2026-12-07]
+- [x] Päätykansien materiaali: **valurauta**, syöpyneet [omistaja 2026-12-07]
+- [ ] Uudet päätykannet: sopiiko EC003-1040NB (tai muu pronssinen merivesikansi) koodin 3249-2 runkoon, onko 3-vetoista versiota ja hinta; vai kunnostetaanko nykyiset (vaihtoehdot A–C)
+- [ ] Nykyisten kansien seinämänvahvuus ruosteen poiston jälkeen
+- [ ] Tukkeutuneiden putkien määrä ja aukeavatko ne puhdistamalla (muuten tulppaus)
 - [x] Koneen merivesipumpun tuotto: noin 70 l/min 650 rpm:llä [omistaja 2026-10-22]
 - [x] 650 rpm on koneen kierrosluku; pumppu on koneen etupään voimanulosotossa kiinteällä välityksellä
 - [ ] Vahvista merivesipumpun tuotto (verkkohaun arvo ~70 l/min 650 rpm) ja välityssuhde
