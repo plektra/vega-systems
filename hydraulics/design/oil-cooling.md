@@ -220,9 +220,22 @@ tiivistelmästä, **⚠ tarkista** ennen tilausta):
 | EC-sarjan makean veden päätykansi (valurauta) | EC003-1040CI | noin 54–64 £ | samat |
 | Päätykansi EC80/EC100/EC120 (moottori- ja vaihteistojäähdyttimet) | EC2-786AL | **⚠ ei tiedossa** | [Bowman, Engine & Transmission Oil Coolers](https://ej-bowman.com/wp-content/uploads/2025/01/Engine-Transmission-Oil-Coolers-English-6.pdf) |
 
-**Kokonaan uusi jäähdytin** [arvio]: vaihtoehtona on uusi 1-vetoinen pronssikantinen Bowman
-(EC100 tai vastaava; teho ei vaadi suurempaa, lämpökuorma on noin 3–6 kW). Hinta **⚠ ei tiedossa**;
-kysytään Lancing Marinelta ja verrataan kahden uuden kannen hintaan.
+**Kokonaan uusi 1-vetoinen EC100, hakutulokset 2026-12-07** (myyjien sivuja ei saatu auki;
+tiedot hakukoneen tiivistelmistä, **⚠ tarkista** ennen tilausta):
+
+| Malli | Tiedot | Hinta | Lähde |
+|---|---|---|---|
+| **Bowman EC100-890-2** (moottori- ja vaihteistojäähdytin) | **1-vetoinen**; öljy 3/4" BSP; vesi suorat laivamessinkiset päätykannet **45 mm:n (sisähalk.) letkulle**; kupronikkeliputket; runko 184 mm | **226 £** (Lancing Marine, ALV **⚠ tarkista**); 345,76 £ sis. ALV (Chas Newens); 472,63 € sis. ALV (forboat.eu); 390,19 € tarjous (ricambimotorimarini) | [Lancing Marine price book s. 28](https://www.lancingmarine.com/price-book/page-28), [Chas Newens](https://shop.chastheboat.co.uk/products/bowman-ec100-hydraulic-oil-cooler-3-4-bsp-oil-3-4-bsp-water-as203310), [forboat.eu](https://forboat.eu/bowman-ec100-oil-cooler-120hp-3-4-bsp-oil-45mm-id-water-for-boat), [ricambimotorimarini](https://www.ricambimotorimarini.com/en/oil-cooler-ec100-890-2.html) |
+| Bowman EC100-1069-2 | sama, mutta öljy 1/2" BSP; 45 mm:n letku | 226 £ (Lancing Marine) | [Lancing Marine price book s. 28](https://www.lancingmarine.com/price-book/page-28) |
+| Bowman EC100-3249-2 (**sama koodi kuin Vegan jäähdyttimessä**) | pronssiset vesikannet; öljy enintään 20 bar, vesi 16 bar; vetojen määrä **⚠ ei tiedossa** | 685,71 € sis. ALV (forboat.eu) | [forboat.eu](https://forboat.eu/bowman-ec100-3249-2-for-boat) |
+
+**Suositus [arvio]: EC100-890-2.** Se on 1-vetoinen, öljyliitännät ovat samat 3/4" BSP kuin
+nykyisessä, ja **vesiyhde sopii suoraan päälinjan 45 mm:n letkuun** (merivaihteen jäähdyttimen
+yhteet 44 mm), joten jäähdytin ei kuristaa koneen jäähdytysvirtausta. Runko (184 mm) on samaa
+kokoa kuin nykyinen (185 mm). Uusi jäähdytin maksaa Lancing Marinella vähemmän kuin kaksi uutta
+kantta (noin 315–425 £), ja tukkoiset putket jäävät pois. Ennen tilausta varmistetaan: 1-vetoisuus,
+ALV ja rahti, sekä se, että öljypuolen paineluokka riittää paluulinjaan (ohitus 3–4 bar).
+Nykyinen putkipaketti ja runko jäävät varaosiksi.
 
 **Halvat kiinalaiset putkilämmönvaihtimet** [arvio]: putket ovat yleensä kuparia tai messinkiä
 (ei 90/10-kupronikkelia), kannet alumiinia tai valurautaa, eikä merivesikestävyydestä tai
@@ -453,7 +466,8 @@ koneella ei suositella, koska kone jää silloin ilman jäähdytystä.
 - [ ] Koodin 3249 merkitys (Bowman / Lancing Marine)
 - [x] Vetojen määrä: **1-vetoinen**, kansissa ei väliseiniä [omistaja 2026-12-07]
 - [x] Päätykansien materiaali: **valurauta**, syöpyneet [omistaja 2026-12-07]
-- [ ] Lancing Marinelta: uuden 1-vetoisen pronssikantisen EC100:n hinta (vertailu uusiin kansiin)
+- [x] Uuden 1-vetoisen EC100:n hinta: EC100-890-2 noin 226 £ (Lancing Marine) – 473 € [hakutulos 2026-12-07, **⚠ tarkista**]
+- [ ] EC100-890-2:n tilaus: vahvista 1-vetoisuus, ALV, rahti ja öljypuolen paineluokka
 - [ ] Uudet päätykannet: sopiiko EC003-1040NB (tai muu pronssinen 1-vetoinen merivesikansi) koodin 3249-2 runkoon, vesiyhteen koko ja hinta (nykyiset romutetaan, päätös 2026-12-07)
 - [x] ~~Nykyisten kansien seinämänvahvuus~~: kannet romutetaan (päätös 2026-12-07)
 - [ ] Tukkeutuneiden putkien määrä ja aukeavatko ne puhdistamalla (muuten tulppaus)
