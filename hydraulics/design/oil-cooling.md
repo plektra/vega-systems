@@ -498,8 +498,13 @@ Seuraukset ja tarkistettavat asiat [arvio]:
     se selviää vasta kokeilemalla. Ohitus pienentäisi jäähdyttimen virtausta 1800 rpm:llä (raja
     170 l/min) ja merivesipumpun vastapainetta. Tyhjäkäynnillä ja keulapotkuria käytettäessä
     venttiili pidetään kiinni.
-- **Merivaihteen jäähdytin** saa edelleen koko virtauksen (vähintään 50 l/min), koska kaikki
-  jäähdyttimet ovat samassa sarjassa.
+- **Merivaihteen jäähdytin ja EC100 saavat vain päähaaran virran** (korjattu 2026-12-08): pumpulta
+  lähtee erillinen 1":n haara pakosarjalle, joka yhtyy paluulinjaan vasta lopussa
+  [omistaja 2026-12-08]. Jos 1":n haara vie arviolta 15–25 % (**⚠ ei tiedossa**), päähaarassa
+  kulkee noin 55–65 l/min tyhjäkäynnillä ja noin 140–160 l/min 1800 rpm:llä [laskelma]. EC100:n
+  virtaus jää silloin 1800 rpm:llä alle 170 l/min:n rajan, kun pakosarjan T-haara on EC100:n
+  jälkeen. Koko linjan kulku ja suositeltu järjestys:
+  [seawater](../../seawater/current-system.md#linjan-kulku-karkea-suunnitelma-2026-12-08).
 
 <details>
 <summary>Hylätty vaihtoehto: rinnakkaishaara virtauksenrajoittimella (vanha suunnitelma, joka oletti luettelon 3-vetoisen version)</summary>

@@ -5,6 +5,54 @@
 
 Merivesipumppu ja piirin jäähdyttimet: ks. [vessel/README.md](../vessel/README.md).
 
+## Linjan kulku (karkea suunnitelma 2026-12-08)
+
+Omistajan kuvaus [omistaja 2026-12-08]:
+
+1. Pohjan läpivienti (2") ja palloventtiili
+2. Raakavesisuodatin
+3. Moottorin polttoaineenjäähdytin
+4. Moottorin raakavesipumppu, jolta linja haarautuu kahtia:
+   - **Päähaara (isompi linja):** moottorin lämmönvaihdin (ja ilmeisesti muutakin moottorissa,
+     **⚠ tarkista**) → merivaihteen öljynjäähdytin → paluulinja (54 mm:n kupari)
+   - **Pakosarjan haara (1"):** pakosarja → T-haara paluulinjaan
+5. Paluulinja suoraan laidasta ulos (noin 40 cm vesilinjan yläpuolelta, ei venttiilejä)
+
+**Päättämättä:** pakosarjan T-haaran paikka, hydrauliöljynjäähdyttimen (EC100) paikka ja
+ohituslinjat.
+
+**Suositus järjestykseksi paluulinjassa** [arvio; omistajat päättävät]:
+
+**moottori → merivaihteen jäähdytin → EC100 (ja sen ohitus) → pakosarjan T-haara → laita**
+
+| Kohta | Suositus | Perustelu [arvio] |
+|---|---|---|
+| a) Pakosarjan T-haara | **Viimeiseksi**, EC100:n ja sen ohituksen jälkeen, juuri ennen laitaa | Pakosarjan lämmin vesi ei kulje minkään jäähdyttimen läpi. EC100 saa vain päähaaran virran, joka jää 1800 rpm:llä alle 1-vetoisen rajan 170 l/min (ks. alla) |
+| b) EC100 | **Merivaihteen jäähdyttimen jälkeen**, ennen pakosarjan T-haaraa | Kulkuvoiman kannalta tärkeämpi merivaihde saa viileämmän veden. EC100:n lämpö (enintään noin 8 kW) lämmittäisi vettä vain noin 1–2 °C, joten ero on pieni, mutta tukkeutuva tai vuotava EC100 on näin myös helpoin ohittaa |
+| c) Ohitus | **Yksi ohitus, vain EC100:n ympäri:** T:t 54 × 42 × 54 mm, 42 mm:n kupariputki ja 1 1/2":n pronssinen palloventtiili (normaalisti kiinni). Ei sulkuventtiilejä jäähdyttimien linjaan | Mikään venttiilin asento ei voi katkaista koneen jäähdytysvettä. Merivaihteen jäähdytintä ei ohiteta: se on vaihteen vakio-osa 44 mm:n yhteillä, ja ohitettuna vaihde jäisi ilman jäähdytystä. Mitoitus: [oil-cooling](../hydraulics/design/oil-cooling.md#merivesi) |
+
+Huomioita [arvio, laskelma]:
+
+- **Virtaus jakautuu kahteen haaraan**, joten merivaihteen jäähdytin ja EC100 saavat vain
+  päähaaran osuuden. Jako on **⚠ ei tiedossa**. Jos 1":n haara vie arviolta 15–25 %, päähaarassa
+  kulkee noin 55–65 l/min tyhjäkäynnillä ja noin 140–160 l/min 1800 rpm:llä (pumpun tuotto
+  75–190 l/min, **⚠ vahvistamatta**).
+  - Merivaihteen jäähdytin vaatii vähintään 50 l/min: tyhjäkäynnillä marginaali on pieni, mutta
+    silloin vaihteen lämpökuormakin on pieni.
+  - EC100 (1-vetoinen, 85–170 l/min): 1800 rpm:llä virtaus jää rajan alle, tyhjäkäynnillä alle
+    suositellun minimin (teho hieman pienempi, ei vaaraa).
+- **Merivaihteen jäähdytin on koneen lämmönvaihtimen jälkeen**, joten se saa koneen lämmittämää
+  vettä. Manuaali vaatii vain vettä ≥ 3 t/h ja öljyn lämpötilan ≤ 80 °C, eikä anna veden
+  tulolämpötilalle rajaa [manuaali Advance 300, tekniset tiedot kohdat 16–17]. Meriveden
+  lämpenemä koneen läpi kuormalla on **⚠ ei tiedossa**; vaihteen öljyn lämpötilaa seurataan
+  ensimmäisillä ajoilla. Jos öljy lämpenee liikaa, jäähdytin siirretään päähaarassa ennen koneen
+  lämmönvaihdinta.
+- **Vastus päähaarassa siirtää vettä pakosarjan haaraan.** Merivaihteen jäähdytin, EC100 ja
+  ohituksen T:t ovat vain päähaarassa, joten niiden painehäviö pienentää hieman koneen
+  lämmönvaihtimen osuutta. Siksi EC100:n vesiyhteet ja ohitus pidetään väljinä.
+- **Koneen jäähdytys on turvallisuuskriittinen.** Pätevän henkilön (esim. Caterpillar-huolto)
+  kannattaa tarkistaa kytkentä ennen rakentamista.
+
 ## 1. Liitännät koneessa
 
 | Kohde | Arvo | Lähde |
@@ -44,7 +92,10 @@ Huomioita [arvio]:
 
 - [x] Pakosarjan lähdön koko: 1" ulkohalkaisija [omistaja 2026-12-07]
 - [x] Minne pakosarjalta lähtevä vesi johdetaan: **laidan läpi**, pakosarjan 1":n lähtö yhtyy samaan 54 mm:n kupariputkeen, joka johtaa ulos hieman vesilinjan yläpuolelle (ei märkäpakoa) [omistaja 2026-12-08]
-- [ ] Kummalle puolelle EC100:aa pakosarjan T-haara tulee (ennen vai jälkeen jäähdyttimen ja mahdollisen ohituksen)
+- [ ] Päätä paluulinjan järjestys: suositus merivaihteen jäähdytin → EC100 ohituksineen → pakosarjan T-haara → laita, ks. [Linjan kulku](#linjan-kulku-karkea-suunnitelma-2026-12-08)
+- [ ] Virtauksen jako päähaaran ja pakosarjan 1":n haaran kesken
+- [ ] Meriveden lämpenemä koneen läpi kuormalla (merivaihteen jäähdyttimelle ja EC100:lle tulevan veden lämpötila)
+- [x] Veden reitti: suodatin → polttoaineenjäähdytin → pumppu → päähaara (lämmönvaihdin → merivaihteen jäähdytin) ja 1":n haara (pakosarja) → paluulinja [omistaja 2026-12-08]
 - [x] Ulostulon korkeus vesilinjasta: arviolta noin 40 cm [omistaja 2026-12-08]; sulkuventtiili ei ole välttämätön [arvio]
 - [ ] Veden reitti koneessa: kulkeeko vesi jälkijäähdyttimen (ahtimen puoli) kautta pakosarjalle
 - [x] ~~Letkutyyppi: märkäpakoletku~~: märkäpakoa ei ole, vesi menee laidan läpi; liitoksissa lyhyet merivesi- tai silikoniletkut [omistaja 2026-12-08]
