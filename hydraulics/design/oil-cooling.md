@@ -293,9 +293,31 @@ koneen ollessa sammutettuna (vaatisi oman merivesipumpun).
 3. **Merivesi** koneen merivesipiiristä **rinnakkaishaarana, jonka virtaus on rajoitettu**, ks.
    [Merivesi](#merivesi). **Päätetty 2026-12-07: sarjaan merivesipäälinjaan**, koska kannet
    ovat 1-vetoiset (85–170 l/min).
-4. **Liian kylmä öljy:** 5-asteinen merivesi voi keväällä pitää öljyn kylmänä. Tarvittaessa
-   merivesipuolelle käsiventtiili tai öljypuolelle termostaattinen ohitus (ohittaa jäähdyttimen alle
-   noin 40–45 °C:ssa).
+4. **Liian kylmä öljy** (päivitetty 2026-12-08 sarjakytkennän mukaan) [laskelma, arvio]:
+   - Sarjakytkennässä jäähdytin saa aina koko merivesivirran, eikä vesipuolta voi kuristaa
+     (koneen jäähdytys). Matka-ajossa lämpöä syntyy alle 1 kW, ja jäähdytin siirtää noin
+     0,15–0,2 kW jokaista öljyn ja meriveden lämpötilaeron astetta kohden (7–9 kW / 40 °C).
+     **Öljy jää siksi vain noin 5–10 °C merivettä lämpimämmäksi:** keväällä noin 10–15 °C,
+     kesällä noin 20–30 °C. Konehuoneen lämpö nostaa sitä hieman.
+   - **Komponenteille tämä ei ole vaarallista:** HVLP 32 valittiin juuri siksi, että se pysyy
+     kaikkien komponenttien rajoissa 0 °C:sta noin 72 °C:seen (5 °C:ssa noin 170 cSt; PVG 32 sallii
+     460, orbitroli noin 300, P1:n imu riittää), ks. [hydraulic-oil](hydraulic-oil.md). Kylmänä
+     paksu öljy myös avaa jäähdyttimen ohitusventtiilin (3–4 bar), jolloin osa öljystä ohittaa
+     jäähdyttimen.
+   - **Haitat:** (1) **kosteus:** säiliöön tiivistyvä vesi ei haihdu, jos öljy ei koskaan lämpene
+     (yleisohje noin 40–50 °C ajoittain [yleistieto, ⚠ tarkista]); vesi vanhentaa öljyä ja
+     syövyttää; (2) paksu öljy lisää paluupainetta ja häviöitä ja hidastaa hieman venttiilien ja
+     keulapotkurin vastetta; (3) jäähdytin tekee turhaa työtä juuri silloin, kun lämpöä ei tarvitse
+     poistaa.
+   - **Ratkaisu, joka ei koske merivesipuolta:** suunniteltu ohitusventtiili 3V1 vaihdetaan
+     **termostaattiseen ohitusventtiiliin**, jossa on myös paineohitus. Se ohjaa öljyn jäähdyttimen
+     ohi, kunnes öljy on noin 40–45 °C, ja jäähdyttimen kautta sen jälkeen. Merivesivirta pysyy
+     ennallaan, joten sarjakytkentäpäätös ei muutu. Malli ja hinta **⚠ ei tiedossa**.
+   - **Halpa lisäsuoja kosteutta vastaan:** säiliön huohottimeksi kuivainhuohotin
+     (silikageeli). Hinta **⚠ ei tiedossa**.
+   - **Suositus [arvio]:** termostaattinen ohitusventtiili. Jos se halutaan jättää pois, öljyn
+     lämpötila-anturi (päätetty 2026-10-23) näyttää ensimmäisellä kaudella, kuinka kylmänä öljy
+     pysyy, ja öljystä otetaan kauden lopussa vesinäyte.
 5. **Sinkkianodi** tarkistetaan ja vaihdetaan tarvittaessa ennen käyttöönottoa.
 6. **Paluulinja 1":n letkusta,** koska jäähdytin tulee 2–3 metrin päähän säiliöstä
    [omistaja 2026-10-26] (ks. [Paluulinjan letkukoko](#paluulinjan-letkukoko)).
@@ -500,5 +522,6 @@ koneella ei suositella, koska kone jää silloin ilman jäähdytystä.
 - [ ] Tarvitaanko käsiventtiilillinen hätäohitus jäähdyttimen ympäri (tukkeutuminen tai vuoto ajossa)
 - [x] Merivaihde jäähdytetään samasta merivesipiiristä omalla lämmönvaihtimellaan
 - [ ] Paluulinjojen yhdistäminen ja ohitusventtiilin valinta
-- [ ] Tarvitaanko termostaattinen ohitus kylmän meriveden aikaan
+- [ ] Termostaattinen ohitusventtiili (ohitus alle noin 40–45 °C, myös paineohitus) 3V1:n tilalle: suositeltu 2026-12-08, sarjakytkennässä öljy jää matka-ajossa noin 5–10 °C merivettä lämpimämmäksi; malli ja hinta
+- [ ] Kuivainhuohotin säiliöön (kosteus)
 - [ ] Bowmanin asennusohje (HOC IOMG): asennusasento, tyhjennystulpat ja talvisäilytys; kohta 8 perustuu hakutulosten tiivistelmään
