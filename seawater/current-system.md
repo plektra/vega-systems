@@ -21,7 +21,7 @@ Merivesipumppu ja piirin jäähdyttimet: ks. [vessel/README.md](../vessel/README
 |---|---|---|
 | Merivesiläpivienti → tulolinja 2" | Läpivientiin tarvitaan **letkuyhde 2":n letkulle** (kirjattu sanelusta "Merviasi läpivientiin"; tulkittu meriveden tulon läpivienniksi, **⚠ tarkista**). Läpiviennin kierre **2" NPT** [omistaja 2026-12-07]. Sopiva letkuyhde: **Groco PTH-2000** [omistaja 2026-12-07]. NPT on amerikkalainen kartiokierre: eurooppalaiset veneosat ovat yleensä BSP-kierteisiä (2": 11 kierrettä/tuuma, NPT 11,5), eivätkä ne tiivisty keskenään, joten letkuyhteen pitää olla nimenomaan 2" NPT -ulkokierteinen [arvio]. Materiaaliksi pronssi tai DZR-messinki (ei tavallista messinkiä, joka sinkkikatoaa meressä) [arvio]. **Kierre tiivistetään pellavalla ja putkikitillä** (omasta takaa) [omistaja 2026-12-08]: ohut kerros pellavaa myötäpäivään, ensimmäinen kierre paljaaksi, pellavalle tarkoitettu kitti (esim. Unipak, Fermit), maltillinen kiristys, koska kartiokierre ja vedessä turpoava pellava voivat haljaista pronssiosan; liitos tarkistetaan vesillelaskun jälkeen [arvio] | [omistaja 2026-12-07], [omistaja 2026-12-08] |
 | Hydrauliöljyn jäähdytin Bowman EC100 | **Sarjaan merivesipäälinjaan**, koko virtaus jäähdyttimen läpi; rinnakkaishaaraa ei tehdä (päätös 2026-12-07). 1-vetoinen; nykyiset valurautakannet romutetaan (päätös 2026-12-07), uusien kansien vesiyhteen koko **⚠ ei tiedossa**. **Paikka: merivesilinjan loppupää, juuri ennen laidan ulostuloa** [omistaja 2026-12-08]; jäähdytin asennetaan ulostuloa alemmas, jotta se pysyy täynnä vettä [arvio]. Mahdollinen hätäohitus: 1 1/2":n (vähintään 1 1/4") palloventtiili jäähdyttimen ympäri, päättämättä [laskelma]. Ks. [oil-cooling](../hydraulics/design/oil-cooling.md#merivesi) | [omistaja 2026-12-07], [omistaja 2026-12-08] |
-| Meriveden ulostulo | Vesi johdetaan **laidan läpiviennin kautta ulos hieman vesilinjan yläpuolelle**. Läpiviennin koko ja sulkuventtiili **⚠ ei tiedossa** | [omistaja 2026-12-08] |
+| Meriveden ulostulo | Vesi johdetaan **54 mm:n kupariputkella laidan läpi ulos hieman vesilinjan yläpuolelle**. Linjan loppupää on 54 mm:n kupariputkea; letkua käytetään vain lyhyinä pätkinä liitoksissa. **Ulostulossa ei ole sulkuventtiiliä eikä takaiskuventtiiliä**, pelkkä suora putki ulos. Pakosarjan 1":n lähtö yhtyy samaan putkeen. Huom. [yleistieto, arvio]: lähellä vesilinjaa oleva avoin läpivienti voi jäädä veden alle kuormattuna, kallistuessa tai aallokossa, jolloin sisäpuolen liitosletkun pettäminen päästää vettä alukseen; sulkuventtiili ulostuloon tai putken nosto selvästi vesilinjan yläpuolelle ennen laitaa kannattaa harkita. Putken korkeus vesilinjasta **⚠ ei tiedossa** | [omistaja 2026-12-08] |
 | Pakosarjan lähtö (1") → kupariputki 54 mm | Pakosarjalta tuleva linja liitetään **T-haaralla** 54 mm:n kupariputkeen (sanelun "THR:llä" tarkoitti T-haaraa [omistaja 2026-12-08]). Käytetään **valmista supistavaa T:tä** (54 mm × noin 1") [omistaja 2026-12-08] | [omistaja 2026-12-07] |
 
 ## 2. Veneellä olevat osat
@@ -43,9 +43,11 @@ Huomioita [arvio]:
 ## 3. Avoimet kysymykset
 
 - [x] Pakosarjan lähdön koko: 1" ulkohalkaisija [omistaja 2026-12-07]
-- [ ] Minne pakosarjalta lähtevä vesi johdetaan (märkäpakoon vai laidan läpi) ja letkun pituus; päälinja menee laidan läpi hieman vesilinjan yläpuolelle [omistaja 2026-12-08], koskeeko sama pakosarjan vettä, **⚠ tarkista**
+- [x] Minne pakosarjalta lähtevä vesi johdetaan: **laidan läpi**, pakosarjan 1":n lähtö yhtyy samaan 54 mm:n kupariputkeen, joka johtaa ulos hieman vesilinjan yläpuolelle (ei märkäpakoa) [omistaja 2026-12-08]
+- [ ] Kummalle puolelle EC100:aa pakosarjan T-haara tulee (ennen vai jälkeen jäähdyttimen ja mahdollisen ohituksen)
+- [ ] Ulostulon korkeus vesilinjasta; harkitaanko sulkuventtiiliä ulostuloon
 - [ ] Veden reitti koneessa: kulkeeko vesi jälkijäähdyttimen (ahtimen puoli) kautta pakosarjalle
-- [ ] Letkutyyppi: merivesiletku ennen pakoon suihkutusta, märkäpakoletku (SAE J2006) sen jälkeen
+- [x] ~~Letkutyyppi: märkäpakoletku~~: märkäpakoa ei ole, vesi menee laidan läpi; liitoksissa lyhyet merivesi- tai silikoniletkut [omistaja 2026-12-08]
 - [ ] Talvityhjennyksen kohta linjassa
 - [x] Läpiviennin kierrekoko: 2" NPT [omistaja 2026-12-07]
 - [x] Läpiviennin kierteen tiivistys: pellava ja putkikitti, omasta takaa [omistaja 2026-12-08]
@@ -55,7 +57,7 @@ Huomioita [arvio]:
 - [x] Kupariputken (54 mm) hankinta: putkea on omasta takaa [omistaja 2026-12-08]
 - [x] Joustoletku läpiviennistä raakavesisuodattimelle: on omasta takaa [omistaja 2026-12-08]
 - [ ] Raakavesisuodattimen malli ja liitäntäkoot
-- [ ] Kupariputken käyttökohde: pakosarjan lähtö liitetään siihen; mikä linja kupariputki on ja minne se johtaa
+- [x] Kupariputken käyttökohde: merivesilinjan loppupää, joka johtaa laidan läpi ulos; pakosarjan lähtö liitetään siihen [omistaja 2026-12-08]
 - [x] Pakosarjan lähdön liitos kupariputkeen: T-haara [omistaja 2026-12-08]
 - [x] T-haaran toteutus: **valmis supistava T** juotetaan 54 mm:n kupariputkeen [omistaja 2026-12-08]
 - [ ] Supistavan T:n haaran koko: kupariosat ovat metrisiä (esim. 54 × 28 mm), eikä 1" (25,4 mm) ole vakiokoko. Haaran tai siihen juotettavan putkenpätkän pitää sopia pakosarjalta tulevan 1":n letkun sisähalkaisijaan [arvio]; letkun koko **⚠ tarkista** ennen tilausta
@@ -69,6 +71,6 @@ Huomioita [arvio]:
 - [ ] Meriveden tulolinjan 2": ulko- vai sisähalkaisija
 - [ ] Merivaihteen jäähdyttimen materiaalit (valurautaiset kannet syöpyvät merivedessä kuten EC100:n) ja kunto: avataan ja tarkistetaan
 - [x] Hydrauliöljyn jäähdyttimen (EC100) paikka sarjassa: linjan loppupää ennen laidan ulostuloa [omistaja 2026-12-08]
-- [ ] EC100:n liitokset päälinjaan ja uusien kansien vesiyhteen koko; mikä putkikoko linjan loppupäässä on (54 mm:n kupari?)
-- [ ] Laidan ulostulon läpiviennin koko ja sulkuventtiili
+- [ ] EC100:n liitokset 54 mm:n kupariputkeen (linjan loppupää on 54 mm:n kuparia [omistaja 2026-12-08]) ja uusien kansien vesiyhteen koko
+- [x] Laidan ulostulo: suora 54 mm:n putki, ei sulku- eikä takaiskuventtiiliä [omistaja 2026-12-08]
 - [x] Merivesipumpun putken 44,5 mm on ulkohalkaisija [omistaja 2026-12-07]

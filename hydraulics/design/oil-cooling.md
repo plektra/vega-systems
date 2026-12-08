@@ -451,15 +451,24 @@ Seuraukset ja tarkistettavat asiat [arvio]:
     nousee jäähdyttimen jälkeen ulostulolle (tai jäähdytin asennetaan lähtöpää ylöspäin).
     Puoliksi tyhjä jäähdytin syöpyy vesirajasta ja jäähdyttää huonosti seuraavalla käynnistyksellä.
   - Alimpaan kohtaan tyhjennys talvea varten.
+  - **Ulostulo on suora 54 mm:n putki ilman sulku- tai takaiskuventtiiliä** [omistaja 2026-12-08].
+    Jäähdytin ja sen liitosletkut ovat siis suoraan yhteydessä mereen aina, kun ulostulo on veden
+    alla (kuorma, kallistus, aallokko). Liitosletkuihin kaksi kiristintä, ja ks. huomio
+    sulkuventtiilistä: [seawater](../../seawater/current-system.md).
+  - **Pakosarjan 1":n vesi yhtyy samaan 54 mm:n putkeen** [omistaja 2026-12-08]. Suositus [arvio]:
+    T-haara jäähdyttimen ja ohituksen **jälkeen** (ulostulon puolelle), jolloin pakosarjan lämmin
+    vesi ei kulje jäähdyttimen läpi ja jäähdyttimen virtaus jää suurilla kierroksilla hieman
+    pienemmäksi. Pakosarjan haaran osuus virtauksesta **⚠ ei tiedossa**.
 - **Hätäohitus (harkittava; mitoitus 2026-12-08)** [laskelma, arvio]: käsiventtiilillä suljettava
   ohitus jäähdyttimen ympäri antaa mahdollisuuden ohittaa tukkeutunut jäähdytin ajossa. Kyse ei ole
   rinnakkaishaarasta (venttiili on normaalisti kiinni). Päättämättä.
   - **Toteutus:** kaksi T-haaraa päälinjaan jäähdyttimen molemmin puolin, niiden väliin
     ohitusputki ja **yksi pronssinen täysaukkoinen palloventtiili**. Jäähdyttimen linjaan **ei
     sulkuventtiilejä**: silloin mikään venttiilin asento ei voi katkaista koneen jäähdytysvettä.
-    Jos päälinja on tässä kohdassa 54 mm:n kupariputkea (**⚠ tarkista**), sopivat osat ovat
-    supistavat T:t 54 × 42 × 54 mm, 42 mm:n kupariputki ja 1 1/2":n venttiili juotettavilla
-    kierreyhteillä.
+    Päälinja on tässä kohdassa **54 mm:n kupariputkea** [omistaja 2026-12-08], joten sopivat osat
+    ovat supistavat T:t 54 × 42 × 54 mm, 42 mm:n kupariputki ja 1 1/2":n venttiili juotettavilla
+    kierreyhteillä. Kupariputkea ja supistavia T:itä käytetään linjassa muutenkin
+    ([seawater](../../seawater/current-system.md)).
   - **Koko:** ohituksen pitää viedä koko pumpun tuotto, kun jäähdytin on tukossa. Oletukset:
     190 l/min (1800 rpm, **⚠ vahvistamatta**), T-haarat, venttiili ja mutkat yhteensä
     kertavastuskerroin noin 4, päälinjan sisähalkaisija noin 45 mm (2,0 m/s).
