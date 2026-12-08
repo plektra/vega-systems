@@ -436,7 +436,7 @@ Seuraukset ja tarkistettavat asiat [arvio]:
 - **Painehäviö** 1-vetoisessa täydellä virtauksella on **⚠ ei tiedossa** (luettelossa vain
   3-vetoisen arvot 0,05–0,19 bar). Se lisää merivesipumpun vastapainetta.
 - **Paikka sarjassa: merivesilinjan loppupää, juuri ennen laidan ulostuloa** [omistaja 2026-12-08].
-  Vesi poistuu laidan läpiviennistä hieman vesilinjan yläpuolelta. Seuraukset [arvio]:
+  Vesi poistuu laidan läpiviennistä arviolta noin 40 cm vesilinjan yläpuolelta [omistaja 2026-12-08]. Seuraukset [arvio]:
   - Jäähdytin on koneen lämmönvaihtimen ja merivaihteen jäähdyttimen jälkeen, joten hydrauliikan
     lämpö ei päädy niiden jäähdytysveteen.
   - Linjan lopussa vesipuolen paine on pienin (lähellä ilmanpainetta). Öljypuolen paine on
@@ -452,9 +452,10 @@ Seuraukset ja tarkistettavat asiat [arvio]:
     Puoliksi tyhjä jäähdytin syöpyy vesirajasta ja jäähdyttää huonosti seuraavalla käynnistyksellä.
   - Alimpaan kohtaan tyhjennys talvea varten.
   - **Ulostulo on suora 54 mm:n putki ilman sulku- tai takaiskuventtiiliä** [omistaja 2026-12-08].
-    Jäähdytin ja sen liitosletkut ovat siis suoraan yhteydessä mereen aina, kun ulostulo on veden
-    alla (kuorma, kallistus, aallokko). Liitosletkuihin kaksi kiristintä, ja ks. huomio
-    sulkuventtiilistä: [seawater](../../seawater/current-system.md).
+    Ulostulo on noin 40 cm vesilinjan yläpuolella, joten se jää veden alle vain kovassa
+    aallokossa tai suuressa kallistumassa; sulkuventtiili ei ole välttämätön [arvio].
+    Liitosletkuihin kaksi kiristintä. Noin 40 cm:n nostokorkeus lisää merivesipumpun vastapainetta
+    vain noin 0,04 bar [laskelma].
   - **Pakosarjan 1":n vesi yhtyy samaan 54 mm:n putkeen** [omistaja 2026-12-08]. Suositus [arvio]:
     T-haara jäähdyttimen ja ohituksen **jälkeen** (ulostulon puolelle), jolloin pakosarjan lämmin
     vesi ei kulje jäähdyttimen läpi ja jäähdyttimen virtaus jää suurilla kierroksilla hieman
