@@ -181,6 +181,23 @@ Suunnitelma [omistaja 2026-12-08], osat ja huomiot [arvio]:
     vasta pienessä huoltohaarassa (1":n NPT–BSP-nippoja saa Suomesta). Ruostumaton nippa
     pronssiosien välissä vesilinjan alapuolella on huonoin vaihtoehto (rakokorroosio kierteissä
     ja galvaaninen pari); 304 ei kelpaa meriveteen lainkaan.
+- **Pronssinen T-kappale 1":n haaralla, hakutulokset 2026-12-09** (hakukoneen tiivistelmistä,
+  sivuja ei avattu; hinnat, seos ja toimitus Suomeen **⚠ tarkista**):
+  - [Legend Valve 2 × 2 × 1"](https://m.ferguson.com/product/legend-valve-fitting-2-x-2-x-1-in-threaded-bronze-reducing-tee-l310435nl/_/R-5077750):
+    valettu lyijytön pronssi, kolme NPT-sisäkierrettä, Ferguson (Yhdysvallat). Juuri haettu
+    osa; hinta **⚠ ei tiedossa**.
+  - [LFS Marine: pronssinen T 2" NPT](https://www.lfsmarineoutdoor.com/Bronze-Pipe-Tees)
+    (tasakokoinen, tuotenumero 44-258) ja West Marinen
+    [Seafit-pronssi-T:t](https://www.westmarine.com/seafit-bronze-tee-fittings-npt-P011_332_001_011.html):
+    venealan tasakokoisia NPT-T:itä; haara supistetaan pronssisella supistusnipalla 2" → 1".
+  - Kaksoisnippa: [Groco PN-2000](https://www.lifeofsailing.com/products/groco-bronze-pipe-nipple-2-npt-pn-2000),
+    pronssi, 2" NPT.
+  - BSP-kierteisenä löytyi Maestrinin pronssisia tasakokoisia T:itä
+    ([ASAP Supplies](https://asap-supplies.com/products/maestrini-bronze-equal-tee-fitting-female-ports-1-bsp-415105),
+    Iso-Britannia), mutta ei 2":n T:tä 1":n haaralla.
+  - **Suositus [arvio]:** tasakokoinen 2":n NPT-pronssi-T ja pronssinen supistusnippa on
+    helpoimmin saatava yhdistelmä, ja sen voi tilata samalta venealan myyjältä kuin letkukaran
+    ja kaksoisnipan.
 - Groco myy tähän tarkoitukseen myös valmista huoltosovitetta (SSC-sarja); sopivuus ja hinta
   **⚠ tarkista**, jos omista osista ei saada NPT-yhteensopivaa kokoonpanoa.
 
