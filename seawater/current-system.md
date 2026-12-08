@@ -30,7 +30,7 @@ merivaihteen jäähdyttimen jälkeen; arvio alla, ei vielä päätös]:
 |---|---|---|
 | a) Pakosarjan T-haara | **Heti merivaihteen jäähdyttimen jälkeen** [omistaja 2026-12-08] | Käy hyvin. Merivaihteen jäähdytin saa edelleen vain päähaaran veden ilman pakosarjan lämpöä |
 | b) EC100 | **T-haaran jälkeen**, viimeisenä ennen laitaa | EC100 saa koko pumpun tuoton ja mukana pakosarjan lämpimän veden, ks. alla |
-| c) Ohitus | **Yksi ohitus, vain EC100:n ympäri:** T:t 54 × 42 × 54 mm, 42 mm:n kupariputki ja 1 1/2":n pronssinen palloventtiili (normaalisti kiinni). Ei sulkuventtiilejä jäähdyttimien linjaan | Mikään venttiilin asento ei voi katkaista koneen jäähdytysvettä. Merivaihteen jäähdytintä ei ohiteta: se on vaihteen vakio-osa 44 mm:n yhteillä, ja ohitettuna vaihde jäisi ilman jäähdytystä. Mitoitus: [oil-cooling](../hydraulics/design/oil-cooling.md#merivesi) |
+| c) Ohitus | **Uuden jäähdyttimen kanssa ohitusta ei tarvita** (omistajat hankkivat luultavasti uuden [omistaja 2026-12-08]; arvio). Jos ohitus silti tehdään: yksi ohitus, vain EC100:n ympäri: T:t 54 × 42 × 54 mm, 42 mm:n kupariputki ja 1 1/2":n pronssinen palloventtiili (normaalisti kiinni). Ei sulkuventtiilejä jäähdyttimien linjaan | Mikään venttiilin asento ei voi katkaista koneen jäähdytysvettä. Merivaihteen jäähdytintä ei ohiteta: se on vaihteen vakio-osa 44 mm:n yhteillä, ja ohitettuna vaihde jäisi ilman jäähdytystä. Mitoitus: [oil-cooling](../hydraulics/design/oil-cooling.md#merivesi) |
 
 Huomioita [arvio, laskelma]:
 
@@ -130,6 +130,6 @@ Huomioita [arvio]:
 - [ ] Meriveden tulolinjan 2": ulko- vai sisähalkaisija
 - [ ] Merivaihteen jäähdyttimen materiaalit (valurautaiset kannet syöpyvät merivedessä kuten EC100:n) ja kunto: avataan ja tarkistetaan
 - [x] Hydrauliöljyn jäähdyttimen (EC100) paikka sarjassa: linjan loppupää ennen laidan ulostuloa [omistaja 2026-12-08]
-- [ ] EC100:n liitokset 54 mm:n kupariputkeen (linjan loppupää on 54 mm:n kuparia [omistaja 2026-12-08]) ja uusien kansien vesiyhteen koko
+- [ ] EC100:n liitokset 54 mm:n kupariputkeen: uudessa EC100-890-2:ssa on yhteet 45 mm:n letkulle [hakutulos, **⚠ tarkista**], joten liitokseen sopivat samat 45/54-supistusletkut kuin merivaihteen jäähdyttimellä (2 kpl lisää) [arvio]; (linjan loppupää on 54 mm:n kuparia [omistaja 2026-12-08]) ja uusien kansien vesiyhteen koko
 - [x] Laidan ulostulo: suora 54 mm:n putki, ei sulku- eikä takaiskuventtiiliä [omistaja 2026-12-08]
 - [x] Merivesipumpun putken 44,5 mm on ulkohalkaisija [omistaja 2026-12-07]

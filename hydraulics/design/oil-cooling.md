@@ -473,6 +473,13 @@ Seuraukset ja tarkistettavat asiat [arvio]:
 - **Hätäohitus (harkittava; mitoitus 2026-12-08)** [laskelma, arvio]: käsiventtiilillä suljettava
   ohitus jäähdyttimen ympäri antaa mahdollisuuden ohittaa tukkeutunut jäähdytin ajossa. Kyse ei ole
   rinnakkaishaarasta (venttiili on normaalisti kiinni). Päättämättä.
+  - **Uuden jäähdyttimen kanssa ohitus ei ole tarpeen** [arvio 2026-12-08]: omistajat hankkivat
+    luultavasti kokonaan uuden jäähdyttimen vanhan tilalle [omistaja 2026-12-08]. Ohituksen
+    pääperuste oli vanhan jäähdyttimen kunto (1988, osa putkista lähes tukossa). Uudessa
+    1-vetoisessa jäähdyttimessä on puhtaat putket ja 45 mm:n vesiyhteet, ja raakavesisuodatin on
+    sen edellä, joten tukkeutumisriski on pieni. Ohituksen voi jättää pois (säästyy kaksi T:tä,
+    venttiili ja putki) ja lisätä myöhemmin, jos tarvetta ilmenee. Jäljelle jäävä hyöty olisi
+    vain 1800 rpm:n virtauksen rajoittaminen alle 170 l/min, ja ylitys on jo hyväksytty.
   - **Toteutus:** kaksi T-haaraa päälinjaan jäähdyttimen molemmin puolin, niiden väliin
     ohitusputki ja **yksi pronssinen täysaukkoinen palloventtiili**. Jäähdyttimen linjaan **ei
     sulkuventtiilejä**: silloin mikään venttiilin asento ei voi katkaista koneen jäähdytysvettä.
@@ -569,7 +576,7 @@ koneella ei suositella, koska kone jää silloin ilman jäähdytystä.
 - [x] Vetojen määrä: **1-vetoinen**, kansissa ei väliseiniä [omistaja 2026-12-07]
 - [x] Päätykansien materiaali: **valurauta**, syöpyneet [omistaja 2026-12-07]
 - [x] Uuden 1-vetoisen EC100:n hinta: EC100-890-2 noin 226 £ (Lancing Marine) – 473 € [hakutulos 2026-12-07, **⚠ tarkista**]
-- [ ] EC100-890-2:n tilaus: vahvista 1-vetoisuus, ALV, rahti ja öljypuolen paineluokka
+- [ ] EC100-890-2:n tilaus (omistajat hankkivat luultavasti kokonaan uuden jäähdyttimen [omistaja 2026-12-08]; ei vielä päätös): vahvista 1-vetoisuus, ALV, rahti ja öljypuolen paineluokka
 - [ ] Uudet päätykannet: sopiiko EC003-1040NB (tai muu pronssinen 1-vetoinen merivesikansi) koodin 3249-2 runkoon, vesiyhteen koko ja hinta (nykyiset romutetaan, päätös 2026-12-07)
 - [x] ~~Nykyisten kansien seinämänvahvuus~~: kannet romutetaan (päätös 2026-12-07)
 - [ ] Tukkeutuneiden putkien määrä ja aukeavatko ne puhdistamalla (muuten tulppaus)
@@ -584,7 +591,7 @@ koneella ei suositella, koska kone jää silloin ilman jäähdytystä.
 - [ ] Meriveden lämpenemä koneen läpi (jäähdyttimelle tulevan veden lämpötila kuormalla)
 - [ ] Jäähdyttimen korkeus laidan ulostuloon nähden: valitaan joko kokonaan tyhjenevä (ulostuloa ylempänä, jatkuva lasku) tai aina täynnä pysyvä (ulostuloa alempana) asennus, ei puoliksi tyhjenevää
 - [ ] Merivesipumpun todellinen tuotto 1800 rpm:llä (ylittääkö 1-vetoisen rajan 170 l/min)
-- [ ] Tarvitaanko käsiventtiilillinen hätäohitus jäähdyttimen ympäri (tukkeutuminen ajossa); mitoitussuositus 1 1/2" (vähintään 1 1/4"), ks. [Merivesi](#merivesi)
+- [ ] Tarvitaanko käsiventtiilillinen hätäohitus jäähdyttimen ympäri (tukkeutuminen ajossa): uuden jäähdyttimen kanssa ei tarpeen [arvio 2026-12-08]; jos tehdään, mitoitussuositus 1 1/2" (vähintään 1 1/4"), ks. [Merivesi](#merivesi)
 - [x] Merivaihde jäähdytetään samasta merivesipiiristä omalla lämmönvaihtimellaan
 - [ ] Paluulinjojen yhdistäminen ja ohitusventtiilin valinta
 - [ ] Termostaattinen ohitusventtiili (ohitus alle noin 40–45 °C, myös paineohitus) 3V1:n tilalle: suositeltu 2026-12-08, sarjakytkennässä öljy jää matka-ajossa noin 5–10 °C merivettä lämpimämmäksi; malli ja hinta
