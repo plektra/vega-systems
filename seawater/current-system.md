@@ -1,6 +1,6 @@
 # Vega — merivesilinjojen nykytila
 
-> **Tila:** Runko, aloitettu 2026-12-07, päivitetty 2026-12-08 (myös ulostulo ja EC100:n paikka). Mitat ovat ulkohalkaisijoita. Merivesilinjoja suunnitellaan; täydennä tietojen
+> **Tila:** Runko, aloitettu 2026-12-07, päivitetty 2026-12-08 (myös ulostulo, EC100:n paikka ja lämpötila-anturien tarkennus). Mitat ovat ulkohalkaisijoita. Merivesilinjoja suunnitellaan; täydennä tietojen
 > karttuessa.
 
 Merivesipumppu ja piirin jäähdyttimet: ks. [vessel/README.md](../vessel/README.md).
@@ -78,7 +78,7 @@ osoitin. Suositus [arvio; hinnat ja painetasot **⚠ ei tiedossa**]:
 | Prioriteetti | Anturi | Paikka | Mitä se paljastaa |
 |---|---|---|---|
 | 1 | **Paineanturi**, 4–20 mA, alue noin 0–2,5 bar, merivettä kestävä | heti raakavesipumpun jälkeen, ennen haarautumista | Paine alle odotetun: impelleri rikki, pohjaventtiili kiinni, suodatin tukossa tai imuvuoto. Paine yli odotetun: tukos pumpun jälkeen (esim. EC100 tai merivaihteen jäähdytin) |
-| 2 | **Lämpötila-anturi** putken pintaan | paluulinjan 54 mm:n kupariputki ennen ulostuloa | Veden lämpeneminen tavallista enemmän kertoo vähentyneestä virtauksesta; halpa varmistus |
+| 2 | **Kaksi lämpötila-anturia** putken pintaan (tarkennettu 2026-12-08, ks. alla) | paluulinjan 54 mm:n kupariputki pakosarjan T-haaran jälkeen ennen ulostuloa; toinen imupuolelle ennen pumppua (meren lämpötila) | Lämpötilaero imu- ja paluupuolen välillä kasvaa samalla kuormalla, kun virtaus heikkenee (impelleri kuluu, linja tukkeutuu); halpa varmistus |
 | 3 | Alipainemittari tai -anturi | imupuoli suodattimen jälkeen | Suodattimen tukkeutuminen ennen kuin se haittaa |
 
 - Paine riippuu kierroksista (suunnilleen kierrosten neliössä), joten hälytysraja verrataan
@@ -91,6 +91,24 @@ osoitin. Suositus [arvio; hinnat ja painetasot **⚠ ei tiedossa**]:
 - Paineanturi pienentää myös EC100:n ohituksen tarvetta: tukkeutuminen näkyy paineen nousuna
   ennen kuin koneen jäähdytys kärsii.
 - Koneen oma jäähdytysnesteen lämpöhälytys on edelleen viimeinen varmistus.
+
+**Lämpötila-anturit, tarkennus 2026-12-08** [arvio; hinnat **⚠ ei tiedossa**, ei haettu]:
+
+- **Putken pintaan, ei putken läpi:** linjaan ei tule uutta reikää eikä vuotokohtaa, eikä anturi
+  ole meriveden kanssa tekemisissä. Kupariputki johtaa lämpöä hyvin, joten eristetty pinta-anturi
+  näyttää arviolta 1–2 °C:n tarkkuudella veden lämpötilan.
+- **Anturi:** DS18B20 ruostumattomassa kuoressa (muutama euro, samaa tyyppiä kuin veneen muut
+  lämpöanturit). Vaihtoehto: lämmitysalan putken pintaan kiinnitettävä PT1000- tai NTC-anturi.
+- **Kiinnitys:** anturi putken kylkeä vasten, väliin lämpötahnaa, kiinni kahdella kiristimellä
+  tai putkikiinnikkeellä ja päälle putkieristettä, ettei konehuoneen ilma vääristä lukemaa.
+- **Paikat:** (1) 54 mm:n kupariputki pakosarjan T-haaran jälkeen, jolloin mitataan koko linjan
+  sekoittunut vesi. EC100 lämmittää vettä matka-ajossa vain noin 0,1 °C (alle 1 kW, noin
+  150 l/min) [laskelma], joten lukema kertoo käytännössä myös EC100:lle tulevan veden lämpötilan.
+  (2) Imupuoli ennen pumppua, jolloin mitataan meren lämpötila.
+- **Kytkentä:** koneen anturinodeen S1 (merivesihälytys N-20). Tukeeko HALMET suoraan DS18B20:n
+  1-Wire-väylää, **⚠ tarkista**; muuten PT1000 tai NTC HALMETin vastustuloon.
+- **Hälytysrajat:** normaalit lämpötilat ja lämpötilaerot mitataan ensimmäisellä kaudella eri
+  kierroksilla, ja rajat asetetaan vasta sitten.
 
 ## 1. Liitännät koneessa
 
@@ -147,7 +165,8 @@ Huomioita [arvio]:
 - [x] Kupariputken (54 mm) hankinta: putkea on omasta takaa [omistaja 2026-12-08]
 - [x] Joustoletku läpiviennistä raakavesisuodattimelle: on omasta takaa [omistaja 2026-12-08]
 - [ ] Raakavesisuodattimen malli ja liitäntäkoot
-- [ ] Päätä merivesilinjan valvonta: paineanturi pumpun jälkeen ja lämpötila-anturi paluulinjaan, ks. [Valvonta](#valvonta-ehdotus-2026-12-08-ei-päätetty)
+- [ ] Tarkista, tukeeko HALMET DS18B20-antureita (1-Wire)
+- [ ] Päätä merivesilinjan valvonta: paineanturi pumpun jälkeen ja kaksi pinta-lämpötila-anturia (paluulinja ja imupuoli), ks. [Valvonta](#valvonta-ehdotus-2026-12-08-ei-päätetty)
 - [x] Kupariputken käyttökohde: merivesilinjan loppupää, joka johtaa laidan läpi ulos; pakosarjan lähtö liitetään siihen [omistaja 2026-12-08]
 - [x] Pakosarjan lähdön liitos kupariputkeen: T-haara [omistaja 2026-12-08]
 - [x] T-haaran toteutus: **valmis supistava T** juotetaan 54 mm:n kupariputkeen [omistaja 2026-12-08]
