@@ -1,6 +1,6 @@
 # NMEA 2000 ja CAN-väylät: laiteluettelo ja luotettava väylä
 
-> **Tila:** Selvitys ja laiteluettelon ensimmäinen versio, aloitettu 2026-11-07, päivitetty 2026-12-08 (pakokaasun lämpötila-anturi, N-20c), 2026-11-13 (vaihteen paineanturit; 2026-11-08: Pi:n CAN-HAT, ei koneen väylää, Cerbo GX MK2, 12 V harkinnassa). **Mitään ei ole
+> **Tila:** Selvitys ja laiteluettelon ensimmäinen versio, aloitettu 2026-11-07, päivitetty 2026-12-08 (kierrosanturi on jo asennettu, haaroitus; pakokaasun lämpötila-anturi, N-20c), 2026-11-13 (vaihteen paineanturit; 2026-11-08: Pi:n CAN-HAT, ei koneen väylää, Cerbo GX MK2, 12 V harkinnassa). **Mitään ei ole
 > päätetty.** Luettelossa on omistajien kertomat laitteet, muiden dokumenttien jo suunnittelemat
 > anturit ja Clauden ehdotukset; sarake *Tila* kertoo, kumpi on kyseessä. Luettelo täydentyy, kun
 > laitteita valitaan.
@@ -97,7 +97,7 @@ tai Signal K:n kautta.
 
 | Tunnus | Mittaus | Paikka | Liitäntä | PGN:t / tieto | Tila | Lähde |
 |---|---|---|---|---|---|---|
-| (N-03) | Kierrokset: **vauhtipyörän kotelossa on valmis paikka magneettianturille, mutta anturia ei ole** [omistaja 2026-11-08]; suositus [arvio] asentaa siihen magneettinen tai Hall-kierrosanturi, joka laskee käynnistyshammaskehän hampaita (hammaskehässä **126 hammasta**, SAE No. 3 -kotelo [omistaja 2026-11-08, koneen manuaali]; anturipaikan kierteen koko **⚠ ei tiedossa**). Taajuus = 126 × rpm / 60: käynnistyksessä noin 150 rpm → noin 315 Hz, tyhjäkäynti 700 rpm → 1 470 Hz, suurin 2400 rpm → 5 040 Hz [laskelma]; ESP32:n pulssilaskuri (PCNT) riittää hyvin. Varavaihtoehto laturin W-liitäntä (epätarkempi, riippuu hihnasta ja välityksestä); öljynpaine ja jäähdytysnesteen lämpötila (omat anturit; nykyisten mittarien anturien rinnalle kytkeminen voi vääristää mittarien lukemia **⚠ tarkista**), käyttötunnit laskettuna kierroksista. Polttoaineen kulutus vain erillisellä virtausmittarilla | CAT 3126B | node | 127488, 127489 | ehdotus | [omistaja 2026-11-08] |
+| (N-03) | Kierrokset: **vauhtipyörän kotelossa on jo kierrosanturi** [omistaja 2026-12-08] (aiempi tieto, ettei anturia ole [omistaja 2026-11-08], oli virheellinen). Suositus [arvio]: haaroitetaan nykyisen anturin signaali nodelle (ks. *Kierrosanturin signaalin haaroitus* alla); anturi laskee käynnistyshammaskehän hampaita (**126 hammasta**, SAE No. 3 -kotelo [omistaja 2026-11-08, koneen manuaali]). Anturin tyyppi (2- vai 3-johtiminen) ja mihin se on nyt kytketty **⚠ ei tiedossa**. Taajuus = 126 × rpm / 60: käynnistyksessä noin 150 rpm → noin 315 Hz, tyhjäkäynti 700 rpm → 1 470 Hz, suurin 2400 rpm → 5 040 Hz [laskelma]; ESP32:n pulssilaskuri (PCNT) riittää hyvin. Varavaihtoehto laturin W-liitäntä (epätarkempi, riippuu hihnasta ja välityksestä); öljynpaine ja jäähdytysnesteen lämpötila (omat anturit; nykyisten mittarien anturien rinnalle kytkeminen voi vääristää mittarien lukemia **⚠ tarkista**), käyttötunnit laskettuna kierroksista. Polttoaineen kulutus vain erillisellä virtausmittarilla | CAT 3126B | node | 127488, 127489 | ehdotus | [omistaja 2026-11-08], [omistaja 2026-12-08] |
 | N-20 | Koneen ja vaihteiston lisäanturit: vaihteiston öljynpaine ja -lämpötila, pakosarjan tai pakokaasun lämpötila, merivesivirtaus / impellerihälytys | konehuone | node | 127493, 130312/130316 | ehdotus | – |
 | N-20b | **Vaihteen asento ja kytkinpaine** Q06-suuntaventtiilin lisäulostuloista (M14×1,5, nyt tulpattu): paineanturi tai painekytkin ulostuloihin *ahead oil* (7) ja *astern oil* (14), valinnaisesti työpaine (8) ja voitelupaine (12). Ks. [Vaihteen paineanturit](#vaihteen-paineanturit-lisätty-2026-11-13) | vaihteisto | node | 127493 (vaihde ja öljynpaine), 130316 | ehdotus | [omistaja 2026-11-13], [manuaali Advance Q06, s. 5–6] |
 | N-20c | **Pakokaasun lämpötila** (ehdotus 2026-12-08, ks. alla) | kuiva pakoputki turbon jälkeen | node S1, MAX31855-vahvistin | 130312/130316 | ehdotus | [arvio] |
@@ -106,9 +106,31 @@ tai Signal K:n kautta.
 Kierroslukitusta hydrauliikka ei enää tarvitse (PVH57, [requirements §10.2](../../hydraulics/requirements.md#102-ohjaus)),
 mutta kierrokset ovat hyödyllisiä lokitukseen ja hydrauliikan vianetsintään.
 
-#### Kierrosanturin valinta (lisätty 2026-11-08)
+#### Kierrosanturin signaalin haaroitus (lisätty 2026-12-08)
 
-Vauhtipyörän kotelon tyhjään anturipaikkaan, 126 hammasta (ks. yllä).
+Vauhtipyörän kotelossa on jo kierrosanturi [omistaja 2026-12-08]. Erillistä anturia ei tarvita,
+jos sen signaali haaroitetaan nodelle (suositus [arvio]; halvin, koska käytetään olemassa olevaa
+osaa). Haaroitus tehdään näin [arvio]:
+
+- **Passiivinen magneettianturi (2 johdinta):** node kytketään samoihin johtimiin nykyisen
+  vastaanottimen (esim. kierrosmittarin) rinnalle suurivastuksisen VR-rajapinnan kautta (esim.
+  MAX9924, ks. taulukko alla). Rinnakkainen tulo pienentää signaalia hieman, joten tarkistetaan,
+  että sekä mittari että node näkevät pulssit jo käynnistyskierroksilla (noin 150 rpm).
+- **Aktiivinen Hall-anturi (3 johdinta):** kanttiaalto noden tuloon optoerottimen kautta; ei
+  toista ylösvetovastusta eri jännitteeseen.
+- **Maadoitus (kohta 5.5a):** jos anturin toinen johdin on mittarissa kytketty runkoon, signaali
+  ei ole enää kelluva. Silloin node ei voi saada virtaa väylästä ilman erotusta: käytetään
+  optoerotinta rajapinnan jälkeen tai syötetään node 24 V:sta erotetulla CAN-puolella.
+- **Jos sama anturi ohjaa muutakin kuin mittaria** (esim. ylikierrossuojaa), haaroitus vain
+  erotetun ja suurivastuksisen tulon kautta, jotta noden vika ei voi oikosulkea signaalia eikä
+  vaikuttaa koneen suojaukseen.
+- **Vaihtoehto:** jos kotelossa on toinen vapaa anturipaikka **⚠ ei tiedossa**, siihen voi asentaa
+  erillisen anturin, joka ei riipu nykyisestä mittarista. Alla oleva vertailu ja asennusohje
+  koskevat sitä tapausta ja auttavat myös nykyisen anturin tyypin tunnistamisessa.
+
+#### Kierrosanturin valinta (lisätty 2026-11-08; vain, jos asennetaan erillinen anturi)
+
+Vauhtipyörän kotelon anturipaikkaan, 126 hammasta (ks. yllä).
 
 | | **A. Passiivinen magneettianturi (VR, magnetic pickup)** (suositus [arvio]) | B. Aktiivinen Hall-anturi (gear tooth sensor) |
 |---|---|---|
@@ -365,7 +387,7 @@ Sijainnit, joita ei vielä tiedetä (säiliöt, keittiö, hytit, ohjausventtiili
 
 | Node | Alusta | Sijainti | Syöttö | Anturit ja tulot | Ohjaukset ja lähdöt | Tila |
 |---|---|---|---|---|---|---|
-| **S1 Kone** (N-03) | HALMET (tai SH-ESP32 ja lisäkortti) | konehuone, koneen kylki | 24 V (koneen anturit ovat koneen rungossa) | kierrokset (magneettianturi, 126 hammasta); öljynpaine; jäähdytysnesteen lämpötila; vaihteiston öljynpaine ja -lämpötila (N-20); merivesivirtauksen tai impellerin hälytys (N-20); pakokaasun lämpötila (N-20, termopari vaatii vahvistimen lisäkortille); päivätankin pinta (N-40), jos tankki on konehuoneessa **⚠** | – | ehdotus |
+| **S1 Kone** (N-03) | HALMET (tai SH-ESP32 ja lisäkortti) | konehuone, koneen kylki | 24 V (koneen anturit ovat koneen rungossa) | kierrokset (nykyisen vauhtipyörän kotelon anturin signaali haaroitettuna, 126 hammasta); öljynpaine; jäähdytysnesteen lämpötila; vaihteiston öljynpaine ja -lämpötila (N-20); merivesivirtauksen tai impellerin hälytys (N-20); pakokaasun lämpötila (N-20, termopari vaatii vahvistimen lisäkortille); päivätankin pinta (N-40), jos tankki on konehuoneessa **⚠** | – | ehdotus |
 | **S2 Hydrauliikka** | SH-ESP32 ja oma lisäkortti (4 × 4–20 mA, digitaalitulot) | konehuone, hydrauliikkasäiliön ja PVG 32:n lähellä **⚠** | 24 V (4–20 mA -silmukat) | 3B1 öljyn lämpötila; 2B1 P2:n imupaine; 2B2 P2:n lähtöpaine; 1B2 ohjauspaine; öljynpinta; suodattimen paine-erokytkin; PVEH:n vikasignaali; P3-varapumpun käynti (kontaktorin apukosketin) | – (lähdöt hydrauliikan PDM:llä, alla) | ehdotus |
 | **S3 Sähkö** (node2 uudistettuna tai SH-ESP32) | node2 / SH-ESP32 | konehuone, pääjakelu (PJ) | 24 V **TK-kiskosta**, jotta mittaus toimii, vaikka käyttöakusto kytkeytyy irti | käynnistysakkujen jännite (N-22); TK-kiskon molempien syöttöjen jännitteet (N-23); pilssi- ja ylävesihälyttimen kosketin (N-24), jos pilssi on lähellä **⚠**; akkujen lämpötilat (DS18B20) | – | ehdotus; node2 olemassa |
 | **node1** (N-30) | oma (ISO1044) | konehuone | nykyinen | konehuoneen lämpötila, kosteus ja ilmanpaine; kotelon lämpötila; Raspberry Pi:n virran tila | releet (3 × DC, AC); Pi:n sammutus | olemassa |
@@ -764,10 +786,10 @@ käyttöönottoa.**
 - [x] Onko CAT 3126B:ssä J1939-liitäntä: tuskin, eikä koneessa ole ohjainyksikköä (ECU); ilmeisesti
   MUI eli mekaaniset yksikköinjektorit [omistaja 2026-11-08] → omat anturit (N-03). Tyyppi
   **⚠ tarkista** tyyppikilvestä, ks. [vessel](../../vessel/README.md)
-- [x] Kierrosanturin paikka: vauhtipyörän kotelossa on valmis paikka, anturia ei ole [omistaja 2026-11-08]
+- [x] Kierrosanturi: vauhtipyörän kotelossa on jo anturi [omistaja 2026-12-08] (korjaa tiedon 2026-11-08, ettei anturia ole)
 - [x] Käynnistyshammaskehän hampaat: 126 (SAE No. 3 -kotelo) [omistaja 2026-11-08, koneen manuaali]
-- [ ] **Veneellä:** anturipaikan kierteen koko (kuva ja mitta tai tulpan merkinnät) ja etäisyys hampaisiin; niistä
-  valitaan anturi
+- [ ] **Veneellä:** nykyisen kierrosanturin johdinmäärä (2 vai 3), merkinnät tai osanumero, mihin se on kytketty (ohjaamon kierrosmittari, ylikierrossuoja?) ja onko toinen johdin runkoon kytketty; niistä valitaan haaroitustapa
+- [ ] **Veneellä:** onko vauhtipyörän kotelossa toinen vapaa anturipaikka (vain jos halutaan erillinen anturi)
 - [ ] Koneen anturit: omat
   öljynpaine- ja lämpötila-anturit vai nykyisten mittarien anturit
 - [ ] **Veneellä:** onko turbon lähdössä tai pakokäyrässä valmis tulpattu anturireikä (N-20c); 3126B:n "manifold temp" -anturi lienee imuilman, ei pakokaasun **⚠ tarkista**
