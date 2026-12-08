@@ -7,7 +7,7 @@
 > avattu: päätykannet valurautaa ja syöpyneet, 1-vetoinen, osa putkista lähes tukossa, ks.
 > [Kunto](#kunto-avattuna-2026-12-07)) ja **sarjakytkentä merivesipäälinjaan päätetty
 > (2026-12-07)**, ks. [Merivesi](#merivesi), ja **2026-12-08 (paikka merivesilinjan loppupäässä
-> ennen laidan ulostuloa; hätäohituksen mitoitus)**. Muuten ei vielä päätöstä.
+> ennen laidan ulostuloa; hätäohituksen mitoitus; termostaattisen ohitusventtiilin haku)**. Muuten ei vielä päätöstä.
 > Laskelmat ovat arvioita [laskelma]; oletukset on kerrottu kunkin taulukon yhteydessä. Tausta:
 > [current-system.md](../current-system.md), [p2-variable-pump](p2-variable-pump.md).
 
@@ -313,7 +313,8 @@ koneen ollessa sammutettuna (vaatisi oman merivesipumpun).
    - **Ratkaisu, joka ei koske merivesipuolta:** suunniteltu ohitusventtiili 3V1 vaihdetaan
      **termostaattiseen ohitusventtiiliin**, jossa on myös paineohitus. Se ohjaa öljyn jäähdyttimen
      ohi, kunnes öljy on noin 40–45 °C, ja jäähdyttimen kautta sen jälkeen. Merivesivirta pysyy
-     ennallaan, joten sarjakytkentäpäätös ei muutu. Malli ja hinta **⚠ ei tiedossa**.
+     ennallaan, joten sarjakytkentäpäätös ei muutu. Malli ja hinta: ks.
+     [Termostaattinen ohitusventtiili](#termostaattinen-ohitusventtiili-haku-2026-12-08).
    - **Halpa lisäsuoja kosteutta vastaan:** säiliön huohottimeksi kuivainhuohotin
      (silikageeli). Hinta **⚠ ei tiedossa**.
    - **Suositus [arvio]:** termostaattinen ohitusventtiili. Jos se halutaan jättää pois, öljyn
@@ -369,6 +370,34 @@ voivat kylmänä nostaa paluupaineen 3/4":n letkulla 6–9 bariin. Keulapotkurin
 juuri vaikuta. EC100:n öljyliitännät ovat 3/4" BSP, joten letku supistetaan jäähdyttimen päissä;
 lyhyt supistus ei haittaa. Kannen suodattimeen OMTF171 (1 1/4") 1":n letku sopii paremmin kuin
 3/4".
+
+### Termostaattinen ohitusventtiili: haku 2026-12-08
+
+Vaatimukset [laskelma, arvio]: koko paluuvirta noin 15–75 l/min, 1":n linja (G1 tai
+3/4"–1" BSP), venttiili alkaa ohjata öljyä jäähdyttimelle noin 40–45 °C:ssa ja siinä on
+paineohitus (noin 3–4 bar) kylmää öljyä ja virtapiikkejä varten. Myyjien sivuja ei saatu auki,
+joten tiedot ovat hakutulosten tiivistelmistä (**⚠ tarkista** ennen tilausta).
+
+| Vaihtoehto | Tiedot | Hinta | Arvio |
+|---|---|---|---|
+| **Emmegi OK92030150BV** (By-pass 2030, erillinen termostaattinen ohitusventtiili) | G1"-liitännät, 150 l/min, avautumislämpötila **30 °C**; muita lämpötilaversioita **⚠ ei tiedossa**; paineohitus **⚠ ei tiedossa** | **942,53 € alv 0** (partao.com) | Ainoa löydetty erillinen hydrauliikkaventtiili, jossa on suoraan 1":n BSP. Kallis: yli kaksi kertaa uuden EC100-890-2:n hinta. 30 °C on alempi kuin tavoite, mutta pitäisi silti öljyn selvästi merivettä lämpimämpänä |
+| **Thermal Transfer Products (TTP) thermal bypass valve** | Kytkeytyy 43 °C:ssa (myös 38, 49, 60 ja 71 °C), sisäänrakennettu paineohitus 60 psi (noin 4,1 bar), noin 227 l/min; liitännät todennäköisesti SAE/NPT, ei BSP **⚠ tarkista** | **⚠ ei tiedossa** (pyydettävä tarjous) | Teknisesti lähimpänä tavoitetta (43 °C + noin 4 bar). Yhdysvaltalainen; tarvitsee sovitteet BSP:hen |
+| Hydac, AKG/CMA, OMT, Flowfit | Termostaatti (esim. Hydac/AKG koodi 45 = 45 °C, paineohitus 3 bar; OMT 40–55 °C) on **ilmajäähdyttimen sisäänrakennettu lisävaruste**, ei erillinen venttiili | – | Ei sovi EC100:n kanssa |
+| Mocal, Setrab (auton öljytermostaatit) | Noin 82 °C (180 °F), -8AN- tai M22-liitännät | noin 150–190 $ | Liian kuuma ja liian pieni 55–75 l/min:n paluuvirralle [arvio] |
+| **Halpa vaihtoehto: käsiohitus** | 1":n palloventtiili jäähdyttimen rinnalle tavallisen 3–4 barin takaiskuventtiilin (3V1) lisäksi; auki kylmällä kelillä, kiinni kesällä | noin **⚠ ei tiedossa** (tavallinen 1":n hydrauliikkapalloventtiili) | Ei automaattinen. Jos venttiili unohtuu auki, öljy lämpenee kuin ilman jäähdytintä; öljyn lämpötilahälytys (70 °C) varoittaa |
+
+**Suositus [arvio]:** ensimmäiselle kaudelle tavallinen takaiskuventtiili (3V1), öljyn
+lämpötila-anturi ja kuivainhuohotin, mutta ei termostaattista ohitusventtiiliä. Jos mittaukset
+osoittavat, että öljy jää jatkuvasti alle noin 30 °C:n, pyydetään tarjous TTP:n 43 °C:n
+venttiilistä ja verrataan sitä Emmegiin. Käsiohitus on halvin tapa korjata asia, jos automaattiventtiili
+on liian kallis.
+
+Lähteet: [partao.com, Emmegi OK92030150BV](https://partao.com/emmegi-ok92030150bv-emmegi-radiator-by-pass-2030-ok92030150bv.html),
+[Emmegi Thermostatic By-pass Valve (PDF)](https://emmegiinc.com/wp-content/uploads/2014/07/Thermostatic-Bypass-Valves-R1.pdf),
+[TTP Thermal Bypass Valve](https://www.thermaltransfer.com/product/thermal-bypass-valve/),
+[TTP Thermal Bypass](https://www.thermaltransfer.com/product/thermal-bypass/),
+[Hydac Cooling Systems (PDF)](https://airlinemedia.airlinehyd.com/Literature/Manufacturer_Catalogs/Hydac/coolingsystems.pdf),
+[OMT heat exchangers](https://www.omtgroup.it/en/heat-exchangers/).
 
 ### Paluiden yhdistäminen
 
