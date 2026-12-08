@@ -265,8 +265,17 @@ Menettely [arvio]:
 - **Määrä:** merivesikierron tilavuus **⚠ ei tiedossa**. Pumppu ottaa tyhjäkäynnillä noin
   75 l/min (**⚠ vahvistamatta**), joten astian pitää olla iso ja syöttöletkun väljä.
 - **Polttoaineenjäähdytin ja suodatin** täyttyvät samalla, koska ne ovat huoltohaaran jälkeen.
-- **Pohjaventtiili:** palloventtiilin pallon onteloon jää vettä. Jos vene nostetaan talveksi,
-  venttiili jätetään nostamisen jälkeen puoliksi auki, jotta ontelo tyhjenee.
+- **Vega talvehtii vedessä** [omistaja 2026-12-09]. Pohjaventtiili pysyy siis kiinni ja veden
+  alla koko talven, eikä sitä voi tyhjentää. Seuraukset [arvio]:
+  - Venttiilin alapuoli on yhteydessä mereen ja pysyy suunnilleen meriveden lämpöisenä.
+  - **Suljetun palloventtiilin pallon onteloon jää vettä**, johon glykoli ei ylety, koska
+    venttiili suljetaan ennen glykolin syöttöä. Jos konehuone jäätyy, ontelon vesi voi jäätyä ja
+    vaurioittaa venttiiliä. Onko Groco IBV-2000:ssa tyhjennystulppa tai muu keino ontelon
+    suojaamiseen, **⚠ tarkista** valmistajan ohjeesta.
+  - Varmin suoja on pitää konehuone talvella plussan puolella (ks. [heating](../heating/current-system.md))
+    tai eristää venttiili ja läpivienti.
+  - Venttiilin yläpuoli T-haaroineen täyttyy glykoliseoksella, kun seos syötetään huoltohaarasta.
+- Jos konetta käytetään talvella, merivesi huuhtelee glykolin pois, ja täyttö tehdään uudelleen.
 - EC100:n valmistajan (Bowman) talvisäilytysohje **⚠ tarkista**.
 
 ## 2. Veneellä olevat osat
@@ -296,7 +305,9 @@ Huomioita [arvio]:
 - [x] Ulostulon korkeus vesilinjasta: arviolta noin 40 cm [omistaja 2026-12-08]; sulkuventtiili ei ole välttämätön [arvio]
 - [ ] Veden reitti koneessa: kulkeeko vesi jälkijäähdyttimen (ahtimen puoli) kautta pakosarjalle
 - [x] ~~Letkutyyppi: märkäpakoletku~~: märkäpakoa ei ole, vesi menee laidan läpi; liitoksissa lyhyet merivesi- tai silikoniletkut [omistaja 2026-12-08]
-- [ ] Talvisäilytys: päätä glykolitäyttö vai kuivaksi laskeminen (suositus glykoli, ks. [Talvisäilytys](#talvisäilytys-glykolitäyttö-vai-kuivaksi-laskeminen)); talvehtiiko Vega vedessä vai nostettuna; merivesikierron tilavuus
+- [ ] Talvisäilytys: päätä glykolitäyttö vai kuivaksi laskeminen (suositus glykoli, ks. [Talvisäilytys](#talvisäilytys-glykolitäyttö-vai-kuivaksi-laskeminen)); merivesikierron tilavuus
+- [x] Talvehtiiko Vega vedessä vai nostettuna: vedessä [omistaja 2026-12-09]
+- [ ] Pohjaventtiilin (Groco IBV-2000) pallon ontelon jäätymissuoja talvella: tyhjennystulppa, eristys vai konehuoneen lämmitys
 - [x] Läpiviennin kierrekoko: 2" NPT [omistaja 2026-12-07]
 - [x] Läpiviennin kierteen tiivistys: pellava ja putkikitti, omasta takaa [omistaja 2026-12-08]
 - [ ] Hanki letkuyhde merivesiläpivientiin: **Groco PTH-2000** sopii läpivientiin [omistaja 2026-12-07]. Tuotteen tietoja (materiaali, kierre, letkukoko) ei tarkistettu valmistajan sivulta, koska sivu ei auennut istunnossa; varmista ennen tilausta, että se on 2" NPT × 2":n letku
