@@ -58,7 +58,12 @@ Huomioita [arvio]:
 - [x] Pakosarjan lähdön liitos kupariputkeen: T-haara [omistaja 2026-12-08]
 - [x] T-haaran toteutus: **valmis supistava T** juotetaan 54 mm:n kupariputkeen [omistaja 2026-12-08]
 - [ ] Supistavan T:n haaran koko: kupariosat ovat metrisiä (esim. 54 × 28 mm), eikä 1" (25,4 mm) ole vakiokoko. Haaran tai siihen juotettavan putkenpätkän pitää sopia pakosarjalta tulevan 1":n letkun sisähalkaisijaan [arvio]; letkun koko **⚠ tarkista** ennen tilausta
-- [ ] Hanki 2 kpl A4-kiristimiä 1":n letkulle T-haaraan
+- [ ] Hanki pakosarjan lähdön ja T-haaran väliin [omistaja 2026-12-08]:
+  - noin 1 m **1":n kupariputkea**
+  - 1 kpl **45° käyrä** 1":n kupariputkelle
+  - 1 kpl **liitin (muhvi)** 1":n putkesta supistavan T:n haaraan
+  Kupariputket ovat Euroopassa metrisiä: 1":tä lähin koko on 28 mm (amerikkalainen 1" nimelliskoko on ulkohalkaisijaltaan 28,6 mm). Putken, käyrän, liittimen ja T:n haaran pitää olla samaa kokoa, **⚠ tarkista** ennen tilausta [arvio]
+- [ ] Liitos pakosarjan 1":n lähdöstä kupariputkeen: letkunpätkä ja 2 kpl A4-kiristimiä vai suora liitos; **⚠ ei tiedossa**
 - [ ] Meriveden tulolinjan 2": ulko- vai sisähalkaisija
 - [ ] Merivaihteen jäähdyttimen materiaalit (valurautaiset kannet syöpyvät merivedessä kuten EC100:n) ja kunto: avataan ja tarkistetaan
 - [ ] Hydrauliöljyn jäähdyttimen (EC100) paikka sarjassa ja liitokset päälinjaan; uusien kansien vesiyhteen koko
