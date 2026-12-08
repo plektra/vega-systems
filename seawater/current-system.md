@@ -61,6 +61,28 @@ Huomioita [arvio, laskelma]:
 - **Koneen jäähdytys on turvallisuuskriittinen.** Pätevän henkilön (esim. Caterpillar-huolto)
   kannattaa tarkistaa kytkentä ennen rakentamista.
 
+## Valvonta (ehdotus 2026-12-08, ei päätetty)
+
+Kysymys [omistaja 2026-12-08]: kannattaako merivesilinjaan paineanturi tai pop up -tyyppinen
+osoitin. Suositus [arvio; hinnat ja painetasot **⚠ ei tiedossa**]:
+
+| Prioriteetti | Anturi | Paikka | Mitä se paljastaa |
+|---|---|---|---|
+| 1 | **Paineanturi**, 4–20 mA, alue noin 0–2,5 bar, merivettä kestävä | heti raakavesipumpun jälkeen, ennen haarautumista | Paine alle odotetun: impelleri rikki, pohjaventtiili kiinni, suodatin tukossa tai imuvuoto. Paine yli odotetun: tukos pumpun jälkeen (esim. EC100 tai merivaihteen jäähdytin) |
+| 2 | **Lämpötila-anturi** putken pintaan | paluulinjan 54 mm:n kupariputki ennen ulostuloa | Veden lämpeneminen tavallista enemmän kertoo vähentyneestä virtauksesta; halpa varmistus |
+| 3 | Alipainemittari tai -anturi | imupuoli suodattimen jälkeen | Suodattimen tukkeutuminen ennen kuin se haittaa |
+
+- Paine riippuu kierroksista (suunnilleen kierrosten neliössä), joten hälytysraja verrataan
+  kierroslukuun. Normaalit painetasot mitataan käyttöönotossa ja ensimmäisellä kaudella.
+- Anturit liitetään samaan tapaan kuin hydrauliikan anturit (ESP32 → Signal K → NMEA 2000), ks.
+  [pressure-monitoring](../hydraulics/design/pressure-monitoring.md) ja NMEA 2000 -verkon
+  ehdotettu solmu N-20 ([nmea2000-network](../electrics/design/nmea2000-network.md)).
+- **Ei suositella:** mekaaninen pop up -osoitin (näkyy vain paikan päällä, ei hälytä) eikä
+  siipityyppinen virtauskytkin (liikkuva osa likaantuu merivedessä ja kuristaa linjaa).
+- Paineanturi pienentää myös EC100:n ohituksen tarvetta: tukkeutuminen näkyy paineen nousuna
+  ennen kuin koneen jäähdytys kärsii.
+- Koneen oma jäähdytysnesteen lämpöhälytys on edelleen viimeinen varmistus.
+
 ## 1. Liitännät koneessa
 
 | Kohde | Arvo | Lähde |
@@ -116,6 +138,7 @@ Huomioita [arvio]:
 - [x] Kupariputken (54 mm) hankinta: putkea on omasta takaa [omistaja 2026-12-08]
 - [x] Joustoletku läpiviennistä raakavesisuodattimelle: on omasta takaa [omistaja 2026-12-08]
 - [ ] Raakavesisuodattimen malli ja liitäntäkoot
+- [ ] Päätä merivesilinjan valvonta: paineanturi pumpun jälkeen ja lämpötila-anturi paluulinjaan, ks. [Valvonta](#valvonta-ehdotus-2026-12-08-ei-päätetty)
 - [x] Kupariputken käyttökohde: merivesilinjan loppupää, joka johtaa laidan läpi ulos; pakosarjan lähtö liitetään siihen [omistaja 2026-12-08]
 - [x] Pakosarjan lähdön liitos kupariputkeen: T-haara [omistaja 2026-12-08]
 - [x] T-haaran toteutus: **valmis supistava T** juotetaan 54 mm:n kupariputkeen [omistaja 2026-12-08]
