@@ -12,7 +12,8 @@ Omistajan kuvaus [omistaja 2026-12-08]:
 1. Pohjan läpivienti (2") ja palloventtiili
 2. Raakavesisuodatin
 3. Moottorin polttoaineenjäähdytin
-4. Moottorin raakavesipumppu, jolta linja haarautuu kahtia:
+4. Moottorin raakavesipumppu, jolta linja haarautuu kahtia (pumppu ja haaroitus ovat yksi
+   yhtenäinen kappale [omistaja 2026-12-08]):
    - **Päähaara (isompi linja):** moottorin lämmönvaihdin (ja ilmeisesti muutakin moottorissa,
      **⚠ tarkista**) → merivaihteen öljynjäähdytin → paluulinja (54 mm:n kupari)
    - **Pakosarjan haara (1"):** pakosarja → T-haara paluulinjaan
@@ -77,10 +78,17 @@ osoitin. Suositus [arvio; hinnat ja painetasot **⚠ ei tiedossa**]:
 
 | Prioriteetti | Anturi | Paikka | Mitä se paljastaa |
 |---|---|---|---|
-| 1 | **Paineanturi**, 4–20 mA, alue noin 0–2,5 bar, merivettä kestävä | heti raakavesipumpun jälkeen, ennen haarautumista | Paine alle odotetun: impelleri rikki, pohjaventtiili kiinni, suodatin tukossa tai imuvuoto. Paine yli odotetun: tukos pumpun jälkeen (esim. EC100 tai merivaihteen jäähdytin) |
+| 1 | **Paineanturi**, 4–20 mA, alue noin 0–2,5 bar, merivettä kestävä | **päähaaran alkuun, heti pumpun ja haaroituskappaleen jälkeen** (ensimmäiseen omaan putkeen tai letkuliitokseen; korjattu 2026-12-08) | Paine alle odotetun: impelleri rikki, pohjaventtiili kiinni, suodatin tukossa tai imuvuoto. Paine yli odotetun: tukos pumpun jälkeen (esim. EC100 tai merivaihteen jäähdytin) |
 | 2 | **Kaksi lämpötila-anturia** putken pintaan (tarkennettu 2026-12-08, ks. alla) | paluulinjan 54 mm:n kupariputki pakosarjan T-haaran jälkeen ennen ulostuloa; toinen imupuolelle ennen pumppua (meren lämpötila) | Lämpötilaero imu- ja paluupuolen välillä kasvaa samalla kuormalla, kun virtaus heikkenee (impelleri kuluu, linja tukkeutuu); halpa varmistus |
-| 3 | Alipainemittari tai -anturi | imupuoli suodattimen jälkeen | Suodattimen tukkeutuminen ennen kuin se haittaa |
+| 3 | **Alipaineanturi tai -mittari**, alue noin −1…+1 bar | **linjan alkupää: imupuoli suodattimen jälkeen**, ennen polttoaineenjäähdytintä | Suodattimen tukkeutuminen tai kiinni jäänyt pohjaventtiili näkyy alipaineen kasvuna ennen kuin jäähdytys kärsii. Helppo asentaa 2":n letkulinjaan |
 
+- **Pumpun ja haaroituksen väliin ei saa anturia:** pumppu ja haaroitus ovat yksi yhtenäinen
+  kappale [omistaja 2026-12-08]. Paineanturi tulee siksi päähaaraan heti kappaleen jälkeen; paine
+  on siinä käytännössä sama kuin pumpun lähdössä [arvio]. Jos pumpun tai haaroituksen rungossa
+  on valmis tulpattu kierreaukko, anturin voi kytkeä siihen (**⚠ tarkista**).
+- Imupuolen anturi ei yksin riitä: pumppu on vesilinjan alapuolella, joten imupaineen muutokset
+  ovat pieniä, ja rikkoutunut impelleri näkyy siinä heikosti. Siksi paineanturi pumpun jälkeen on
+  ensisijainen [arvio].
 - Paine riippuu kierroksista (suunnilleen kierrosten neliössä), joten hälytysraja verrataan
   kierroslukuun. Normaalit painetasot mitataan käyttöönotossa ja ensimmäisellä kaudella.
 - Anturit liitetään samaan tapaan kuin hydrauliikan anturit (ESP32 → Signal K → NMEA 2000), ks.
@@ -166,7 +174,7 @@ Huomioita [arvio]:
 - [x] Joustoletku läpiviennistä raakavesisuodattimelle: on omasta takaa [omistaja 2026-12-08]
 - [ ] Raakavesisuodattimen malli ja liitäntäkoot
 - [ ] Tarkista, tukeeko HALMET DS18B20-antureita (1-Wire)
-- [ ] Päätä merivesilinjan valvonta: paineanturi pumpun jälkeen ja kaksi pinta-lämpötila-anturia (paluulinja ja imupuoli), ks. [Valvonta](#valvonta-ehdotus-2026-12-08-ei-päätetty)
+- [ ] Päätä merivesilinjan valvonta: paineanturi päähaaran alkuun, alipaineanturi imupuolelle ja kaksi pinta-lämpötila-anturia (paluulinja ja imupuoli), ks. [Valvonta](#valvonta-ehdotus-2026-12-08-ei-päätetty)
 - [x] Kupariputken käyttökohde: merivesilinjan loppupää, joka johtaa laidan läpi ulos; pakosarjan lähtö liitetään siihen [omistaja 2026-12-08]
 - [x] Pakosarjan lähdön liitos kupariputkeen: T-haara [omistaja 2026-12-08]
 - [x] T-haaran toteutus: **valmis supistava T** juotetaan 54 mm:n kupariputkeen [omistaja 2026-12-08]
