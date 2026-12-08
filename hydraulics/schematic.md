@@ -87,6 +87,7 @@ Edellinen versio (F1-61 + BPV): [arkisto](design/archive/schematic-sheet-2-f1-61
 |---|---|---|---|
 | 3E1 | Öljynjäähdytin Bowman EC100 (3249-2, 07/88), 1-vetoinen | suunnitteilla; merivesi sarjassa päälinjassa, 85–170 l/min (päätös 2026-12-07) | [oil-cooling](design/oil-cooling.md#merivesi) |
 | 3V1 | Jäähdyttimen ohitusventtiili | 3–4 bar, rinnakkain jäähdyttimen kanssa | [oil-cooling](design/oil-cooling.md#paluulinja-asennus) |
+| 3V2 | Jäähdyttimen käsiohitus, 1":n palloventtiili | rinnakkain jäähdyttimen kanssa; auki kylmällä öljyllä, kiinni lämpimällä (päätös 2026-12-08); öljynkestävät tiivisteet; kuvaa ei vielä päivitetty | [oil-cooling](design/oil-cooling.md#termostaattinen-ohitusventtiili-haku-2026-12-08) |
 | ~~3V3~~ | ~~Merivesihaaran virtauksenrajoitus~~ | ei tehdä: jäähdytin sarjaan päälinjaan (päätös 2026-12-07) | [oil-cooling](design/oil-cooling.md#merivesi) |
 | ~~3V4~~ | ~~Kuristus merivesipäälinjaan~~ | ei tehdä (päätös 2026-12-07) | [oil-cooling](design/oil-cooling.md#merivesi) |
 | 3Z3 | Paluukeräin | paluut yhdistetään tavallisilla T-liittimillä venttiililohkon lähellä: 1" läpivirtaus, pienemmät paluut haaraan; BSPP + tiivistealuslevy; vuotolinjat eivät tule keräimeen | [oil-cooling](design/oil-cooling.md#paluiden-yhdistäminen) |

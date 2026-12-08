@@ -7,7 +7,7 @@
 > avattu: päätykannet valurautaa ja syöpyneet, 1-vetoinen, osa putkista lähes tukossa, ks.
 > [Kunto](#kunto-avattuna-2026-12-07)) ja **sarjakytkentä merivesipäälinjaan päätetty
 > (2026-12-07)**, ks. [Merivesi](#merivesi), ja **2026-12-08 (paikka merivesilinjan loppupäässä
-> ennen laidan ulostuloa; hätäohituksen mitoitus; termostaattisen ohitusventtiilin haku)**. Muuten ei vielä päätöstä.
+> ennen laidan ulostuloa; hätäohituksen mitoitus; termostaattisen ohitusventtiilin haku; käsiohitus päätetty)**. Muuten ei vielä päätöstä.
 > Laskelmat ovat arvioita [laskelma]; oletukset on kerrottu kunkin taulukon yhteydessä. Tausta:
 > [current-system.md](../current-system.md), [p2-variable-pump](p2-variable-pump.md).
 
@@ -317,9 +317,10 @@ koneen ollessa sammutettuna (vaatisi oman merivesipumpun).
      [Termostaattinen ohitusventtiili](#termostaattinen-ohitusventtiili-haku-2026-12-08).
    - **Halpa lisäsuoja kosteutta vastaan:** säiliön huohottimeksi kuivainhuohotin
      (silikageeli). Hinta **⚠ ei tiedossa**.
-   - **Suositus [arvio]:** termostaattinen ohitusventtiili. Jos se halutaan jättää pois, öljyn
-     lämpötila-anturi (päätetty 2026-10-23) näyttää ensimmäisellä kaudella, kuinka kylmänä öljy
-     pysyy, ja öljystä otetaan kauden lopussa vesinäyte.
+   - **Päätetty 2026-12-08: alkuun käsiohitus** (1":n palloventtiili 3V2 jäähdyttimen
+     rinnalle), ks. [Termostaattinen ohitusventtiili](#termostaattinen-ohitusventtiili-haku-2026-12-08).
+     Öljyn lämpötila-anturi (päätetty 2026-10-23) näyttää ensimmäisellä kaudella, kuinka kylmänä
+     öljy pysyy, ja öljystä otetaan kauden lopussa vesinäyte.
 5. **Sinkkianodi** tarkistetaan ja vaihdetaan tarvittaessa ennen käyttöönottoa.
 6. **Paluulinja 1":n letkusta,** koska jäähdytin tulee 2–3 metrin päähän säiliöstä
    [omistaja 2026-10-26] (ks. [Paluulinjan letkukoko](#paluulinjan-letkukoko)).
@@ -392,6 +393,15 @@ lämpötila-anturi ja kuivainhuohotin, mutta ei termostaattista ohitusventtiili�
 osoittavat, että öljy jää jatkuvasti alle noin 30 °C:n, pyydetään tarjous TTP:n 43 °C:n
 venttiilistä ja verrataan sitä Emmegiin. Käsiohitus on halvin tapa korjata asia, ja sähköohjattu ohitus
 on halvin automaattinen ratkaisu.
+
+**Päätetty 2026-12-08: alkuun käsiohitus.** Jäähdyttimen rinnalle 1":n palloventtiili (3V2),
+todennäköisesti omasta takaa [omistaja 2026-12-08]. Tavallinen 3–4 barin ohitusventtiili (3V1)
+säilyy sen rinnalla. Käyttö [arvio]: venttiili auki, kun öljy on kylmää (kevät, syksy), ja kiinni,
+kun öljy lämpenee yli noin 45 °C:n tai kesällä aina. Ohjeeksi riittää kilpi venttiilin viereen.
+Jos venttiili unohtuu auki, öljy lämpenee kuin ilman jäähdytintä, ja 70 °C:n hälytys varoittaa.
+Venttiiliä ei voi asentaa niin, että se sulkisi paluulinjan, koska jäähdyttimen linja on aina
+auki. Venttiilin tiivisteiden on kestettävä öljyä (ei EPDM-tiivisteistä vesijohtoventtiiliä)
+[arvio]. Sähköohjattu ohitus (alla) voidaan lisätä myöhemmin samaan kohtaan.
 
 **Sähköohjattu ohitus [arvio, ehdotus 2026-12-08]:**
 
@@ -640,6 +650,8 @@ koneella ei suositella, koska kone jää silloin ilman jäähdytystä.
 
 ## Avoimet kysymykset
 
+- [ ] Löytyykö omasta takaa 1":n palloventtiili ohitukseksi (3V2), ja kestävätkö sen tiivisteet öljyä (ei EPDM)
+- [ ] Kuinka kylmänä öljy pysyy ensimmäisellä kaudella käsiohituksella; tarvitaanko sähköohjattu ohitus
 - [ ] PVH57:n valmiustilan häviöteho (Danfoss tai mittaus ensimmäisellä kaudella)
 - [ ] Jäähdyttimen tarkka paikka ja paluulinjan letkupituus (arvio 2–3 m säiliöstä [omistaja 2026-10-26]); paluiden yhdistämiskohta
 - [x] Onko varalla oleva jäähdytin EC100 vai EC80: **EC100** (valumerkintä EC10, koodi 3249-2, 07/88, runko 185 mm) [omistaja 2026-10-27]

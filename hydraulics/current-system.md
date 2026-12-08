@@ -408,5 +408,5 @@ Avoimet:
 - [ ] Uuden P1:n imupaineraja ja uraholkin kunto (käytetty noin 100 h)
 - [x] P1:n tukilaakeri ja kannake: vanhat ryhmän 3 osat käytetään uuden ryhmän 3 pumpun kanssa (päätös 2026-11-13)
 - [ ] **Käyttöönoton säädöt:** PVH57:n paineenrajoitin 120 → 250 bariin mittarilla 2G1 (ks. [p2-variable-pump](design/p2-variable-pump.md#säätö-käyttöönotossa-ilman-virtausmittaria)); orbitrolin paineenrajoitus pienimpään arvoon, jolla peräsin kääntyy ääriasentoihin ajossa, kuitenkin enintään sylinterin ja letkujen painearvon
-- [ ] Öljynjäähdytys: Bowman EC100 paluulinjaan, merivesi sarjassa koneen päälinjassa (päätös 2026-12-07; 1-vetoinen, päätykannet syöpyneet, ks. [oil-cooling.md](design/oil-cooling.md#avoimet-kysymykset))
+- [ ] Öljynjäähdytys: Bowman EC100 paluulinjaan, käsiohitus 1":n palloventtiilillä (päätös 2026-12-08), merivesi sarjassa koneen päälinjassa (päätös 2026-12-07; 1-vetoinen, päätykannet syöpyneet, ks. [oil-cooling.md](design/oil-cooling.md#avoimet-kysymykset))
 - [ ] Muutokset vuoden 2021 jälkeen, joita blogi ei kata
