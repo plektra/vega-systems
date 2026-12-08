@@ -385,7 +385,7 @@ joten tiedot ovat hakutulosten tiivistelmistä (**⚠ tarkista** ennen tilausta)
 | Hydac, AKG/CMA, OMT, Flowfit | Termostaatti (esim. Hydac/AKG koodi 45 = 45 °C, paineohitus 3 bar; OMT 40–55 °C) on **ilmajäähdyttimen sisäänrakennettu lisävaruste**, ei erillinen venttiili | – | Ei sovi EC100:n kanssa |
 | Mocal, Setrab (auton öljytermostaatit) | Noin 82 °C (180 °F), -8AN- tai M22-liitännät | noin 150–190 $ | Liian kuuma ja liian pieni 55–75 l/min:n paluuvirralle [arvio] |
 | **Halpa vaihtoehto: käsiohitus** | 1":n palloventtiili jäähdyttimen rinnalle tavallisen 3–4 barin takaiskuventtiilin (3V1) lisäksi; auki kylmällä kelillä, kiinni kesällä | noin **⚠ ei tiedossa** (tavallinen 1":n hydrauliikkapalloventtiili) | Ei automaattinen. Jos venttiili unohtuu auki, öljy lämpenee kuin ilman jäähdytintä; öljyn lämpötilahälytys (70 °C) varoittaa |
-| **Sähköohjattu ohitus** (ehdotus 2026-12-08) | 24 V:n moottoroitu 1":n täysaukkoinen 2-tiepalloventtiili jäähdyttimen rinnalle (ei 3-tieventtiiliä), ohjaus lämpötila-anturilla ja termostaattireleellä tai anturinodella. Ks. alla | **⚠ ei tiedossa** (arvio noin 100–250 €, ei haettu) | Halvin automaattinen vaihtoehto. Vaatii öljynkestävät tiivisteet (FKM tai NBR, ei EPDM) |
+| **Sähköohjattu ohitus** (ehdotus 2026-12-08) | 24 V:n moottoroitu 1":n täysaukkoinen 2-tiepalloventtiili jäähdyttimen rinnalle (ei 3-tieventtiiliä), ohjaus lämpötila-anturilla ja termostaattireleellä tai anturinodella. Ks. alla | noin **90–125 €** (ks. haku alla) | Halvin automaattinen vaihtoehto. Vaatii öljynkestävät tiivisteet (FKM tai NBR, ei EPDM) |
 
 **Suositus [arvio]:** ensimmäiselle kaudelle tavallinen takaiskuventtiili (3V1), öljyn
 lämpötila-anturi ja kuivainhuohotin, mutta ei termostaattista ohitusventtiiliä. Jos mittaukset
@@ -416,6 +416,21 @@ on halvin automaattinen ratkaisu.
   virtapiikkien suojana, vaikka ohjaus tai venttiili pettäisi.
 - Pätevän henkilön pitää tarkistaa kytkentä ennen rakentamista, koska paluulinja on yhteinen
   ohjauksen (orbitroli) kanssa.
+
+**Moottoroidut venttiilit, haku 2026-12-08** (myyjien sivuja ei saatu auki; hakutulosten
+tiivistelmät, **⚠ tarkista** ennen tilausta):
+
+| Venttiili | Tiedot | Hinta | Arvio |
+|---|---|---|---|
+| **Connexion ABVM08SV** (1″ Motorised Ball Valve Mini, Iso-Britannia) | 2/2-tie, täysaukkoinen 25 mm, 304 RST, 1" BSP, istukat PTFE ja tiivisteet **FKM**; 0–10 bar, −15…+100 °C; 9–24 V AC/DC; avautuu ja sulkeutuu 4–6 s; asennonosoitin; saatavana **failsafe-versio (kondensaattori ajaa venttiilin kiinni sähkökatkossa)** tai avaa/sulje-versio. Yksi jälleenmyyjäsivu ilmoittaa PVC-rungon ja EPDM-tiivisteet, joten tiedot ovat ristiriitaiset | **86,47 £ alv 0 / 103,76 £ sis. ALV** (noin 100–120 €, **⚠ tarkista** kurssi, rahti ja tulli) | **Paras löydetty.** Tilataan failsafe-kiinni-versio, ja tiivisteet varmistetaan myyjältä |
+| U.S. Solid 1" RST, 9–24 V AC/DC, 2-wire auto return, NC (Yhdysvallat) | Täysaukkoinen, 304 RST, istukka PTFE; O-renkaiden materiaali **⚠ ei tiedossa**; kierre NPT/G; auto return (kondensaattori, latautuu noin 1 min); käsikäyttö | noin 64–73 $ | Halvin, mutta öljynkestävyys varmistamatta |
+| Bevo/Bosta 0412493, 1" messinki, 24 V, 40 bar | PTFE-tiiviste, 15 W; failsafe **⚠ ei tiedossa** | noin 576–1 113 € | Liian kallis tähän |
+
+Venttiilit on tehty vedelle, mutta käyttöpaine ja -lämpötila riittävät: paluulinjan paine on alle
+noin 5–6 bar ja öljy alle 75 °C [arvio]. PTFE-istukat ja FKM-tiivisteet kestävät mineraalipohjaista
+hydrauliöljyä. Failsafe toimii kondensaattorilla eikä jousella, joten se tarvitsee latautuakseen
+noin 30 s virtaa käynnistyksen jälkeen. Termostaattirele ja anturi ovat lisäksi, hinta
+**⚠ ei tiedossa**.
 
 Lähteet: [partao.com, Emmegi OK92030150BV](https://partao.com/emmegi-ok92030150bv-emmegi-radiator-by-pass-2030-ok92030150bv.html),
 [Emmegi Thermostatic By-pass Valve (PDF)](https://emmegiinc.com/wp-content/uploads/2014/07/Thermostatic-Bypass-Valves-R1.pdf),
