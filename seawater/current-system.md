@@ -233,6 +233,42 @@ Suunnitelma [omistaja 2026-12-08], osat ja huomiot [arvio]:
 - Groco myy tähän tarkoitukseen myös valmista huoltosovitetta (SSC-sarja); sopivuus ja hinta
   **⚠ tarkista**, jos omista osista ei saada NPT-yhteensopivaa kokoonpanoa.
 
+### Talvisäilytys: glykolitäyttö vai kuivaksi laskeminen
+
+Kysymys [omistaja 2026-12-09]. Suositus [arvio, yleistieto; ei päätetty]: **huuhtelu makealla
+vedellä ja täyttö laimennetulla propyleeniglykolilla** huoltosyötön T-haaran kautta.
+
+| | Glykolitäyttö | Kuivaksi laskeminen |
+|---|---|---|
+| Jäätymissuoja | suojaa kaikkialla, minne seos kulkee, myös taskuissa | vain jos linja tyhjenee kokonaan; jäänyt vesi jäätyy ja voi rikkoa osia |
+| Vegalla | onnistuu huoltosyötön kautta kone käyden | vaikea: suodatin, polttoaineenjäähdytin, pumppu, merivaihteen jäähdytin, EC100 ja paluulinja ovat vesilinjan alapuolella, ja niihin jää vettä ilman omia tyhjennystulppia |
+| Korroosio | makea vesi ja inhiboitu glykoli seisovat putkissa; suolainen vesi on huuhdeltu pois | kuiva kupronikkeli ei syövy, mutta puolikuivaksi jäänyt suolainen linja on huonoin |
+| Impelleri | pysyy kosteana | kuivana se jäykistyy ja voi tarttua; irrotetaan talveksi |
+| Työ ja kulut | glykoli ja noin puolen tunnin työ | monta tyhjennyskohtaa avattava ja paineilmalla puhallettava |
+
+Menettely [arvio]:
+
+1. Pohjaventtiili kiinni, huoltohaara auki. Makeaa vettä astiasta kone tyhjäkäynnillä, kunnes
+   ulostulosta tulee makeaa vettä.
+2. Glykoliseos samalla tavalla, kunnes ulostulosta tulee seosta selvästi värjäytyneenä. Kone
+   sammutetaan heti, ettei impelleri käy kuivana.
+3. Huoltohaara kiinni ja tulppa paikalleen. Pohjaventtiili pysyy kiinni talven.
+4. Ulostulosta tulevan seoksen pakkaskestävyys mitataan (refraktometri), koska linjaan jäänyt vesi
+   laimentaa seosta.
+
+- **Propyleeniglykoli, ei etyleeniglykolia:** seos päätyy keväällä ulostulosta ulos.
+  Etyleeniglykoli on myrkyllistä. Seos otetaan silti talteen astiaan ulostulon alta sekä
+  syksyllä että keväällä, eikä sitä lasketa mereen.
+- **Vahvuus:** noin 50 % propyleeniglykolia jäätyy noin −34 °C:ssa, 40 % noin −21 °C:ssa
+  [yleistieto, **⚠ tarkista** tuotteen taulukosta]. Mitoitetaan linjassa olevan, laimentuneen
+  seoksen mukaan.
+- **Määrä:** merivesikierron tilavuus **⚠ ei tiedossa**. Pumppu ottaa tyhjäkäynnillä noin
+  75 l/min (**⚠ vahvistamatta**), joten astian pitää olla iso ja syöttöletkun väljä.
+- **Polttoaineenjäähdytin ja suodatin** täyttyvät samalla, koska ne ovat huoltohaaran jälkeen.
+- **Pohjaventtiili:** palloventtiilin pallon onteloon jää vettä. Jos vene nostetaan talveksi,
+  venttiili jätetään nostamisen jälkeen puoliksi auki, jotta ontelo tyhjenee.
+- EC100:n valmistajan (Bowman) talvisäilytysohje **⚠ tarkista**.
+
 ## 2. Veneellä olevat osat
 
 | Osa | Tieto | Lähde |
@@ -260,7 +296,7 @@ Huomioita [arvio]:
 - [x] Ulostulon korkeus vesilinjasta: arviolta noin 40 cm [omistaja 2026-12-08]; sulkuventtiili ei ole välttämätön [arvio]
 - [ ] Veden reitti koneessa: kulkeeko vesi jälkijäähdyttimen (ahtimen puoli) kautta pakosarjalle
 - [x] ~~Letkutyyppi: märkäpakoletku~~: märkäpakoa ei ole, vesi menee laidan läpi; liitoksissa lyhyet merivesi- tai silikoniletkut [omistaja 2026-12-08]
-- [ ] Talvityhjennyksen kohta linjassa
+- [ ] Talvisäilytys: päätä glykolitäyttö vai kuivaksi laskeminen (suositus glykoli, ks. [Talvisäilytys](#talvisäilytys-glykolitäyttö-vai-kuivaksi-laskeminen)); talvehtiiko Vega vedessä vai nostettuna; merivesikierron tilavuus
 - [x] Läpiviennin kierrekoko: 2" NPT [omistaja 2026-12-07]
 - [x] Läpiviennin kierteen tiivistys: pellava ja putkikitti, omasta takaa [omistaja 2026-12-08]
 - [ ] Hanki letkuyhde merivesiläpivientiin: **Groco PTH-2000** sopii läpivientiin [omistaja 2026-12-07]. Tuotteen tietoja (materiaali, kierre, letkukoko) ei tarkistettu valmistajan sivulta, koska sivu ei auennut istunnossa; varmista ennen tilausta, että se on 2" NPT × 2":n letku
