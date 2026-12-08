@@ -94,12 +94,16 @@ toisin.
 
 ## Git-työnkulku (tee käyttäjän puolesta)
 
-- **Larin muutokset menevät suoraan `main`-haaraan** ilman pull requestia: committaa ja pushaa
-  `main`iin (tai yhdistä istunnon haara fast-forwardina `main`iin ja poista haara).
-- **Muiden muutokset menevät pull requestina.** Älä committaa niitä suoraan `main`iin; työskentele
-  haarassa (Claude Coden verkkoversio antaa jokaiselle istunnolle oman haaran).
-- **Kuka käyttäjä on:** jos `git config user.name` on Lari, tai käyttäjä kertoo olevansa Lari, toimi
-  Larin säännöllä. Jos asia on epäselvä, kysy kerran ennen tallennusta.
+- **Omistajien (Lari ja Ville) muutokset menevät suoraan `main`-haaraan** ilman pull requestia
+  (Ville lisätty 2026-12-08 [omistaja 2026-12-08]): committaa ja pushaa `main`iin (tai yhdistä
+  istunnon haara fast-forwardina `main`iin ja poista haara).
+- **Jos istunto ei pysty pushaamaan `main`iin** (esim. Claude Coden verkkoversio sallii vain
+  istunnon oman haaran), pushaa haara, avaa pull request ja yhdistä se heti itse. Jos et pysty
+  yhdistämään sitä, anna käyttäjälle linkki ja pyydä painamaan **Merge pull request**.
+- **Muiden kuin omistajien muutokset menevät pull requestina,** jonka omistaja hyväksyy. Älä
+  committaa niitä suoraan `main`iin.
+- **Kuka käyttäjä on:** jos `git config user.name` on Lari tai Ville, tai käyttäjä kertoo olevansa
+  jompikumpi, toimi omistajien säännöllä. Jos asia on epäselvä, kysy kerran ennen tallennusta.
 - **Aloita uusimmasta `main`-haarasta.** Jos haara on jäljessä, päivitä se ennen muokkauksia.
 - **Pidä commitit ja pull requestit pieninä,** yksi aihe kerrallaan. Commit-viestit englanniksi.
   Pull requestin kuvaus suomeksi, alkaen selkokielisestä yhteenvedosta, jonka omistaja voi hyväksyä
@@ -121,8 +125,8 @@ asennusohjeita. Toimi näin **jokaisen istunnon alussa**, ennen kuin vastaat kä
    "📬 Viesti sinulle (lähettäjä, päivä)". Auta tarvittaessa ohjeiden läpikäynnissä ja jatka
    sitten käyttäjän asiaan.
 4. Kun käyttäjä sanoo tehneensä asian tai lukeneensa viestin, siirrä viesti kohtaan **Kuitatut**
-   päivämäärän kanssa ja tallenna se tavallisen tallennussäännön mukaan (Larin muutokset `main`iin,
-   muiden pull requestina). Älä poista viestiä.
+   päivämäärän kanssa ja tallenna se tavallisen tallennussäännön mukaan (omistajien muutokset suoraan
+   `main`iin). Älä poista viestiä.
 
 Viestit ovat julkisia kuten muukin repo: niihin ei kirjoiteta henkilötietoja eikä salasanoja.
 Kun käyttäjä pyytää jättämään viestin toiselle, lisää se kohtaan **Avoimet**.
@@ -131,7 +135,7 @@ Kun käyttäjä pyytää jättämään viestin toiselle, lisää se kohtaan **Av
 
 | Taito | Käytä, kun käyttäjä… |
 |---|---|
-| `/save` | haluaa tallentaa tai lopettaa: commit, push ja pull request |
+| `/save` | haluaa tallentaa tai lopettaa: commit ja push `main`iin (omistajat) tai pull request (muut) |
 | `/add-info` | kertoo uusia tietoja, mittauksia, kuvia tai datalehtiarvoja |
 | `/log-decision` | kertoo, että jotain on päätetty |
 | `/open-questions` | kysyy, mikä on vielä auki tai puuttuu, tai mitä tehdä seuraavaksi |

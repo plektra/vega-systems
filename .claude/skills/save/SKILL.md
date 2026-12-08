@@ -1,9 +1,9 @@
 ---
 name: save
-description: Tallentaa istunnon muutokset GitHubiin (Larin muutokset suoraan mainiin, muiden pull requestina). Käytä, kun käyttäjä sanoo "tallenna", "valmis", "save" tai "done", tai pyytää lähettämään tai jakamaan muutoksensa.
+description: Tallentaa istunnon muutokset GitHubiin (omistajien Larin ja Villen muutokset suoraan mainiin, muiden pull requestina). Käytä, kun käyttäjä sanoo "tallenna", "valmis", "save" tai "done", tai pyytää lähettämään tai jakamaan muutoksensa.
 ---
 
-# Tallenna muutokset pull requestina
+# Tallenna muutokset
 
 Käyttäjä ei välttämättä osaa gitiä. Tee kaikki vaiheet itse ja kerro lopputulos yhdellä tai
 kahdella selkeällä lauseella käyttäjän kielellä.
@@ -13,9 +13,12 @@ kahdella selkeällä lauseella käyttäjän kielellä.
    avointen kysymysten listat ja `decisions.md` päivitetty, tiedostojen väliset linkit toimivat.
    Korjaa pienet puutteet; kerro isommista.
 3. **Selvitä, kuka käyttäjä on** (ks. `CLAUDE.md`, Git-työnkulku).
-   - **Lari:** tuo uusin `main`, committaa (vaihe 5) ja pushaa suoraan `main`iin. Jos olet
-     istunnon haarassa, yhdistä se fast-forwardina `main`iin, pushaa `main` ja poista haara. Ohita
-     pull request (vaihe 6) ja kerro: "Tallennettu suoraan päädokumentteihin."
+   - **Omistaja (Lari tai Ville):** tuo uusin `main`, committaa (vaihe 5) ja pushaa suoraan
+     `main`iin. Jos olet istunnon haarassa, yhdistä se fast-forwardina `main`iin, pushaa `main` ja
+     poista haara. Ohita pull request (vaihe 6) ja kerro: "Tallennettu suoraan päädokumentteihin."
+     Jos istunto ei pysty pushaamaan `main`iin (esim. verkkoversio sallii vain istunnon oman
+     haaran), tee vaiheet 4–6 ja **yhdistä pull request heti itse**. Jos et pysty yhdistämään
+     sitä, anna linkki ja pyydä käyttäjää painamaan *Merge pull request*.
    - **Muut:** varmista, ettet ole `main`-haarassa. Jos olet, luo aiheen mukainen haara, esim.
      `hydraulics/steering-cylinder-data`, ja jatka vaiheisiin 4–7.
 4. **Tuo uusin `main`** (`git fetch origin main`, sitten merge tai rebase). Jos tulee konflikteja,

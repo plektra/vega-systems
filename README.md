@@ -38,10 +38,10 @@ Clauden kanssa selaimessa tai puhelimessa.
    - *"Mitä hydrauliikassa on vielä auki?"* (tai `/open-questions`)
    - *"Päätettiin ostaa Borellin 30502-kytkin."* (tai `/log-decision`)
    - *"Vertaa näitä kahta pumppua: <linkki>"*
-3. **Kun olet valmis, sano "tallenna"** (tai `/save`). Claude tallentaa muutoksesi ja tekee
-   *pull requestin* eli muutosehdotuksen, joka odottaa hyväksyntää. Saat linkin.
-4. **Hyväksy:** avaa linkki ja paina **Merge pull request**. Myös Lari voi tehdä sen. Ennen
-   hyväksyntää muutos ei ole osa päädokumentteja.
+3. **Kun olet valmis, sano "tallenna"** (tai `/save`). Claude tallentaa omistajien (Lari ja
+   Ville) muutokset suoraan päädokumentteihin.
+4. **Jos saat linkin muutosehdotukseen** (*pull request*), Claude ei pystynyt tallentamaan suoraan:
+   avaa linkki ja paina **Merge pull request**. Ennen sitä muutos ei ole osa päädokumentteja.
 
 ### Vinkkejä
 
