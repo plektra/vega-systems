@@ -178,6 +178,20 @@ Suunnitelma [omistaja 2026-12-08], osat ja huomiot [arvio]:
   astiasta. Pumppu ottaa tyhjäkäynnillä noin 75 l/min (**⚠ vahvistamatta**), eli tavallinen
   puutarhaletku (noin 15–20 l/min) ei riitä yksin: impelleri käy osin kuivana. Syöttö astiasta tai
   saavista väljällä letkulla (vähintään 1"), ja haaran koko sen mukaan.
+- **Paineveden kytkeminen suoraan huoltohaaraan** (kysymys [omistaja 2026-12-09]; [arvio]):
+  onnistuu makeavesihuuhteluun, mutta vain näillä ehdoilla:
+  - **Vain koneen käydessä.** Seisova impelleripumppu ei päästä vettä läpi, joten verkoston
+    paine (noin 3–6 bar) jäisi imupuolen osiin: suodattimeen, polttoaineenjäähdyttimeen,
+    letkuliitoksiin ja pumpun akselitiivisteeseen. Niitä ei ole tehty paineelle (suodattimen
+    painekesto **⚠ ei tiedossa**). Hana avataan vasta koneen käydessä ja suljetaan ennen
+    sammutusta.
+  - **Letku ei riitä pumpulle:** hanasta tulee noin 15–20 l/min, pumppu ottaa tyhjäkäynnillä
+    noin 75 l/min. Pumppu käy vajaalla vedellä; lyhyt huuhtelu tyhjäkäynnillä käy, mutta
+    kierroksia ei nosteta eikä konetta käytetä näin pitkään.
+  - **Takaiskuventtiili** letkuun, ettei merivesikierron vesi pääse takaisin vesijohtoon.
+  - Vegalla ei ole märkäpakoa, joten vesi ei voi nousta pakoputkea pitkin koneeseen.
+  - **Suositus:** letku saaviin ja pumppu imee saavista. Silloin linjaan ei tule painetta,
+    veden riittävyyden näkee pinnasta, ja sama järjestely käy glykolin syöttöön.
 - **Vikatilanne:** jos huoltohaaran venttiili jää auki pohjaventtiilin ollessa auki, merivesi
   pääsee haarasta alukseen. Siksi haaraan venttiilin lisäksi tulppa, ja venttiili merkitään.
 - Joustoletku tuetaan niin, ettei se väännä korkeaa venttiilipinoa.
