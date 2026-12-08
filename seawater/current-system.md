@@ -30,7 +30,7 @@ Merivesipumppu ja piirin jäähdyttimet: ks. [vessel/README.md](../vessel/README
 | Kupariputket | Ulkohalkaisija **54 mm** (kupariputken vakiokoko; ulkohalkaisija oletettu, **⚠ tarkista**). Putkea on omasta takaa, eikä sitä tarvitse ostaa [omistaja 2026-12-08]. Pituudet ja seinämävahvuus **⚠ ei tiedossa** | [omistaja 2026-12-07], [omistaja 2026-12-08] |
 | Joustoletku läpiviennistä raakavesisuodattimelle | Letku on omasta takaa [omistaja 2026-12-08]. Koko oletettavasti 2" kuten tulolinja, **⚠ tarkista**, että se sopii Groco PTH-2000:n letkukokoon. Raakavesisuodattimen malli ja liitännät **⚠ ei tiedossa** | [omistaja 2026-12-08] |
 
-| Supistusletku (silikoni, sininen) ID 45/54 | Sisähalkaisijat 45 mm ja 54 mm: liittää 44–44,5 mm:n putket/päädyt 54 mm:n kupariputkeen. **Tarvitaan 3 kpl.** Kuva: [img/reducer-hose-45-54.jpg](img/reducer-hose-45-54.jpg) | [omistaja 2026-12-07] |
+| Supistusletku (silikoni, sininen) ID 45/54 | Sisähalkaisijat 45 mm ja 54 mm: liittää 44–44,5 mm:n putket/päädyt 54 mm:n kupariputkeen. **Tarvitaan 3 kpl: 2 suoraa ja 1 silikoninen 90° supistuskäyrä 45/54** merivaihteen öljynjäähdyttimen toiseen päähän [omistaja 2026-12-08]. Kuva: [img/reducer-hose-45-54.jpg](img/reducer-hose-45-54.jpg) | [omistaja 2026-12-07], [omistaja 2026-12-08] |
 
 Huomioita [arvio]:
 - 54 mm on hieman yli 2" (50,8 mm). Jos kupariputkea käytetään tulolinjassa, letkuliitoksiin tarvitaan
@@ -49,8 +49,8 @@ Huomioita [arvio]:
 - [x] Läpiviennin kierrekoko: 2" NPT [omistaja 2026-12-07]
 - [x] Läpiviennin kierteen tiivistys: pellava ja putkikitti, omasta takaa [omistaja 2026-12-08]
 - [ ] Hanki letkuyhde merivesiläpivientiin: **Groco PTH-2000** sopii läpivientiin [omistaja 2026-12-07]. Tuotteen tietoja (materiaali, kierre, letkukoko) ei tarkistettu valmistajan sivulta, koska sivu ei auennut istunnossa; varmista ennen tilausta, että se on 2" NPT × 2":n letku
-- [ ] Hanki 4 kpl 90° kupariputken käyriä "2 tuuman" kupariputkeen [omistaja 2026-12-07]. Veneen kupariputket ovat 54 mm, joten käyrien pitää olla 54 mm:n kupariputkelle (juotettava tai puristettava), ei 2" (50,8 mm) [arvio]; **⚠ tarkista**, että tarkoitetaan 54 mm:n putkea
-- [ ] Hanki 3 kpl 45/54-supistusletkuja ja niihin kiristimet (2 kpl kumpaankin päähän, A4)
+- [ ] Hanki **3 kpl** 90° kupariputken käyriä "2 tuuman" kupariputkeen [omistaja 2026-12-07]; alun perin 4, yksi korvattu silikonisella 90° supistuskäyrällä öljynjäähdyttimellä [omistaja 2026-12-08]. Veneen kupariputket ovat 54 mm, joten käyrien pitää olla 54 mm:n kupariputkelle (juotettava tai puristettava), ei 2" (50,8 mm) [arvio]; **⚠ tarkista**, että tarkoitetaan 54 mm:n putkea
+- [ ] Hanki 45/54-supistusletkut: 2 kpl suoria ja 1 kpl 90° käyrä (silikoni, öljynjäähdyttimen toiseen päähän) ja niihin kiristimet (2 kpl kumpaankin päähän, A4)
 - [x] Kupariputken (54 mm) hankinta: putkea on omasta takaa [omistaja 2026-12-08]
 - [x] Joustoletku läpiviennistä raakavesisuodattimelle: on omasta takaa [omistaja 2026-12-08]
 - [ ] Raakavesisuodattimen malli ja liitäntäkoot
