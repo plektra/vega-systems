@@ -21,7 +21,7 @@ Merivesipumppu ja piirin jäähdyttimet: ks. [vessel/README.md](../vessel/README
 |---|---|---|
 | Merivesiläpivienti → tulolinja 2" | Läpivientiin tarvitaan **letkuyhde 2":n letkulle** (kirjattu sanelusta "Merviasi läpivientiin"; tulkittu meriveden tulon läpivienniksi, **⚠ tarkista**). Läpiviennin kierre **2" NPT** [omistaja 2026-12-07]. Sopiva letkuyhde: **Groco PTH-2000** [omistaja 2026-12-07]. NPT on amerikkalainen kartiokierre: eurooppalaiset veneosat ovat yleensä BSP-kierteisiä (2": 11 kierrettä/tuuma, NPT 11,5), eivätkä ne tiivisty keskenään, joten letkuyhteen pitää olla nimenomaan 2" NPT -ulkokierteinen [arvio]. Materiaaliksi pronssi tai DZR-messinki (ei tavallista messinkiä, joka sinkkikatoaa meressä) [arvio]. **Kierre tiivistetään pellavalla ja putkikitillä** (omasta takaa) [omistaja 2026-12-08]: ohut kerros pellavaa myötäpäivään, ensimmäinen kierre paljaaksi, pellavalle tarkoitettu kitti (esim. Unipak, Fermit), maltillinen kiristys, koska kartiokierre ja vedessä turpoava pellava voivat haljaista pronssiosan; liitos tarkistetaan vesillelaskun jälkeen [arvio] | [omistaja 2026-12-07], [omistaja 2026-12-08] |
 | Hydrauliöljyn jäähdytin Bowman EC100 | **Sarjaan merivesipäälinjaan**, koko virtaus jäähdyttimen läpi; rinnakkaishaaraa ei tehdä (päätös 2026-12-07). 1-vetoinen; nykyiset valurautakannet romutetaan (päätös 2026-12-07), uusien kansien vesiyhteen koko **⚠ ei tiedossa**. Paikka sarjassa (ennen tai jälkeen merivaihteen jäähdyttimen) **⚠ päättämättä**. Ks. [oil-cooling](../hydraulics/design/oil-cooling.md#merivesi) | [omistaja 2026-12-07] |
-| Pakosarjan lähtö (1") → kupariputki 54 mm | Pakosarjalta tuleva linja liitetään **T-haaralla** 54 mm:n kupariputkeen (sanelun "THR:llä" tarkoitti T-haaraa [omistaja 2026-12-08]). Tarvitaan supistava T (54 mm × 1") tai kupariputkeen juotettava/hitsattava 1":n haara [arvio] | [omistaja 2026-12-07] |
+| Pakosarjan lähtö (1") → kupariputki 54 mm | Pakosarjalta tuleva linja liitetään **T-haaralla** 54 mm:n kupariputkeen (sanelun "THR:llä" tarkoitti T-haaraa [omistaja 2026-12-08]). Käytetään **valmista supistavaa T:tä** (54 mm × noin 1") [omistaja 2026-12-08] | [omistaja 2026-12-07] |
 
 ## 2. Veneellä olevat osat
 
@@ -56,7 +56,9 @@ Huomioita [arvio]:
 - [ ] Raakavesisuodattimen malli ja liitäntäkoot
 - [ ] Kupariputken käyttökohde: pakosarjan lähtö liitetään siihen; mikä linja kupariputki on ja minne se johtaa
 - [x] Pakosarjan lähdön liitos kupariputkeen: T-haara [omistaja 2026-12-08]
-- [ ] T-haaran toteutus: valmis supistava T 54 mm × 1" vai kupariputkeen juotettava 1":n haara
+- [x] T-haaran toteutus: **valmis supistava T** juotetaan 54 mm:n kupariputkeen [omistaja 2026-12-08]
+- [ ] Supistavan T:n haaran koko: kupariosat ovat metrisiä (esim. 54 × 28 mm), eikä 1" (25,4 mm) ole vakiokoko. Haaran tai siihen juotettavan putkenpätkän pitää sopia pakosarjalta tulevan 1":n letkun sisähalkaisijaan [arvio]; letkun koko **⚠ tarkista** ennen tilausta
+- [ ] Hanki 2 kpl A4-kiristimiä 1":n letkulle T-haaraan
 - [ ] Meriveden tulolinjan 2": ulko- vai sisähalkaisija
 - [ ] Merivaihteen jäähdyttimen materiaalit (valurautaiset kannet syöpyvät merivedessä kuten EC100:n) ja kunto: avataan ja tarkistetaan
 - [ ] Hydrauliöljyn jäähdyttimen (EC100) paikka sarjassa ja liitokset päälinjaan; uusien kansien vesiyhteen koko
