@@ -63,7 +63,8 @@ Huomioita [arvio]:
   - 1 kpl **45° käyrä** 1":n kupariputkelle
   - 1 kpl **liitin (muhvi)** 1":n putkesta supistavan T:n haaraan
   Kupariputket ovat Euroopassa metrisiä: 1":tä lähin koko on 28 mm (amerikkalainen 1" nimelliskoko on ulkohalkaisijaltaan 28,6 mm). Putken, käyrän, liittimen ja T:n haaran pitää olla samaa kokoa, **⚠ tarkista** ennen tilausta [arvio]
-- [ ] Liitos pakosarjan 1":n lähdöstä kupariputkeen: letkunpätkä ja 2 kpl A4-kiristimiä vai suora liitos; **⚠ ei tiedossa**
+- [x] Liitos pakosarjan 1":n lähdöstä kupariputkeen: **lyhyt letkunpätkä** [omistaja 2026-12-08]
+- [ ] Hanki letkunpätkä ja 2 kpl A4-kiristimiä pakosarjan lähdön ja 28 mm:n kupariputken väliin. Lähtö on 1" (25,4 mm) ja kupariputki 28 mm, joten letku on 25 mm:n silikoniletku, joka venyy 28 mm:n putkelle, tai supistusletku 25/28 [arvio]. Letkun pitää kestää pakosarjalta tulevan veden lämpö (silikoni tai lämmönkestävä jäähdytysvesiletku) [arvio]; onko letkua omasta takaa, **⚠ ei tiedossa**
 - [ ] Meriveden tulolinjan 2": ulko- vai sisähalkaisija
 - [ ] Merivaihteen jäähdyttimen materiaalit (valurautaiset kannet syöpyvät merivedessä kuten EC100:n) ja kunto: avataan ja tarkistetaan
 - [ ] Hydrauliöljyn jäähdyttimen (EC100) paikka sarjassa ja liitokset päälinjaan; uusien kansien vesiyhteen koko
