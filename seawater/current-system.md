@@ -166,6 +166,21 @@ Suunnitelma [omistaja 2026-12-08], osat ja huomiot [arvio]:
 - **Vikatilanne:** jos huoltohaaran venttiili jää auki pohjaventtiilin ollessa auki, merivesi
   pääsee haarasta alukseen. Siksi haaraan venttiilin lisäksi tulppa, ja venttiili merkitään.
 - Joustoletku tuetaan niin, ettei se väännä korkeaa venttiilipinoa.
+- **2":n NPT–BSP-sovitenippa, hakutulokset 2026-12-08** (hakukoneen tiivistelmistä, sivuja ei
+  avattu; hinnat ja saatavuus **⚠ tarkista**):
+  - [Nero HN32TN](https://www.nero.co.uk/Catalogue/Fittings/Hydraulic/Hydraulic-Fittings-Seals/Hexagon-Nipple-BSPTNPT):
+    2" BSPT × 2" NPT -kuusionippa, ruostumaton 316, noin 124 £ (alv 0 %), Iso-Britannia.
+  - [McMaster-Carr 5832T13](https://www.mcmaster.com/products/brass-bspt-to-npt-pipe-adapters):
+    2" BSPT × NPT -nippa, punamessinki (230), Yhdysvallat; hinta **⚠ ei tiedossa**.
+  - [Zoro](https://www.zoro.com/zoro-select-hex-nipple-304-ss-2-mnpt-x-m-bspt-zusa-pf-8381/i/G300420918/):
+    2" NPT × BSPT -kuusionippa, ruostumaton 304, noin 77 $, Yhdysvallat.
+  - Pronssista 2":n sovitenippaa ei löytynyt. Suomalaisilta toimittajilta (Würth, Mittaletku)
+    löytyi BSP–NPT-nippoja vain 1":n kokoon asti.
+  - **Suositus [arvio]:** vältä sovite 2":n koossa. Letkukara tilataan joka tapauksessa, joten
+    samalla voi tilata NPT-kierteisen pronssisen kaksoisnipan ja T-kappaleen. Kierre muunnetaan
+    vasta pienessä huoltohaarassa (1":n NPT–BSP-nippoja saa Suomesta). Ruostumaton nippa
+    pronssiosien välissä vesilinjan alapuolella on huonoin vaihtoehto (rakokorroosio kierteissä
+    ja galvaaninen pari); 304 ei kelpaa meriveteen lainkaan.
 - Groco myy tähän tarkoitukseen myös valmista huoltosovitetta (SSC-sarja); sopivuus ja hinta
   **⚠ tarkista**, jos omista osista ei saada NPT-yhteensopivaa kokoonpanoa.
 
