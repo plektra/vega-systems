@@ -9,7 +9,8 @@ Merivesipumppu ja piirin jäähdyttimet: ks. [vessel/README.md](../vessel/README
 
 Omistajan kuvaus [omistaja 2026-12-08]:
 
-1. Pohjan läpivienti (2") ja palloventtiili
+1. Pohjan läpivienti (2") ja palloventtiili (Groco TH-2000, IBVF-2000 ja IBV-2000), jonka päälle
+   tulee T-haara huoltosyöttöä varten [omistaja 2026-12-08]
 2. Raakavesisuodatin
 3. Moottorin polttoaineenjäähdytin
 4. Moottorin raakavesipumppu, jolta linja haarautuu kahtia (pumppu ja haaroitus ovat yksi
@@ -132,10 +133,41 @@ osoitin. Suositus [arvio; hinnat ja painetasot **⚠ ei tiedossa**]:
 
 | Liitos | Suunnitelma | Lähde |
 |---|---|---|
+| Pohjaventtiilin rakenne (alhaalta ylös) | **Groco IBVF-2000** -laippa, jossa **Groco TH-2000** -läpivienti; sen päällä **Groco IBV-2000** -palloventtiili, jonka lähdössä on **2":n sisäpuolinen NPT-kierre**. Tuotteiden tietoja ei ole tarkistettu valmistajan sivuilta | [omistaja 2026-12-08] |
+| Huoltosyötön T-haara pohjaventtiilin päälle | Venttiilin lähtöön tehdään **T-haara huoltosyöttöä varten** (makea vesi, glykoli jne.). T:n läpimenosta jatketaan **2":n letkukaralla** ja joustavalla letkulla raakavesisuodattimelle. Osat löytyvät luultavasti omasta takaa, paitsi 2":n letkukara. Osaluettelo ja huomiot: ks. [Huoltosyöttö](#huoltosyöttö-pohjaventtiilin-t-haara) | [omistaja 2026-12-08] |
 | Merivesiläpivienti → tulolinja 2" | Läpivientiin tarvitaan **letkuyhde 2":n letkulle** (kirjattu sanelusta "Merviasi läpivientiin"; tulkittu meriveden tulon läpivienniksi, **⚠ tarkista**). Läpiviennin kierre **2" NPT** [omistaja 2026-12-07]. Sopiva letkuyhde: **Groco PTH-2000** [omistaja 2026-12-07]. NPT on amerikkalainen kartiokierre: eurooppalaiset veneosat ovat yleensä BSP-kierteisiä (2": 11 kierrettä/tuuma, NPT 11,5), eivätkä ne tiivisty keskenään, joten letkuyhteen pitää olla nimenomaan 2" NPT -ulkokierteinen [arvio]. Materiaaliksi pronssi tai DZR-messinki (ei tavallista messinkiä, joka sinkkikatoaa meressä) [arvio]. **Kierre tiivistetään pellavalla ja putkikitillä** (omasta takaa) [omistaja 2026-12-08]: ohut kerros pellavaa myötäpäivään, ensimmäinen kierre paljaaksi, pellavalle tarkoitettu kitti (esim. Unipak, Fermit), maltillinen kiristys, koska kartiokierre ja vedessä turpoava pellava voivat haljaista pronssiosan; liitos tarkistetaan vesillelaskun jälkeen [arvio] | [omistaja 2026-12-07], [omistaja 2026-12-08] |
 | Hydrauliöljyn jäähdytin Bowman EC100 | **Sarjaan merivesipäälinjaan**, koko virtaus jäähdyttimen läpi; rinnakkaishaaraa ei tehdä (päätös 2026-12-07). 1-vetoinen; nykyiset valurautakannet romutetaan (päätös 2026-12-07), uusien kansien vesiyhteen koko **⚠ ei tiedossa**. **Paikka: merivesilinjan loppupää, juuri ennen laidan ulostuloa** [omistaja 2026-12-08]; putkisto on tässä kohdassa pitkälti vesilinjan alapuolella [omistaja 2026-12-08], joten jäähdytin on ulostuloa alempana, pysyy sammutettuna täynnä vettä ja tyhjennetään talveksi [arvio]. Mahdollinen hätäohitus: 1 1/2":n (vähintään 1 1/4") palloventtiili jäähdyttimen ympäri, päättämättä [laskelma]. Ks. [oil-cooling](../hydraulics/design/oil-cooling.md#merivesi) | [omistaja 2026-12-07], [omistaja 2026-12-08] |
 | Meriveden ulostulo | Vesi johdetaan **54 mm:n kupariputkella laidan läpi ulos, arviolta noin 40 cm vesilinjan yläpuolelle** [omistaja 2026-12-08, arvio]. Linjan loppupää on 54 mm:n kupariputkea; letkua käytetään vain lyhyinä pätkinä liitoksissa. **Ulostulossa ei ole sulkuventtiiliä eikä takaiskuventtiiliä**, pelkkä suora putki ulos. Pakosarjan 1":n lähtö yhtyy samaan putkeen. Huom. [yleistieto, arvio]: noin 40 cm:n korkeudella ulostulo jää veden alle vain kovassa aallokossa tai suuressa kallistumassa, joten sulkuventtiili ei ole välttämätön; riski on pieni, kunhan liitosletkuissa on kaksi kiristintä ja ne tarkistetaan kausittain. Sulkuventtiili ulostulossa olisi lisävarmistus, mutta kiinni unohtuessaan se katkaisisi koneen jäähdytysveden | [omistaja 2026-12-08] |
 | Pakosarjan lähtö (1") → kupariputki 54 mm | Pakosarjalta tuleva linja liitetään **T-haaralla** 54 mm:n kupariputkeen (sanelun "THR:llä" tarkoitti T-haaraa [omistaja 2026-12-08]). Käytetään **valmista supistavaa T:tä** (54 mm × noin 1") [omistaja 2026-12-08] | [omistaja 2026-12-07] |
+
+### Huoltosyöttö: pohjaventtiilin T-haara
+
+Suunnitelma [omistaja 2026-12-08], osat ja huomiot [arvio]:
+
+| Osa (alhaalta ylös) | Huomio |
+|---|---|
+| Groco IBV-2000, lähtö 2" NPT sisäkierre | olemassa |
+| Kaksoisnippa 2" NPT (ulko–ulko), mahdollisimman lyhyt | pitää pinon matalana, jolloin venttiiliin kohdistuu vähemmän vääntöä |
+| T-kappale 2" (kolme sisäkierrettä) | läpimeno pystyyn, haara sivulle |
+| Läpimenoon: **letkukara 2" NPT ulkokierre × 2":n letku** (esim. Groco PTH-2000) | ainoa osa, jota ei ole omasta takaa; sama osa kuin aiemmin kirjattu letkuyhde |
+| Haaraan: supistus (esim. 2" → 1" tai 1 1/4"), **oma sulkuventtiili** ja tulppa tai letkuliitin | haara on vesilinjan alapuolella, joten siihen kaksinkertainen sulku: venttiili ja tulppa |
+
+- **Kaikkien kierteiden pitää olla NPT:tä.** Eurooppalaiset varaosat ovat yleensä BSP-kierteisiä,
+  eikä 2":n BSP tiivisty NPT:hen (11 ja 11,5 kierrettä tuumalla). Omasta takaa löytyvien osien
+  kierre **⚠ tarkista** ennen asennusta. Jos T on BSP-kierteinen, tarvitaan sovite heti venttiilin
+  jälkeen (NPT-ulkokierre × BSP).
+- **Materiaali:** pronssi tai sinkkikadonkestävä (DZR) messinki. Tavallinen messinki ja
+  galvanoitu teräs eivät kelpaa vesilinjan alapuolelle.
+- **Tiivistys:** pellava ja putkikitti kuten läpiviennin kierteessä (päätös 2026-12-08).
+- **Käyttö:** pohjaventtiili kiinni, huoltohaara auki, ja kone imee veden tai glykolin
+  astiasta. Pumppu ottaa tyhjäkäynnillä noin 75 l/min (**⚠ vahvistamatta**), eli tavallinen
+  puutarhaletku (noin 15–20 l/min) ei riitä yksin: impelleri käy osin kuivana. Syöttö astiasta tai
+  saavista väljällä letkulla (vähintään 1"), ja haaran koko sen mukaan.
+- **Vikatilanne:** jos huoltohaaran venttiili jää auki pohjaventtiilin ollessa auki, merivesi
+  pääsee haarasta alukseen. Siksi haaraan venttiilin lisäksi tulppa, ja venttiili merkitään.
+- Joustoletku tuetaan niin, ettei se väännä korkeaa venttiilipinoa.
+- Groco myy tähän tarkoitukseen myös valmista huoltosovitetta (SSC-sarja); sopivuus ja hinta
+  **⚠ tarkista**, jos omista osista ei saada NPT-yhteensopivaa kokoonpanoa.
 
 ## 2. Veneellä olevat osat
 
@@ -168,6 +200,7 @@ Huomioita [arvio]:
 - [x] Läpiviennin kierrekoko: 2" NPT [omistaja 2026-12-07]
 - [x] Läpiviennin kierteen tiivistys: pellava ja putkikitti, omasta takaa [omistaja 2026-12-08]
 - [ ] Hanki letkuyhde merivesiläpivientiin: **Groco PTH-2000** sopii läpivientiin [omistaja 2026-12-07]. Tuotteen tietoja (materiaali, kierre, letkukoko) ei tarkistettu valmistajan sivulta, koska sivu ei auennut istunnossa; varmista ennen tilausta, että se on 2" NPT × 2":n letku
+- [ ] Huoltosyötön T-haara: tarkista omien osien kierteet (NPT vai BSP) ja materiaali; valitse haaran koko, sulkuventtiili ja tulppa; letkukara tulee T:n läpimenoon venttiilin sijaan [omistaja 2026-12-08]
 - [ ] Hanki **3 kpl** 90° kupariputken käyriä "2 tuuman" kupariputkeen [omistaja 2026-12-07]; alun perin 4, yksi korvattu silikonisella 90° supistuskäyrällä öljynjäähdyttimellä [omistaja 2026-12-08]. Veneen kupariputket ovat 54 mm, joten käyrien pitää olla 54 mm:n kupariputkelle (juotettava tai puristettava), ei 2" (50,8 mm) [arvio]; **⚠ tarkista**, että tarkoitetaan 54 mm:n putkea
 - [ ] Hanki 45/54-supistusletkut: 2 kpl suoria ja 1 kpl 90° käyrä (silikoni, öljynjäähdyttimen toiseen päähän) ja niihin kiristimet (2 kpl kumpaankin päähän, A4)
 - [x] Kupariputken (54 mm) hankinta: putkea on omasta takaa [omistaja 2026-12-08]
