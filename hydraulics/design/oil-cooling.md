@@ -187,8 +187,25 @@ väliseinää [omistaja 2026-12-07].*
    merivesivirtaus on 85–170 l/min (3-vetoisen 25–50 l/min). Siksi jäähdytin kytketään **sarjaan
    merivesipäälinjaan** (päätös 2026-12-07), jolloin se saa koko pumpun tuoton (arvio noin
    75–190 l/min) ja veden nopeus putkissa on samaa luokkaa kuin 3-vetoisella sen omalla
-   virtauksella. Tehoarviot (7–9 kW) on laskettu 3-vetoisen luettelotiedoista; 1-vetoisen teho
-   täydellä virtauksella on **⚠ ei tiedossa**, mutta todennäköisesti samaa luokkaa [arvio].
+   virtauksella. Tehoarviot (7–9 kW) on laskettu 3-vetoisen luettelotiedoista; 1-vetoisen
+   valmistajan tehoarvoa hydrauliöljylle ei ole löytynyt (**⚠ ei tiedossa**).
+
+   **Riittääkö 1-vetoinen? (arvio 2026-12-08)** [laskelma, arvio]:
+   - *Veden nopeus putkissa:* 3-vetoisessa vesi kulkee kerrallaan kolmasosan putkista läpi, joten
+     40 l/min vastaa nopeudeltaan 1-vetoisen 120 l/min:ää. Sarjakytkennässä 1-vetoinen saa noin
+     75 l/min tyhjäkäynnillä (noin 0,6-kertainen nopeus), 110 l/min 1000 rpm:llä (noin 0,9) ja
+     190 l/min 1800 rpm:llä (noin 1,6).
+   - *Öljypuoli ratkaisee:* vaippa ja öljyn kulku ovat samat kuin luettelon EC100:ssa, ja
+     öljypuolen lämmönsiirto on tällaisessa jäähdyttimessä yleensä heikompi kuin vesipuolen.
+     Vesipuolen hitaampi virtaus tyhjäkäynnillä pudottaa kokonaistehoa siksi vain vähän,
+     arviolta noin 10–20 %. Runsas vesivirta pitää myös veden lämpenemisen pienenä (8 kW
+     75 l/min:llä noin 1,5 °C), mikä parantaa tehoa.
+   - *Tulos:* noin **6–9 kW**, kun öljy on 50–60 °C ja merivesi 15 °C; pienin tyhjäkäynnillä.
+     Keulapotkurin käytössä lämpöä syntyy noin **3–6 kW** ja matka-ajossa alle 1 kW, joten teho
+     **riittää marginaalilla** myös satamamanöövereissä tyhjäkäynnillä. 20–22 °C:n kesävedellä teho
+     pienenee noin 15–20 %, ja sekin riittää.
+   - *Varmistus:* öljyn lämpötila-anturi (päätetty 2026-10-23) näyttää ensimmäisellä kaudella,
+     pysyykö öljy alle 60 °C:n.
 3. **Tukkeutuneet putket** avataan ja puhdistetaan (esim. muovinen tai messinkinen puhdistustanko
    ja harja, ei teräsporaa, joka vahingoittaa kupronikkeliputken seinämää). Jos putki ei aukea tai
    vuotaa, sen voi tulpata; muutaman putken tulppaus pienentää tehoa vain vähän.
