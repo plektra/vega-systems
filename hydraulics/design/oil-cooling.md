@@ -385,12 +385,37 @@ joten tiedot ovat hakutulosten tiivistelmistä (**⚠ tarkista** ennen tilausta)
 | Hydac, AKG/CMA, OMT, Flowfit | Termostaatti (esim. Hydac/AKG koodi 45 = 45 °C, paineohitus 3 bar; OMT 40–55 °C) on **ilmajäähdyttimen sisäänrakennettu lisävaruste**, ei erillinen venttiili | – | Ei sovi EC100:n kanssa |
 | Mocal, Setrab (auton öljytermostaatit) | Noin 82 °C (180 °F), -8AN- tai M22-liitännät | noin 150–190 $ | Liian kuuma ja liian pieni 55–75 l/min:n paluuvirralle [arvio] |
 | **Halpa vaihtoehto: käsiohitus** | 1":n palloventtiili jäähdyttimen rinnalle tavallisen 3–4 barin takaiskuventtiilin (3V1) lisäksi; auki kylmällä kelillä, kiinni kesällä | noin **⚠ ei tiedossa** (tavallinen 1":n hydrauliikkapalloventtiili) | Ei automaattinen. Jos venttiili unohtuu auki, öljy lämpenee kuin ilman jäähdytintä; öljyn lämpötilahälytys (70 °C) varoittaa |
+| **Sähköohjattu ohitus** (ehdotus 2026-12-08) | 24 V:n moottoroitu 1":n täysaukkoinen 2-tiepalloventtiili jäähdyttimen rinnalle (ei 3-tieventtiiliä), ohjaus lämpötila-anturilla ja termostaattireleellä tai anturinodella. Ks. alla | **⚠ ei tiedossa** (arvio noin 100–250 €, ei haettu) | Halvin automaattinen vaihtoehto. Vaatii öljynkestävät tiivisteet (FKM tai NBR, ei EPDM) |
 
 **Suositus [arvio]:** ensimmäiselle kaudelle tavallinen takaiskuventtiili (3V1), öljyn
 lämpötila-anturi ja kuivainhuohotin, mutta ei termostaattista ohitusventtiiliä. Jos mittaukset
 osoittavat, että öljy jää jatkuvasti alle noin 30 °C:n, pyydetään tarjous TTP:n 43 °C:n
-venttiilistä ja verrataan sitä Emmegiin. Käsiohitus on halvin tapa korjata asia, jos automaattiventtiili
-on liian kallis.
+venttiilistä ja verrataan sitä Emmegiin. Käsiohitus on halvin tapa korjata asia, ja sähköohjattu ohitus
+on halvin automaattinen ratkaisu.
+
+**Sähköohjattu ohitus [arvio, ehdotus 2026-12-08]:**
+
+- **2-tieventtiili rinnakkain, ei 3-tieventtiiliä.** Jäähdyttimen linja pysyy aina auki, ja
+  venttiili avaa sen rinnalle ohituksen. 3-tieventtiili voi kääntyessään tai jumiutuessaan
+  välitilaan sulkea koko paluulinjan. Silloin paluupaine nousee, ja orbitrolin ja PVG 32:n
+  T-linjojen raja on 25 bar. **Ohjaus on turvallisuuskriittinen, joten paluulinjaa ei saa voida
+  sulkea millään venttiilin asennolla.**
+- **Täysaukkoinen palloventtiili, ei magneettiventtiiliä.** Ohitus toimii vain, jos sen
+  painehäviö on pienempi kuin jäähdyttimen (noin 0,44 bar / 60 l/min lämpimällä öljyllä).
+  Tavallisen hydrauliikan magneettiventtiilin painehäviö tällä virralla on todennäköisesti
+  useita bareja, jolloin öljy kulkisi silti jäähdyttimen kautta.
+- **Vikatilanne:** jousipalautteinen venttiili sulkeutuu sähkökatkossa, jolloin kaikki öljy kulkee
+  jäähdyttimen kautta (öljy jää kylmäksi, mutta mikään ei vaurioidu). Ilman jousipalautetta
+  venttiili jää viimeiseen asentoonsa. Jos se jää auki, öljyä ei jäähdytetä, ja 70 °C:n
+  lämpötilahälytys varoittaa.
+- **Ohjaus:** auki alle noin 38 °C, kiinni yli noin 45 °C (hystereesi estää jatkuvan
+  edestakaisen ajon). Voidaan tehdä yksinkertaisella 24 V:n termostaattireleellä tai
+  suunnitellulla anturinodella (öljyn lämpötila-anturi päätetty 2026-10-23). Lisäksi
+  käsikytkin "aina jäähdytys".
+- **Tavallinen takaiskuventtiili 3V1 säilyy** jäähdyttimen rinnalla kylmäkäynnistyksen ja
+  virtapiikkien suojana, vaikka ohjaus tai venttiili pettäisi.
+- Pätevän henkilön pitää tarkistaa kytkentä ennen rakentamista, koska paluulinja on yhteinen
+  ohjauksen (orbitroli) kanssa.
 
 Lähteet: [partao.com, Emmegi OK92030150BV](https://partao.com/emmegi-ok92030150bv-emmegi-radiator-by-pass-2030-ok92030150bv.html),
 [Emmegi Thermostatic By-pass Valve (PDF)](https://emmegiinc.com/wp-content/uploads/2014/07/Thermostatic-Bypass-Valves-R1.pdf),
