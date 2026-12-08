@@ -1,6 +1,6 @@
 # Vega — merivesilinjojen nykytila
 
-> **Tila:** Runko, aloitettu 2026-12-07, päivitetty 2026-12-08. Mitat ovat ulkohalkaisijoita. Merivesilinjoja suunnitellaan; täydennä tietojen
+> **Tila:** Runko, aloitettu 2026-12-07, päivitetty 2026-12-08 (myös ulostulo ja EC100:n paikka). Mitat ovat ulkohalkaisijoita. Merivesilinjoja suunnitellaan; täydennä tietojen
 > karttuessa.
 
 Merivesipumppu ja piirin jäähdyttimet: ks. [vessel/README.md](../vessel/README.md).
@@ -20,7 +20,8 @@ Merivesipumppu ja piirin jäähdyttimet: ks. [vessel/README.md](../vessel/README
 | Liitos | Suunnitelma | Lähde |
 |---|---|---|
 | Merivesiläpivienti → tulolinja 2" | Läpivientiin tarvitaan **letkuyhde 2":n letkulle** (kirjattu sanelusta "Merviasi läpivientiin"; tulkittu meriveden tulon läpivienniksi, **⚠ tarkista**). Läpiviennin kierre **2" NPT** [omistaja 2026-12-07]. Sopiva letkuyhde: **Groco PTH-2000** [omistaja 2026-12-07]. NPT on amerikkalainen kartiokierre: eurooppalaiset veneosat ovat yleensä BSP-kierteisiä (2": 11 kierrettä/tuuma, NPT 11,5), eivätkä ne tiivisty keskenään, joten letkuyhteen pitää olla nimenomaan 2" NPT -ulkokierteinen [arvio]. Materiaaliksi pronssi tai DZR-messinki (ei tavallista messinkiä, joka sinkkikatoaa meressä) [arvio]. **Kierre tiivistetään pellavalla ja putkikitillä** (omasta takaa) [omistaja 2026-12-08]: ohut kerros pellavaa myötäpäivään, ensimmäinen kierre paljaaksi, pellavalle tarkoitettu kitti (esim. Unipak, Fermit), maltillinen kiristys, koska kartiokierre ja vedessä turpoava pellava voivat haljaista pronssiosan; liitos tarkistetaan vesillelaskun jälkeen [arvio] | [omistaja 2026-12-07], [omistaja 2026-12-08] |
-| Hydrauliöljyn jäähdytin Bowman EC100 | **Sarjaan merivesipäälinjaan**, koko virtaus jäähdyttimen läpi; rinnakkaishaaraa ei tehdä (päätös 2026-12-07). 1-vetoinen; nykyiset valurautakannet romutetaan (päätös 2026-12-07), uusien kansien vesiyhteen koko **⚠ ei tiedossa**. Paikka sarjassa (ennen tai jälkeen merivaihteen jäähdyttimen) **⚠ päättämättä**. Ks. [oil-cooling](../hydraulics/design/oil-cooling.md#merivesi) | [omistaja 2026-12-07] |
+| Hydrauliöljyn jäähdytin Bowman EC100 | **Sarjaan merivesipäälinjaan**, koko virtaus jäähdyttimen läpi; rinnakkaishaaraa ei tehdä (päätös 2026-12-07). 1-vetoinen; nykyiset valurautakannet romutetaan (päätös 2026-12-07), uusien kansien vesiyhteen koko **⚠ ei tiedossa**. **Paikka: merivesilinjan loppupää, juuri ennen laidan ulostuloa** [omistaja 2026-12-08]; jäähdytin asennetaan ulostuloa alemmas, jotta se pysyy täynnä vettä [arvio]. Mahdollinen hätäohitus: 1 1/2":n (vähintään 1 1/4") palloventtiili jäähdyttimen ympäri, päättämättä [laskelma]. Ks. [oil-cooling](../hydraulics/design/oil-cooling.md#merivesi) | [omistaja 2026-12-07], [omistaja 2026-12-08] |
+| Meriveden ulostulo | Vesi johdetaan **laidan läpiviennin kautta ulos hieman vesilinjan yläpuolelle**. Läpiviennin koko ja sulkuventtiili **⚠ ei tiedossa** | [omistaja 2026-12-08] |
 | Pakosarjan lähtö (1") → kupariputki 54 mm | Pakosarjalta tuleva linja liitetään **T-haaralla** 54 mm:n kupariputkeen (sanelun "THR:llä" tarkoitti T-haaraa [omistaja 2026-12-08]). Käytetään **valmista supistavaa T:tä** (54 mm × noin 1") [omistaja 2026-12-08] | [omistaja 2026-12-07] |
 
 ## 2. Veneellä olevat osat
@@ -42,7 +43,7 @@ Huomioita [arvio]:
 ## 3. Avoimet kysymykset
 
 - [x] Pakosarjan lähdön koko: 1" ulkohalkaisija [omistaja 2026-12-07]
-- [ ] Minne pakosarjalta lähtevä vesi johdetaan (märkäpakoon vai laidan läpi) ja letkun pituus
+- [ ] Minne pakosarjalta lähtevä vesi johdetaan (märkäpakoon vai laidan läpi) ja letkun pituus; päälinja menee laidan läpi hieman vesilinjan yläpuolelle [omistaja 2026-12-08], koskeeko sama pakosarjan vettä, **⚠ tarkista**
 - [ ] Veden reitti koneessa: kulkeeko vesi jälkijäähdyttimen (ahtimen puoli) kautta pakosarjalle
 - [ ] Letkutyyppi: merivesiletku ennen pakoon suihkutusta, märkäpakoletku (SAE J2006) sen jälkeen
 - [ ] Talvityhjennyksen kohta linjassa
@@ -67,5 +68,7 @@ Huomioita [arvio]:
 - [ ] Hanki letkunpätkä ja 2 kpl A4-kiristimiä pakosarjan lähdön ja 28 mm:n kupariputken väliin. Lähtö on 1" (25,4 mm) ja kupariputki 28 mm, joten letku on 25 mm:n silikoniletku, joka venyy 28 mm:n putkelle, tai supistusletku 25/28 [arvio]. Letkun pitää kestää pakosarjalta tulevan veden lämpö (silikoni tai lämmönkestävä jäähdytysvesiletku) [arvio]; onko letkua omasta takaa, **⚠ ei tiedossa**
 - [ ] Meriveden tulolinjan 2": ulko- vai sisähalkaisija
 - [ ] Merivaihteen jäähdyttimen materiaalit (valurautaiset kannet syöpyvät merivedessä kuten EC100:n) ja kunto: avataan ja tarkistetaan
-- [ ] Hydrauliöljyn jäähdyttimen (EC100) paikka sarjassa ja liitokset päälinjaan; uusien kansien vesiyhteen koko
+- [x] Hydrauliöljyn jäähdyttimen (EC100) paikka sarjassa: linjan loppupää ennen laidan ulostuloa [omistaja 2026-12-08]
+- [ ] EC100:n liitokset päälinjaan ja uusien kansien vesiyhteen koko; mikä putkikoko linjan loppupäässä on (54 mm:n kupari?)
+- [ ] Laidan ulostulon läpiviennin koko ja sulkuventtiili
 - [x] Merivesipumpun putken 44,5 mm on ulkohalkaisija [omistaja 2026-12-07]

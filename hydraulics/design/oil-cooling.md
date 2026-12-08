@@ -6,7 +6,8 @@
 > arkistoon [archive/oil-cooling-f1-61](archive/oil-cooling-f1-61.md))** ja **2026-12-07 (jäähdytin
 > avattu: päätykannet valurautaa ja syöpyneet, 1-vetoinen, osa putkista lähes tukossa, ks.
 > [Kunto](#kunto-avattuna-2026-12-07)) ja **sarjakytkentä merivesipäälinjaan päätetty
-> (2026-12-07)**, ks. [Merivesi](#merivesi). Muuten ei vielä päätöstä.
+> (2026-12-07)**, ks. [Merivesi](#merivesi), ja **2026-12-08 (paikka merivesilinjan loppupäässä
+> ennen laidan ulostuloa; hätäohituksen mitoitus)**. Muuten ei vielä päätöstä.
 > Laskelmat ovat arvioita [laskelma]; oletukset on kerrottu kunkin taulukon yhteydessä. Tausta:
 > [current-system.md](../current-system.md), [p2-variable-pump](p2-variable-pump.md).
 
@@ -434,12 +435,49 @@ Seuraukset ja tarkistettavat asiat [arvio]:
   letku (45 mm; merivaihteen jäähdyttimen yhteet ovat 44 mm), virtaus kuristuu ja painehäviö kasvaa.
 - **Painehäviö** 1-vetoisessa täydellä virtauksella on **⚠ ei tiedossa** (luettelossa vain
   3-vetoisen arvot 0,05–0,19 bar). Se lisää merivesipumpun vastapainetta.
-- **Paikka sarjassa:** hydrauliikan lämpö (enintään noin 8 kW) nostaa meriveden lämpötilaa vain
-  noin 0,6–1,5 °C (75–190 l/min) [laskelma], joten järjestys ei ole kriittinen. Paikka
-  (ennen merivaihteen jäähdytintä vai sen jälkeen) valitaan putkireitityksen mukaan.
-- **Hätäohitus (harkittava):** käsiventtiilillä suljettava ohitusletku jäähdyttimen ympäri antaisi
-  mahdollisuuden ohittaa tukkeutunut tai vuotava jäähdytin ajossa. Kyse ei ole rinnakkaishaarasta
-  (venttiili on normaalisti kiinni). Päättämättä.
+- **Paikka sarjassa: merivesilinjan loppupää, juuri ennen laidan ulostuloa** [omistaja 2026-12-08].
+  Vesi poistuu laidan läpiviennistä hieman vesilinjan yläpuolelta. Seuraukset [arvio]:
+  - Jäähdytin on koneen lämmönvaihtimen ja merivaihteen jäähdyttimen jälkeen, joten hydrauliikan
+    lämpö ei päädy niiden jäähdytysveteen.
+  - Linjan lopussa vesipuolen paine on pienin (lähellä ilmanpainetta). Öljypuolen paine on
+    varmasti vesipuolta suurempi, ja kansien tiivisteiden rasitus on pieni.
+  - **Vesi on jäähdyttimelle tullessaan koneen lämmittämää.** Lämpenemä koneen läpi on
+    **⚠ ei tiedossa** (riippuu kuormasta; tyhjäkäynnillä pieni). Jäähdytysteho pienenee öljyn ja
+    veden lämpötilaeron suhteessa, mutta keulapotkuria käytetään tyhjäkäynnillä, jolloin vesi on
+    lähes meriveden lämpöistä. Matka-ajossa lämmin vesi on pikemmin hyödyksi, koska öljy ei jäähdy
+    niin kylmäksi (ks. [Paluulinja-asennus](#paluulinja-asennus), kohta 4).
+  - **Jäähdytin ei saa valua tyhjäksi koneen sammuttua.** Koska ulostulo on vesilinjan
+    yläpuolella ja jäähdytin heti sen edessä, jäähdytin asennetaan ulostuloa alemmas ja putki
+    nousee jäähdyttimen jälkeen ulostulolle (tai jäähdytin asennetaan lähtöpää ylöspäin).
+    Puoliksi tyhjä jäähdytin syöpyy vesirajasta ja jäähdyttää huonosti seuraavalla käynnistyksellä.
+  - Alimpaan kohtaan tyhjennys talvea varten.
+- **Hätäohitus (harkittava; mitoitus 2026-12-08)** [laskelma, arvio]: käsiventtiilillä suljettava
+  ohitus jäähdyttimen ympäri antaa mahdollisuuden ohittaa tukkeutunut jäähdytin ajossa. Kyse ei ole
+  rinnakkaishaarasta (venttiili on normaalisti kiinni). Päättämättä.
+  - **Toteutus:** kaksi T-haaraa päälinjaan jäähdyttimen molemmin puolin, niiden väliin
+    ohitusputki ja **yksi pronssinen täysaukkoinen palloventtiili**. Jäähdyttimen linjaan **ei
+    sulkuventtiilejä**: silloin mikään venttiilin asento ei voi katkaista koneen jäähdytysvettä.
+    Jos päälinja on tässä kohdassa 54 mm:n kupariputkea (**⚠ tarkista**), sopivat osat ovat
+    supistavat T:t 54 × 42 × 54 mm, 42 mm:n kupariputki ja 1 1/2":n venttiili juotettavilla
+    kierreyhteillä.
+  - **Koko:** ohituksen pitää viedä koko pumpun tuotto, kun jäähdytin on tukossa. Oletukset:
+    190 l/min (1800 rpm, **⚠ vahvistamatta**), T-haarat, venttiili ja mutkat yhteensä
+    kertavastuskerroin noin 4, päälinjan sisähalkaisija noin 45 mm (2,0 m/s).
+
+    | Ohituksen koko | Nopeus 190 l/min | Lisävastus 190 l/min | Arvio |
+    |---|---|---|---|
+    | 1 1/2" (DN40, aukko noin 38 mm; kupari 42 mm) | noin 2,8 m/s | noin 0,15 bar | **suositus**: voi ajaa täysillä kierroksilla |
+    | 1 1/4" (DN32, aukko noin 32 mm; kupari 35 mm) | noin 3,9 m/s | noin 0,3 bar | riittää hätäkäyttöön; halvempi |
+    | 1" (DN25) | noin 6,5 m/s | noin 0,8 bar | liian ahdas; vain alennetuilla kierroksilla (1000 rpm: noin 0,3 bar) |
+
+  - **Vuotava jäähdytin:** vesipuolen ohitus ei auta, jos putki vuotaa, koska öljy on
+    korkeammassa paineessa ja vuotaa veteen ja sen mukana mereen. Silloin jäähdytin pitää ohittaa
+    öljypuolelta (paluuletku suoraan suodattimelle).
+  - **Osittainen ohitus matka-ajossa (mahdollisuus):** venttiili auki vesi jakautuu jäähdyttimen
+    ja ohituksen kesken. Jako riippuu jäähdyttimen painehäviöstä, joka on **⚠ ei tiedossa**, joten
+    se selviää vasta kokeilemalla. Ohitus pienentäisi jäähdyttimen virtausta 1800 rpm:llä (raja
+    170 l/min) ja merivesipumpun vastapainetta. Tyhjäkäynnillä ja keulapotkuria käytettäessä
+    venttiili pidetään kiinni.
 - **Merivaihteen jäähdytin** saa edelleen koko virtauksen (vähintään 50 l/min), koska kaikki
   jäähdyttimet ovat samassa sarjassa.
 
@@ -517,9 +555,11 @@ koneella ei suositella, koska kone jää silloin ilman jäähdytystä.
 - [x] ~~Rinnakkaishaaran virtauksenrajoitus~~: rinnakkaishaaraa ei tehdä, jäähdytin sarjaan päälinjaan (päätös 2026-12-07)
 - [ ] Uusien päätykansien vesiyhteen koko ja mihin letkukokoon se sopii päälinjan 44–54 mm:n putkistossa (nykyiset romutetaan)
 - [ ] Jäähdyttimen vesipuolen painehäviö koko pumpun virralla (75–190 l/min); ettei koneen jäähdytys heikkene
-- [ ] Jäähdyttimen paikka sarjassa (ennen merivaihteen jäähdytintä vai sen jälkeen)
+- [x] Jäähdyttimen paikka sarjassa: merivesilinjan loppupää, juuri ennen laidan ulostuloa [omistaja 2026-12-08]
+- [ ] Meriveden lämpenemä koneen läpi (jäähdyttimelle tulevan veden lämpötila kuormalla)
+- [ ] Jäähdyttimen korkeus laidan ulostuloon nähden: pysyykö jäähdytin täynnä vettä koneen sammuttua
 - [ ] Merivesipumpun todellinen tuotto 1800 rpm:llä (ylittääkö 1-vetoisen rajan 170 l/min)
-- [ ] Tarvitaanko käsiventtiilillinen hätäohitus jäähdyttimen ympäri (tukkeutuminen tai vuoto ajossa)
+- [ ] Tarvitaanko käsiventtiilillinen hätäohitus jäähdyttimen ympäri (tukkeutuminen ajossa); mitoitussuositus 1 1/2" (vähintään 1 1/4"), ks. [Merivesi](#merivesi)
 - [x] Merivaihde jäähdytetään samasta merivesipiiristä omalla lämmönvaihtimellaan
 - [ ] Paluulinjojen yhdistäminen ja ohitusventtiilin valinta
 - [ ] Termostaattinen ohitusventtiili (ohitus alle noin 40–45 °C, myös paineohitus) 3V1:n tilalle: suositeltu 2026-12-08, sarjakytkennässä öljy jää matka-ajossa noin 5–10 °C merivettä lämpimämmäksi; malli ja hinta
