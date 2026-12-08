@@ -198,6 +198,23 @@ Suunnitelma [omistaja 2026-12-08], osat ja huomiot [arvio]:
   - **Suositus [arvio]:** tasakokoinen 2":n NPT-pronssi-T ja pronssinen supistusnippa on
     helpoimmin saatava yhdistelmä, ja sen voi tilata samalta venealan myyjältä kuin letkukaran
     ja kaksoisnipan.
+- **Tasakokoinen pronssi-T 2 × 2 × 2" NPT, hakutulokset 2026-12-09** (Kahalta ei välttämättä
+  löydy T:tä [omistaja 2026-12-09]; hakukoneen tiivistelmistä, sivuja ei avattu; hinnat ilman
+  rahtia ja veroja, toimitus Suomeen **⚠ tarkista**; kaikki myyjät Yhdysvalloissa):
+  - Midland Metal 44-258, pronssi, 125 lb: [NABCO Parts](https://www.nabcoparts.com/products/2-bronze-tee)
+    noin 155 $, myös [LFS Marine](https://www.lfsmarineoutdoor.com/Bronze-Pipe-Tees) ja
+    [boatid.com](https://boatid.com/midland-metal/2-npt-f-bronze-tee-fitting-mpn-44258.html).
+  - Smith-Cooper 2" pronssi-T, luokka 125, lyijytön: [Zoro](https://zoro.com/smith-cooper-tee-2-125-brz-nl-4385008170/i/G1556033)
+    noin 43 $.
+  - Legend 310-108NL, valettu lyijytön pronssi, 125 lb: [G.T. Sanders](https://gtsanders.com/Product/BRASSTEEN).
+  - [Buy Fittings Online](https://buyfittingsonline.com/pipe-fittings-bronze-npt-threaded-tees-ul-listed-2-inch-125-lb):
+    2" NPT -pronssi-T, 125 lb, UL-listattu.
+  - Eurooppalaista myyjää 2":n NPT-pronssi-T:lle ei löytynyt; Euroopan varastot ovat BSP-kierteisiä.
+  - **Vaihtoehto ilman kierre-T:tä [arvio]:** venttiiliin vain letkukara (Groco PTH-2000) ja
+    huoltohaara tehdään heti sen jälkeen **juotettavalla supistavalla kupari-T:llä**, samaan
+    tapaan kuin pakosarjan haara paluulinjassa. Kupariputkea on omasta takaa, eikä NPT-osia
+    tarvita letkukaran lisäksi. Haitta: yksi letkuliitos lisää imupuolella (pitää olla ilmatiivis,
+    kaksi kiristintä), ja 2":n letkun sovitus 54 mm:n putkeen **⚠ tarkista**.
 - Groco myy tähän tarkoitukseen myös valmista huoltosovitetta (SSC-sarja); sopivuus ja hinta
   **⚠ tarkista**, jos omista osista ei saada NPT-yhteensopivaa kokoonpanoa.
 
