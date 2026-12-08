@@ -156,6 +156,21 @@ Suunnitelma [omistaja 2026-12-08], osat ja huomiot [arvio]:
   eikä 2":n BSP tiivisty NPT:hen (11 ja 11,5 kierrettä tuumalla). Omasta takaa löytyvien osien
   kierre **⚠ tarkista** ennen asennusta. Jos T on BSP-kierteinen, tarvitaan sovite heti venttiilin
   jälkeen (NPT-ulkokierre × BSP).
+- **Ensin tarkistetaan omat varastot** sopivien liitoskappaleiden osalta, ennen kuin mitään
+  tilataan [omistaja 2026-12-09].
+- **NPT:n ja BSP:n erottaminen sisäkierteestä** [yleistieto]:
+  - *Merkinnät:* NPT, G, Rp, Rc, R tai BSP osan kyljessä ratkaisee, jos sellainen on.
+    Amerikkalaiset osat (Groco) ovat NPT:tä, eurooppalaiset LVI- ja veneosat yleensä BSP:tä.
+  - *Nousu:* 2":n NPT:ssä on 11,5 kierrettä tuumalla (nousu 2,209 mm), BSP:ssä 11 (2,309 mm).
+    Kierrekammalla ero näkyy heti. Ilman kampaa: mittaa viiden kierteen matka, NPT noin 11,0 mm
+    ja BSP noin 11,5 mm.
+  - *Kartio:* NPT-sisäkierre on kartiomainen (reikä kapenee sisäänpäin). BSP-sisäkierre on
+    liitoskappaleissa yleensä suora (G tai Rp).
+  - *Profiili:* NPT 60° ja tasaiset harjat, BSP 55° ja pyöristetyt harjat (kierrekampa näyttää).
+  - *Sovituskoe:* tunnettu ulkokierre käsin sisään. Oikea pari kiertyy tasaisesti useita
+    kierroksia ja kiristyy vähitellen; väärä pari menee 1–2 kierrosta ja jumittuu tai jää
+    heilumaan.
+  - *Halkaisijasta ei voi päätellä:* 2":n koossa NPT ja BSP ovat lähes saman kokoisia.
 - **Materiaali:** pronssi tai sinkkikadonkestävä (DZR) messinki. Tavallinen messinki ja
   galvanoitu teräs eivät kelpaa vesilinjan alapuolelle.
 - **Tiivistys:** pellava ja putkikitti kuten läpiviennin kierteessä (päätös 2026-12-08).
