@@ -1,6 +1,6 @@
 # NMEA 2000 ja CAN-väylät: laiteluettelo ja luotettava väylä
 
-> **Tila:** Selvitys ja laiteluettelon ensimmäinen versio, aloitettu 2026-11-07, päivitetty 2026-11-13 (vaihteen paineanturit; 2026-11-08: Pi:n CAN-HAT, ei koneen väylää, Cerbo GX MK2, 12 V harkinnassa). **Mitään ei ole
+> **Tila:** Selvitys ja laiteluettelon ensimmäinen versio, aloitettu 2026-11-07, päivitetty 2026-12-08 (pakokaasun lämpötila-anturi, N-20c), 2026-11-13 (vaihteen paineanturit; 2026-11-08: Pi:n CAN-HAT, ei koneen väylää, Cerbo GX MK2, 12 V harkinnassa). **Mitään ei ole
 > päätetty.** Luettelossa on omistajien kertomat laitteet, muiden dokumenttien jo suunnittelemat
 > anturit ja Clauden ehdotukset; sarake *Tila* kertoo, kumpi on kyseessä. Luettelo täydentyy, kun
 > laitteita valitaan.
@@ -100,6 +100,7 @@ tai Signal K:n kautta.
 | (N-03) | Kierrokset: **vauhtipyörän kotelossa on valmis paikka magneettianturille, mutta anturia ei ole** [omistaja 2026-11-08]; suositus [arvio] asentaa siihen magneettinen tai Hall-kierrosanturi, joka laskee käynnistyshammaskehän hampaita (hammaskehässä **126 hammasta**, SAE No. 3 -kotelo [omistaja 2026-11-08, koneen manuaali]; anturipaikan kierteen koko **⚠ ei tiedossa**). Taajuus = 126 × rpm / 60: käynnistyksessä noin 150 rpm → noin 315 Hz, tyhjäkäynti 700 rpm → 1 470 Hz, suurin 2400 rpm → 5 040 Hz [laskelma]; ESP32:n pulssilaskuri (PCNT) riittää hyvin. Varavaihtoehto laturin W-liitäntä (epätarkempi, riippuu hihnasta ja välityksestä); öljynpaine ja jäähdytysnesteen lämpötila (omat anturit; nykyisten mittarien anturien rinnalle kytkeminen voi vääristää mittarien lukemia **⚠ tarkista**), käyttötunnit laskettuna kierroksista. Polttoaineen kulutus vain erillisellä virtausmittarilla | CAT 3126B | node | 127488, 127489 | ehdotus | [omistaja 2026-11-08] |
 | N-20 | Koneen ja vaihteiston lisäanturit: vaihteiston öljynpaine ja -lämpötila, pakosarjan tai pakokaasun lämpötila, merivesivirtaus / impellerihälytys | konehuone | node | 127493, 130312/130316 | ehdotus | – |
 | N-20b | **Vaihteen asento ja kytkinpaine** Q06-suuntaventtiilin lisäulostuloista (M14×1,5, nyt tulpattu): paineanturi tai painekytkin ulostuloihin *ahead oil* (7) ja *astern oil* (14), valinnaisesti työpaine (8) ja voitelupaine (12). Ks. [Vaihteen paineanturit](#vaihteen-paineanturit-lisätty-2026-11-13) | vaihteisto | node | 127493 (vaihde ja öljynpaine), 130316 | ehdotus | [omistaja 2026-11-13], [manuaali Advance Q06, s. 5–6] |
+| N-20c | **Pakokaasun lämpötila** (ehdotus 2026-12-08, ks. alla) | kuiva pakoputki turbon jälkeen | node S1, MAX31855-vahvistin | 130312/130316 | ehdotus | [arvio] |
 | (N-30) | Konehuoneen lämpötila ja kosteus (BME280) | konehuone | `node1` | 130311 | olemassa | [vega-n2k-node1] |
 
 Kierroslukitusta hydrauliikka ei enää tarvitse (PVH57, [requirements §10.2](../../hydraulics/requirements.md#102-ohjaus)),
@@ -181,6 +182,35 @@ kytkinpaineesta.
   irtoaa ja propulsio menetetään. Käytä vain kunnollisia sovittimia ja tiivisteitä, älä pitkää
   letkua ohjaamoon (sähköinen anturi), ja tarkista liitokset ensimmäisellä koeajolla. Liitokset ja
   mahdollinen käynnistyksen esto **pitää tarkistuttaa pätevällä henkilöllä** ennen käyttöä.
+
+**Pakokaasun lämpötila N-20c (ehdotus 2026-12-08)** [arvio; hakutulosten tiivistelmät, myyjien
+sivuja ei avattu, hinnat **⚠ tarkista**]:
+
+- **Anturi:** K-tyypin termopari, mineraalieristetty, Inconel- tai 316-kuori 3–6 mm, alue noin
+  0–1 000 °C, 1/8" NPT -puristusliitin (kärjen syvyys säädettävä). **Eristetty mittauspää**
+  (*ungrounded*): rungossa kiinni oleva mittauspää näkyy MAX31855:lle oikosulkuvikana ja
+  häiritsee mittausta [yleistieto, **⚠ tarkista**].
+- **Hinnat:** geneerinen K-termopari ja 1/8" NPT -liitin noin 16–19 $
+  ([eBay](https://www.ebay.com/itm/395492681598),
+  [Thermomart](https://www.thermomart.com/egt-engine-diesel-exhaust-gas-high-temperature-probe-1-8npt-temp-sensor-thermocouple-gauge));
+  **Inconel-anturi noin 72 $ (suositus)** ([Reveltronics EGT-K PRO](https://www.reveltronics.com/en/shop/83/6/onboard-computers/thermocouple-k-type-for-egt-pro-detail));
+  merkkituote 169 $ ([KMP / WHP](https://www.kmpspeedshop.com/product/whp-egt-probe-type-k-thermocouple/)).
+  Halvimmat eivät välttämättä kestä tärinää ja nokea.
+- **Vahvistin:** MAX31855 (vain K-tyyppi, −200…+1 350 °C, SPI) noin 10–20 € luotettavalta
+  myyjältä (väärennöksiä liikkeellä) ([Adafruit](https://learn.adafruit.com/thermocouple.md?view=all),
+  [ESPHome](https://esphome.io/components/sensor/max31855/)). HALMETissa ei ole termoparituloa,
+  joten vahvistin tulee S1:n lisäkortille. Termoparilta vahvistimelle **K-tyypin jatkokaapeli**,
+  ei kuparijohtoa. Valmista SensESP-luokkaa ei löytynyt: todennäköisesti oma lyhyt luokka.
+- **Paikka:** valmistajien raja-arvot koskevat yleensä mittausta **ennen turboa** pakosarjasta
+  ([iRV2](https://www.irv2.com/threads/cat-3126-c7-exhaust-temp.1592057/)), mutta Vegan
+  pakosarja on merivesijäähdytteinen (ks. [seawater](../../seawater/current-system.md)), eikä sitä
+  porata vesivaipan takia. **Suositus: kuiva pakoputki turbon jälkeen**, suora osuus noin
+  15–30 cm turbosta, kärki putken keskellä, putkeen hitsattava ruostumaton 1/8" NPT -muhvi.
+  Turbon jälkeen lukemat ovat satoja asteita matalampia, eikä niille ole julkaistuja rajoja:
+  normaalit lukemat mitataan ensimmäisellä kaudella eri kierroksilla, ja hälytys asetetaan
+  poikkeamalle (ilmansuodatin, suuttimet, ylikuorma).
+- **Turvallisuus:** löystyvä puristusliitin päästää pakokaasua ja häkää konehuoneeseen. Liitos
+  tarkistetaan lämpimänä ensimmäisten ajotuntien jälkeen.
 
 ### 3.4 Sähköjärjestelmä
 
@@ -740,6 +770,8 @@ käyttöönottoa.**
   valitaan anturi
 - [ ] Koneen anturit: omat
   öljynpaine- ja lämpötila-anturit vai nykyisten mittarien anturit
+- [ ] **Veneellä:** onko turbon lähdössä tai pakokäyrässä valmis tulpattu anturireikä (N-20c); 3126B:n "manifold temp" -anturi lienee imuilman, ei pakokaasun **⚠ tarkista**
+- [ ] Pakokaasuanturin (N-20c) malli ja kuivan pakoputken muhvin paikka; normaalit lukemat ensimmäisellä kaudella
 - [ ] Mastopudotuksen pituus tuulianturille (alle 6 m?).
 - [x] Cerbo GX vai Cerbo GX MK2: MK2 hyvä ajatus [omistaja 2026-11-08]
 - [ ] Liitetäänkö Cerbo N2K:hon (MK2:n portti 1) vai vain verkon kautta Signal K:hon.
