@@ -446,11 +446,21 @@ Seuraukset ja tarkistettavat asiat [arvio]:
     veden lämpötilaeron suhteessa, mutta keulapotkuria käytetään tyhjäkäynnillä, jolloin vesi on
     lähes meriveden lämpöistä. Matka-ajossa lämmin vesi on pikemmin hyödyksi, koska öljy ei jäähdy
     niin kylmäksi (ks. [Paluulinja-asennus](#paluulinja-asennus), kohta 4).
-  - **Jäähdytin ei saa valua tyhjäksi koneen sammuttua.** Koska ulostulo on vesilinjan
-    yläpuolella ja jäähdytin heti sen edessä, jäähdytin asennetaan ulostuloa alemmas ja putki
-    nousee jäähdyttimen jälkeen ulostulolle (tai jäähdytin asennetaan lähtöpää ylöspäin).
-    Puoliksi tyhjä jäähdytin syöpyy vesirajasta ja jäähdyttää huonosti seuraavalla käynnistyksellä.
-  - Alimpaan kohtaan tyhjennys talvea varten.
+  - **Jäähdytin saa olla sammutettuna joko kokonaan täynnä tai kokonaan tyhjä, ei puoliksi
+    tyhjä** (täsmennetty 2026-12-08) [yleistieto, arvio; **⚠ tarkista** Bowmanin asennusohjeesta]:
+    - *Kokonaan kuivaksi tyhjenevä* ei ole ongelma. Kuiva kupronikkeli ei syövy, seisova merivesi
+      ja kerrostumat jäävät pois, eikä jäähdytin voi jäätyä, joten talvityhjennystä ei tarvita.
+      Kuivuessa jäävä ohut suolakerros liukenee seuraavalla käynnistyksellä. Sinkkianodi suojaa
+      vain veden alla, mutta kuivana suojaa ei tarvita. Toteutus: jäähdytin ulostuloa ylemmäs ja
+      putkeen **jatkuva lasku ulostulolle ilman notkoja**, joihin vesi jäisi.
+    - *Aina täynnä pysyvä* käy myös (kuten koneen ja merivaihteen jäähdyttimet): jäähdytin
+      ulostuloa alemmas ja putki nousee sen jälkeen ulostulolle. Vaatii tyhjennyksen talveksi.
+    - *Puoliksi tyhjenevä* on huonoin: vesiraja putkistossa on syöpymisherkin kohta, ja sama
+      vesitilkka seisoo ja väkevöityy.
+    - Itsestään tyhjenevässä asennuksessa **tarkistetaan, että jäähdytin käy täynnä myös
+      tyhjäkäynnillä** (noin 75 l/min): alaspäin viettävässä 54 mm:n putkessa vesi voi virrata
+      vajaana, jolloin ylimmät putket jäävät ilmaan ja teho pienenee. Öljyn lämpötila-anturi
+      näyttää tämän; tarvittaessa jäähdytin käännetään pystympään (vesi alhaalta ylös).
   - **Ulostulo on suora 54 mm:n putki ilman sulku- tai takaiskuventtiiliä** [omistaja 2026-12-08].
     Ulostulo on noin 40 cm vesilinjan yläpuolella, joten se jää veden alle vain kovassa
     aallokossa tai suuressa kallistumassa; sulkuventtiili ei ole välttämätön [arvio].
@@ -567,7 +577,7 @@ koneella ei suositella, koska kone jää silloin ilman jäähdytystä.
 - [ ] Jäähdyttimen vesipuolen painehäviö koko pumpun virralla (75–190 l/min); ettei koneen jäähdytys heikkene
 - [x] Jäähdyttimen paikka sarjassa: merivesilinjan loppupää, juuri ennen laidan ulostuloa [omistaja 2026-12-08]
 - [ ] Meriveden lämpenemä koneen läpi (jäähdyttimelle tulevan veden lämpötila kuormalla)
-- [ ] Jäähdyttimen korkeus laidan ulostuloon nähden: pysyykö jäähdytin täynnä vettä koneen sammuttua
+- [ ] Jäähdyttimen korkeus laidan ulostuloon nähden: valitaan joko kokonaan tyhjenevä (ulostuloa ylempänä, jatkuva lasku) tai aina täynnä pysyvä (ulostuloa alempana) asennus, ei puoliksi tyhjenevää
 - [ ] Merivesipumpun todellinen tuotto 1800 rpm:llä (ylittääkö 1-vetoisen rajan 170 l/min)
 - [ ] Tarvitaanko käsiventtiilillinen hätäohitus jäähdyttimen ympäri (tukkeutuminen ajossa); mitoitussuositus 1 1/2" (vähintään 1 1/4"), ks. [Merivesi](#merivesi)
 - [x] Merivaihde jäähdytetään samasta merivesipiiristä omalla lämmönvaihtimellaan
