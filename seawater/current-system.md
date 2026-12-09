@@ -1,6 +1,6 @@
 # Vega — merivesilinjojen nykytila
 
-> **Tila:** Runko, aloitettu 2026-12-07, päivitetty 2026-12-08 (myös ulostulo, EC100:n paikka ja lämpötila-anturien tarkennus). Mitat ovat ulkohalkaisijoita. Merivesilinjoja suunnitellaan; täydennä tietojen
+> **Tila:** Runko, aloitettu 2026-12-07, päivitetty 2026-12-09 (tyhjennys-T merivaihteen jäähdyttimen jälkeen), 2026-12-08 (myös ulostulo, EC100:n paikka ja lämpötila-anturien tarkennus). Mitat ovat ulkohalkaisijoita. Merivesilinjoja suunnitellaan; täydennä tietojen
 > karttuessa.
 
 Merivesipumppu ja piirin jäähdyttimet: ks. [vessel/README.md](../vessel/README.md).
@@ -139,6 +139,7 @@ osoitin. Suositus [arvio; hinnat ja painetasot **⚠ ei tiedossa**]:
 | Hydrauliöljyn jäähdytin Bowman EC100 | **Sarjaan merivesipäälinjaan**, koko virtaus jäähdyttimen läpi; rinnakkaishaaraa ei tehdä (päätös 2026-12-07). 1-vetoinen; nykyiset valurautakannet romutetaan (päätös 2026-12-07), uusien kansien vesiyhteen koko **⚠ ei tiedossa**. **Paikka: merivesilinjan loppupää, juuri ennen laidan ulostuloa** [omistaja 2026-12-08]; putkisto on tässä kohdassa pitkälti vesilinjan alapuolella [omistaja 2026-12-08], joten jäähdytin on ulostuloa alempana, pysyy sammutettuna täynnä vettä ja tyhjennetään talveksi [arvio]. Mahdollinen hätäohitus: 1 1/2":n (vähintään 1 1/4") palloventtiili jäähdyttimen ympäri, päättämättä [laskelma]. Ks. [oil-cooling](../hydraulics/design/oil-cooling.md#merivesi) | [omistaja 2026-12-07], [omistaja 2026-12-08] |
 | Meriveden ulostulo | Vesi johdetaan **54 mm:n kupariputkella laidan läpi ulos, arviolta noin 40 cm vesilinjan yläpuolelle** [omistaja 2026-12-08, arvio]. Linjan loppupää on 54 mm:n kupariputkea; letkua käytetään vain lyhyinä pätkinä liitoksissa. **Ulostulossa ei ole sulkuventtiiliä eikä takaiskuventtiiliä**, pelkkä suora putki ulos. Pakosarjan 1":n lähtö yhtyy samaan putkeen. Huom. [yleistieto, arvio]: noin 40 cm:n korkeudella ulostulo jää veden alle vain kovassa aallokossa tai suuressa kallistumassa, joten sulkuventtiili ei ole välttämätön; riski on pieni, kunhan liitosletkuissa on kaksi kiristintä ja ne tarkistetaan kausittain. Sulkuventtiili ulostulossa olisi lisävarmistus, mutta kiinni unohtuessaan se katkaisisi koneen jäähdytysveden | [omistaja 2026-12-08] |
 | Pakosarjan lähtö (1") → kupariputki 54 mm | Pakosarjalta tuleva linja liitetään **T-haaralla** 54 mm:n kupariputkeen (sanelun "THR:llä" tarkoitti T-haaraa [omistaja 2026-12-08]). Käytetään **valmista supistavaa T:tä** (54 mm × noin 1") [omistaja 2026-12-08] | [omistaja 2026-12-07] |
+| Tyhjennys merivaihteen jäähdyttimen jälkeen | Jäähdyttimen jälkeen putki kääntyy ylöspäin. **Mutkan tilalle tulee T-haara**, jonka pohjaan kierresovite tyhjennystä varten (talvisäilytys) [omistaja 2026-12-09]. Toteutus [arvio]: T:n läpimeno pystyyn (alas tyhjennys, ylös nouseva putki), haara vaakaan jäähdyttimeltä tulevalle putkelle. Tyhjennyksen koko vähintään 3/4", mieluummin 1", ettei hiekka ja kasvusto tuki sitä; sovitteeseen **palloventtiili ja tulppa** (pronssi tai DZR-messinki, ei tavallista messinkiä). T:n painehäviö on noin 1,3 m/s:n nopeudella (150 l/min, 54 mm) vain noin 0,01 bar suurempi kuin mutkan [laskelma]. **Turvallisuus:** kohta on vesilinjan alapuolella ja yhteydessä mereen pumpun kautta, kun pohjaventtiili on auki, joten tyhjennys avataan vain pohjaventtiili kiinni (kilpi venttiilin viereen) | [omistaja 2026-12-09] |
 
 ### Huoltosyöttö: pohjaventtiilin T-haara
 
@@ -291,6 +292,12 @@ Menettely [arvio]:
   - Venttiilin yläpuoli T-haaroineen täyttyy glykoliseoksella, kun seos syötetään huoltohaarasta.
 - Jos konetta käytetään talvella, merivesi huuhtelee glykolin pois, ja täyttö tehdään uudelleen.
 - EC100:n valmistajan (Bowman) talvisäilytysohje **⚠ tarkista**.
+- **Tyhjennys merivaihteen jäähdyttimen jälkeen** (T-haara mutkan tilalla [omistaja 2026-12-09], ks.
+  [Suunnitellut liitokset](#suunnitellut-liitokset)) [arvio]: glykolitäytössä siitä voi keväällä
+  laskea seoksen talteen ja syksyllä ottaa näytteen pakkaskestävyyden mittausta varten.
+  Kuivaksi laskemisessa se tyhjentää vain oman matalan kohtansa: EC100, pumppu, suodatin ja
+  polttoaineenjäähdytin tarvitsevat silti omat tyhjennyksensä. Pohjalle kertyvä liete
+  huuhtoutuu tyhjennyksestä pois samalla.
 
 ## 2. Veneellä olevat osat
 
@@ -320,6 +327,8 @@ Huomioita [arvio]:
 - [ ] Veden reitti koneessa: kulkeeko vesi jälkijäähdyttimen (ahtimen puoli) kautta pakosarjalle
 - [x] ~~Letkutyyppi: märkäpakoletku~~: märkäpakoa ei ole, vesi menee laidan läpi; liitoksissa lyhyet merivesi- tai silikoniletkut [omistaja 2026-12-08]
 - [ ] Talvisäilytys: päätä glykolitäyttö vai kuivaksi laskeminen (suositus glykoli, ks. [Talvisäilytys](#talvisäilytys-glykolitäyttö-vai-kuivaksi-laskeminen)); merivesikierron tilavuus
+- [x] Talvityhjennyksen kohta: T-haara merivaihteen jäähdyttimen jälkeiseen nousevaan mutkaan, pohjaan kierresovite [omistaja 2026-12-09]
+- [ ] Tyhjennys-T:n toteutus: onko nouseva mutka silikoninen 90° supistuskäyrä 45/54 (jolloin se vaihtuu suoraan 45/54-supistusletkuun ja 54 mm:n kupari-T:hen) vai kupariputken käyrä; tyhjennyksen koko (vähintään 3/4"), sovite, palloventtiili ja tulppa; mahtuuko astia alle
 - [x] Talvehtiiko Vega vedessä vai nostettuna: vedessä [omistaja 2026-12-09]
 - [ ] Pohjaventtiilin (Groco IBV-2000) pallon ontelon jäätymissuoja talvella: tyhjennystulppa, eristys vai konehuoneen lämmitys
 - [x] Läpiviennin kierrekoko: 2" NPT [omistaja 2026-12-07]
