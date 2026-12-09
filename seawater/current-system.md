@@ -303,7 +303,7 @@ Menettely [arvio]:
 
 | Osa | Tieto | Lähde |
 |---|---|---|
-| Kupariputket | Ulkohalkaisija **54 mm** (kupariputken vakiokoko; ulkohalkaisija oletettu, **⚠ tarkista**). Putkea on omasta takaa, eikä sitä tarvitse ostaa [omistaja 2026-12-08]. Pituudet ja seinämävahvuus **⚠ ei tiedossa** | [omistaja 2026-12-07], [omistaja 2026-12-08] |
+| Kupariputket | Ulkohalkaisija **54 mm** (kupariputken vakiokoko; ulkohalkaisija oletettu, **⚠ tarkista**). Putkea on omasta takaa, eikä sitä tarvitse ostaa [omistaja 2026-12-08]. Pituudet ja seinämävahvuus **⚠ ei tiedossa**. **Putkisto merivaihteen jäähdyttimeltä ulostuloon on olemassa** (omasta takaa); tyhjennys-T tehdään siihen nousevan mutkan kohdalle [omistaja 2026-12-09] | [omistaja 2026-12-07], [omistaja 2026-12-08] |
 | Joustoletku läpiviennistä raakavesisuodattimelle | Letku on omasta takaa [omistaja 2026-12-08]. Koko oletettavasti 2" kuten tulolinja, **⚠ tarkista**, että se sopii Groco PTH-2000:n letkukokoon. Raakavesisuodattimen malli ja liitännät **⚠ ei tiedossa** | [omistaja 2026-12-08] |
 
 | Supistusletku (silikoni, sininen) ID 45/54 | Sisähalkaisijat 45 mm ja 54 mm: liittää 44–44,5 mm:n putket/päädyt 54 mm:n kupariputkeen. **Tarvitaan 3 kpl: 2 suoraa ja 1 silikoninen 90° supistuskäyrä 45/54** merivaihteen öljynjäähdyttimen **tulopuolelle** [omistaja 2026-12-08, omistaja 2026-12-09]. Lähtöpuolella on suora supistusletku ja sen jälkeen tyhjennys-T. Kuva: [img/reducer-hose-45-54.jpg](img/reducer-hose-45-54.jpg) | [omistaja 2026-12-07], [omistaja 2026-12-08] |
@@ -329,15 +329,15 @@ Huomioita [arvio]:
 - [ ] Talvisäilytys: päätä glykolitäyttö vai kuivaksi laskeminen (suositus glykoli, ks. [Talvisäilytys](#talvisäilytys-glykolitäyttö-vai-kuivaksi-laskeminen)); merivesikierron tilavuus
 - [x] Talvityhjennyksen kohta: T-haara merivaihteen jäähdyttimen jälkeiseen nousevaan mutkaan, pohjaan kierresovite [omistaja 2026-12-09]
 - [x] Silikoninen 90° supistuskäyrä tulee merivaihteen jäähdyttimen tulopuolelle, ei tyhjennys-T:n kohtaan [omistaja 2026-12-09]
-- [ ] Tyhjennys-T:n toteutus: 54 mm:n kupari-T korvaa nousevan mutkan kupariputken käyrän (käyriä tarvitaan siis 2 eikä 3 [arvio], **⚠ tarkista**); tyhjennyksen koko (vähintään 3/4"), sovite, palloventtiili ja tulppa; mahtuuko astia alle
+- [ ] Tyhjennys-T:n toteutus: 54 mm:n kupari-T korvaa nousevan mutkan nykyisessä putkistossa; tyhjennyksen koko (vähintään 3/4"), sovite, palloventtiili ja tulppa; mahtuuko astia alle
 - [x] Talvehtiiko Vega vedessä vai nostettuna: vedessä [omistaja 2026-12-09]
 - [ ] Pohjaventtiilin (Groco IBV-2000) pallon ontelon jäätymissuoja talvella: tyhjennystulppa, eristys vai konehuoneen lämmitys
 - [x] Läpiviennin kierrekoko: 2" NPT [omistaja 2026-12-07]
 - [x] Läpiviennin kierteen tiivistys: pellava ja putkikitti, omasta takaa [omistaja 2026-12-08]
 - [ ] Hanki letkuyhde merivesiläpivientiin: **Groco PTH-2000** sopii läpivientiin [omistaja 2026-12-07]. Tuotteen tietoja (materiaali, kierre, letkukoko) ei tarkistettu valmistajan sivulta, koska sivu ei auennut istunnossa; varmista ennen tilausta, että se on 2" NPT × 2":n letku
 - [ ] Huoltosyötön T-haara: tarkista omien osien kierteet (NPT vai BSP) ja materiaali; valitse haaran koko, sulkuventtiili ja tulppa; letkukara tulee T:n läpimenoon venttiilin sijaan [omistaja 2026-12-08]
-- [ ] Hanki **3 kpl** 90° kupariputken käyriä "2 tuuman" kupariputkeen [omistaja 2026-12-07]; alun perin 4, yksi korvattu silikonisella 90° supistuskäyrällä öljynjäähdyttimellä [omistaja 2026-12-08]. Veneen kupariputket ovat 54 mm, joten käyrien pitää olla 54 mm:n kupariputkelle (juotettava tai puristettava), ei 2" (50,8 mm) [arvio]; **⚠ tarkista**, että tarkoitetaan 54 mm:n putkea; **jos nouseva mutka merivaihteen jäähdyttimen jälkeen oli yksi näistä, se korvautuu tyhjennys-T:llä, jolloin käyriä tarvitaan 2** [arvio 2026-12-09, **⚠ tarkista**]
-- [ ] Hanki tyhjennys-T: 54 mm:n juotettava kupari-T (haara alas), haaraan juotettava kierresovite (vähintään 3/4"), pronssinen tai DZR-palloventtiili ja tulppa
+- [ ] Hanki **3 kpl** 90° kupariputken käyriä "2 tuuman" kupariputkeen [omistaja 2026-12-07]; alun perin 4, yksi korvattu silikonisella 90° supistuskäyrällä öljynjäähdyttimellä [omistaja 2026-12-08]. Veneen kupariputket ovat 54 mm, joten käyrien pitää olla 54 mm:n kupariputkelle (juotettava tai puristettava), ei 2" (50,8 mm) [arvio]; **⚠ tarkista**, että tarkoitetaan 54 mm:n putkea; nouseva mutka merivaihteen jäähdyttimen jälkeen ei ole yksi näistä, joten määrä pysyy 3 kpl [omistaja 2026-12-09]
+- [ ] Hanki tyhjennys-T (ellei löydy omasta takaa **⚠ tarkista**): 54 mm:n juotettava kupari-T (haara alas), haaraan juotettava kierresovite (vähintään 3/4"), pronssinen tai DZR-palloventtiili ja tulppa
 - [ ] Hanki 45/54-supistusletkut: 2 kpl suoria ja 1 kpl 90° käyrä (silikoni, öljynjäähdyttimen toiseen päähän) ja niihin kiristimet (2 kpl kumpaankin päähän, A4)
 - [x] Kupariputken (54 mm) hankinta: putkea on omasta takaa [omistaja 2026-12-08]
 - [x] Joustoletku läpiviennistä raakavesisuodattimelle: on omasta takaa [omistaja 2026-12-08]
