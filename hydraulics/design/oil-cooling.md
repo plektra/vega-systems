@@ -7,7 +7,8 @@
 > avattu: päätykannet valurautaa ja syöpyneet, 1-vetoinen, osa putkista lähes tukossa, ks.
 > [Kunto](#kunto-avattuna-2026-12-07)) ja **sarjakytkentä merivesipäälinjaan päätetty
 > (2026-12-07)**, ks. [Merivesi](#merivesi), ja **2026-12-08 (paikka merivesilinjan loppupäässä
-> ennen laidan ulostuloa; hätäohituksen mitoitus; termostaattisen ohitusventtiilin haku; käsiohitus päätetty)**. Muuten ei vielä päätöstä.
+> ennen laidan ulostuloa; hätäohituksen mitoitus; termostaattisen ohitusventtiilin haku; käsiohitus päätetty)** ja **2026-12-17 (ohitusventtiilin laippa ja
+> kiinteistöautomaation moottori selvitetty)**. Muuten ei vielä päätöstä.
 > Laskelmat ovat arvioita [laskelma]; oletukset on kerrottu kunkin taulukon yhteydessä. Tausta:
 > [current-system.md](../current-system.md), [p2-variable-pump](p2-variable-pump.md).
 
@@ -449,6 +450,44 @@ Lähteet: [partao.com, Emmegi OK92030150BV](https://partao.com/emmegi-ok92030150
 [Hydac Cooling Systems (PDF)](https://airlinemedia.airlinehyd.com/Literature/Manufacturer_Catalogs/Hydac/coolingsystems.pdf),
 [OMT heat exchangers](https://www.omtgroup.it/en/heat-exchangers/).
 
+#### Kiinteistöautomaation moottori ja laipallinen käsiventtiili (2026-12-17)
+
+> Selvitys, ei päätös. Käsiohitus (päätös 2026-12-08) on voimassa. Lähteet: hakutulosten
+> tiivistelmät, paitsi Hydacin luettelo ja datalehti sekä Tamesonin tuotesivu, jotka luettiin tekstinä.
+
+**Talotekniikan 24 V:n palloventtiilimoottori sopii tähän, mutta talotekniikan vesiventtiili yleensä
+ei** [arvio]. Hidas ajo (tyypillisesti 90 s) ei haittaa, koska öljyn lämpötila muuttuu hitaasti.
+
+| Asia | Vaatimus |
+|---|---|
+| Tiivisteet | FKM, NBR tai PTFE, ei EPDM. Esim. Belimo R2025:n karatiiviste on EPDM [[esite R2025](https://www.controlstraders.com/assets/brochures/BEL-VAL-R2025-S2.pdf)], eikä se kestä mineraaliöljyä |
+| Vääntö | Eräs 1":n palloventtiili vaatii noin 10 Nm [[Flowtech TS10155](https://punchout.flowtech.co.uk/storage/app/media/TECHSHEETS/TS10155.pdf), **⚠ tarkista**]. Moottoriin vähintään 1,5-kertainen vara: 5 Nm:n LR24A ja 4 Nm:n jousipalautteinen LRF24 eivät riitä, 20 Nm:n luokka (esim. Belimo SR24A) todennäköisesti riittää [arvio] |
+| Kiinnitys | ISO 5211 -laippa venttiilissä (1":ssa yleensä F03/F04 tai F04/F05) ja moottoriin sopiva sovite; myös karan neliön koko tarkistetaan |
+| Aukko | Täysaukkoinen. Säätöventtiili, jonka Kvs on 6,3, veisi noin 0,3 bar 60 l/min:llä, eli lähes saman kuin jäähdytin (0,44 bar) [laskelma, veden arvoilla] |
+| Ympäristö | Esim. LR24A: −30…+50 °C, IP54. Tärinänkesto **⚠ ei tiedossa**. Paikka kauas pakoputkesta ja roiskeista |
+| Jännite | LR24A: 19,2–28,8 V, 1,5 W [[datalehti LR24A](https://www.belimo.com/mam/general-documents/datasheets/zh-cn/belimo_LR24A_datasheet_zh-cn.pdf)]. 8S LiFePO4 -akuston latausjännite voi ylittää 28,8 V (**⚠ tarkista**) |
+
+Vikatilanne on sama kuin yllä: ilman jousipalautusta moottori jää sähkökatkossa asentoonsa, ja jos
+ohitus jää auki, 70 °C:n hälytys varoittaa. Venttiili asennetaan vain jäähdyttimen rinnalle.
+
+**Käsiventtiilit, joihin moottorin voi lisätä:**
+
+| | Hydac KHB-25 (1") | TamesonPRO 1121-100 (1") |
+|---|---|---|
+| Tyyppi | korkeapainehydrauliikka | yleinen teollisuusventtiili, haponkestävä, 3-osainen |
+| Moottorin kiinnitys | ei laippaa venttiilissä; asennussarja 2061511 Hydacin paineilmatoimilaitteelle, jonka pohjassa on ISO 5211 -laippa | **ISO 5211 F04/F05 suoraan venttiilissä** |
+| Paine | noin 315–420 bar mallin mukaan | 69 bar (20 °C) |
+| Öljynkesto | mineraaliöljy DIN 51524; NBR tai FKM | valmistajan mukaan sopii öljylle; istukat RTFE, karan tiiviste **⚠ ei tiedossa** |
+| Aukko | täysaukkoinen | täysaukkoinen 25 mm, Kv 84 (noin 0,002 bar / 60 l/min [laskelma, veden arvoilla]) |
+| Hinta | **⚠ ei tiedossa** | 94,36 $ (USA:n hinta; euroina **⚠ tarkista**); myydään vain rekisteröidyille yrityksille |
+| Lähde | [luettelo s. A1-2, A1-20–21](https://files.valinonline.com/userfiles/documents/hydac-high-pressure-ball-valves-catalog.pdf), [datalehti KHB/KHM](http://www.elektrindo-jaya.com/hydac/KHB-KHM.pdf) | [Tameson](https://tameson.com/products/rp-1-3-piece-2-way-stainless-steel-ball-valve-69-bar-ptfe-iso-top-f04-f05-tamesonpro-1121-100) |
+
+**Suositus [arvio]:** ensimmäinen kausi omalla öljynkestävällä käsiventtiilillä, jos sellainen löytyy.
+Jos venttiili ostetaan, valitaan täysaukkoinen 1":n palloventtiili, jossa on ISO 5211 -laippa ja
+öljynkestävät tiivisteet (esim. Tameson 1121-100). Moottorin voi silloin lisätä myöhemmin ilman
+putkitöitä. Hydac on paluulinjaan (alle noin 5–6 bar) ylimitoitettu. Ennen tilausta varmistetaan
+karan tiiviste, vääntömomentti, karan neliö ja kierteen tiivistystapa.
+
 ### Paluiden yhdistäminen
 
 Yhdistettävät paluut [suunnitelma, ks. [schematic](../schematic.md)]:
@@ -551,9 +590,9 @@ Seuraukset ja tarkistettavat asiat [arvio]:
     merivaihteen jäähdyttimen jälkeen eli ennen EC100:aa. EC100 saa silloin mukana pakosarjan
     lämpimän veden (määrä **⚠ ei tiedossa**); haitta on pieni [arvio], ks.
     [seawater](../../seawater/current-system.md#linjan-kulku-karkea-suunnitelma-2026-12-08).
-- **Hätäohitus (harkittava; mitoitus 2026-12-08)** [laskelma, arvio]: käsiventtiilillä suljettava
+- **Hätäohitus: ei tehdä (päätös 2026-12-17).** Alla mitoitus siltä varalta, että se lisätään myöhemmin (2026-12-08) [laskelma, arvio]: käsiventtiilillä suljettava
   ohitus jäähdyttimen ympäri antaa mahdollisuuden ohittaa tukkeutunut jäähdytin ajossa. Kyse ei ole
-  rinnakkaishaarasta (venttiili on normaalisti kiinni). Päättämättä.
+  rinnakkaishaarasta (venttiili on normaalisti kiinni).
   - **Uuden jäähdyttimen kanssa ohitus ei ole tarpeen** [arvio 2026-12-08]: omistajat hankkivat
     luultavasti kokonaan uuden jäähdyttimen vanhan tilalle [omistaja 2026-12-08]. Ohituksen
     pääperuste oli vanhan jäähdyttimen kunto (1988, osa putkista lähes tukossa). Uudessa
@@ -674,9 +713,10 @@ koneella ei suositella, koska kone jää silloin ilman jäähdytystä.
 - [ ] Meriveden lämpenemä koneen läpi (jäähdyttimelle tulevan veden lämpötila kuormalla)
 - [x] Jäähdyttimen korkeus laidan ulostuloon nähden: putkisto on pitkälti vesilinjan alapuolella, joten jäähdytin pysyy täynnä ja tyhjennetään talveksi [omistaja 2026-12-08]; tarkka korkeus **⚠ tarkista**
 - [ ] Merivesipumpun todellinen tuotto 1800 rpm:llä (ylittääkö 1-vetoisen rajan 170 l/min)
-- [ ] Tarvitaanko käsiventtiilillinen hätäohitus jäähdyttimen ympäri (tukkeutuminen ajossa): uuden jäähdyttimen kanssa ei tarpeen [arvio 2026-12-08]; jos tehdään, mitoitussuositus 1 1/2" (vähintään 1 1/4"), ks. [Merivesi](#merivesi)
+- [x] Vesipuolen hätäohitus jäähdyttimen ympäri: ei tehdä (päätös 2026-12-17); mitoitus 1 1/2" talteen, jos lisätään myöhemmin
 - [x] Merivaihde jäähdytetään samasta merivesipiiristä omalla lämmönvaihtimellaan
 - [ ] Paluulinjojen yhdistäminen ja ohitusventtiilin valinta
-- [ ] Termostaattinen ohitusventtiili (ohitus alle noin 40–45 °C, myös paineohitus) 3V1:n tilalle: suositeltu 2026-12-08, sarjakytkennässä öljy jää matka-ajossa noin 5–10 °C merivettä lämpimämmäksi; malli ja hinta
+- [x] Ylijäähtymisen esto öljypuolella: alkuun käsiohitus 1":n palloventtiilillä (3V2) 3V1:n rinnalle (päätös 2026-12-08); termostaattinen tai sähköohjattu ohitus myöhemmin tarvittaessa, ks. [Termostaattinen ohitusventtiili](#termostaattinen-ohitusventtiili-haku-2026-12-08)
+- [ ] Onko omasta takaa öljynkestävä täysaukkoinen 1":n palloventtiili 3V2:ksi; jos ei, ostetaanko ISO 5211 -laipallinen, ks. [laipallinen käsiventtiili](#kiinteistöautomaation-moottori-ja-laipallinen-käsiventtiili-2026-12-17)
 - [ ] Kuivainhuohotin säiliöön (kosteus)
 - [ ] Bowmanin asennusohje (HOC IOMG): asennusasento, tyhjennystulpat ja talvisäilytys; kohta 8 perustuu hakutulosten tiivistelmään
