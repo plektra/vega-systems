@@ -677,6 +677,6 @@ koneella ei suositella, koska kone jää silloin ilman jäähdytystä.
 - [ ] Tarvitaanko käsiventtiilillinen hätäohitus jäähdyttimen ympäri (tukkeutuminen ajossa): uuden jäähdyttimen kanssa ei tarpeen [arvio 2026-12-08]; jos tehdään, mitoitussuositus 1 1/2" (vähintään 1 1/4"), ks. [Merivesi](#merivesi)
 - [x] Merivaihde jäähdytetään samasta merivesipiiristä omalla lämmönvaihtimellaan
 - [ ] Paluulinjojen yhdistäminen ja ohitusventtiilin valinta
-- [ ] Termostaattinen ohitusventtiili (ohitus alle noin 40–45 °C, myös paineohitus) 3V1:n tilalle: suositeltu 2026-12-08, sarjakytkennässä öljy jää matka-ajossa noin 5–10 °C merivettä lämpimämmäksi; malli ja hinta
+- [x] Ylijäähtymisen esto öljypuolella: alkuun käsiohitus 1":n palloventtiilillä (3V2) 3V1:n rinnalle (päätös 2026-12-08); termostaattinen tai sähköohjattu ohitus myöhemmin tarvittaessa, ks. [Termostaattinen ohitusventtiili](#termostaattinen-ohitusventtiili-haku-2026-12-08)
 - [ ] Kuivainhuohotin säiliöön (kosteus)
 - [ ] Bowmanin asennusohje (HOC IOMG): asennusasento, tyhjennystulpat ja talvisäilytys; kohta 8 perustuu hakutulosten tiivistelmään
