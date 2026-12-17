@@ -551,9 +551,9 @@ Seuraukset ja tarkistettavat asiat [arvio]:
     merivaihteen jäähdyttimen jälkeen eli ennen EC100:aa. EC100 saa silloin mukana pakosarjan
     lämpimän veden (määrä **⚠ ei tiedossa**); haitta on pieni [arvio], ks.
     [seawater](../../seawater/current-system.md#linjan-kulku-karkea-suunnitelma-2026-12-08).
-- **Hätäohitus (harkittava; mitoitus 2026-12-08)** [laskelma, arvio]: käsiventtiilillä suljettava
+- **Hätäohitus: ei tehdä (päätös 2026-12-17).** Alla mitoitus siltä varalta, että se lisätään myöhemmin (2026-12-08) [laskelma, arvio]: käsiventtiilillä suljettava
   ohitus jäähdyttimen ympäri antaa mahdollisuuden ohittaa tukkeutunut jäähdytin ajossa. Kyse ei ole
-  rinnakkaishaarasta (venttiili on normaalisti kiinni). Päättämättä.
+  rinnakkaishaarasta (venttiili on normaalisti kiinni).
   - **Uuden jäähdyttimen kanssa ohitus ei ole tarpeen** [arvio 2026-12-08]: omistajat hankkivat
     luultavasti kokonaan uuden jäähdyttimen vanhan tilalle [omistaja 2026-12-08]. Ohituksen
     pääperuste oli vanhan jäähdyttimen kunto (1988, osa putkista lähes tukossa). Uudessa
@@ -674,7 +674,7 @@ koneella ei suositella, koska kone jää silloin ilman jäähdytystä.
 - [ ] Meriveden lämpenemä koneen läpi (jäähdyttimelle tulevan veden lämpötila kuormalla)
 - [x] Jäähdyttimen korkeus laidan ulostuloon nähden: putkisto on pitkälti vesilinjan alapuolella, joten jäähdytin pysyy täynnä ja tyhjennetään talveksi [omistaja 2026-12-08]; tarkka korkeus **⚠ tarkista**
 - [ ] Merivesipumpun todellinen tuotto 1800 rpm:llä (ylittääkö 1-vetoisen rajan 170 l/min)
-- [ ] Tarvitaanko käsiventtiilillinen hätäohitus jäähdyttimen ympäri (tukkeutuminen ajossa): uuden jäähdyttimen kanssa ei tarpeen [arvio 2026-12-08]; jos tehdään, mitoitussuositus 1 1/2" (vähintään 1 1/4"), ks. [Merivesi](#merivesi)
+- [x] Vesipuolen hätäohitus jäähdyttimen ympäri: ei tehdä (päätös 2026-12-17); mitoitus 1 1/2" talteen, jos lisätään myöhemmin
 - [x] Merivaihde jäähdytetään samasta merivesipiiristä omalla lämmönvaihtimellaan
 - [ ] Paluulinjojen yhdistäminen ja ohitusventtiilin valinta
 - [x] Ylijäähtymisen esto öljypuolella: alkuun käsiohitus 1":n palloventtiilillä (3V2) 3V1:n rinnalle (päätös 2026-12-08); termostaattinen tai sähköohjattu ohitus myöhemmin tarvittaessa, ks. [Termostaattinen ohitusventtiili](#termostaattinen-ohitusventtiili-haku-2026-12-08)

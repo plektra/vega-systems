@@ -1,6 +1,6 @@
 # Vega — merivesilinjojen nykytila
 
-> **Tila:** Runko, aloitettu 2026-12-07, päivitetty 2026-12-09 (tyhjennys-T merivaihteen jäähdyttimen jälkeen), 2026-12-08 (myös ulostulo, EC100:n paikka ja lämpötila-anturien tarkennus). Mitat ovat ulkohalkaisijoita. Merivesilinjoja suunnitellaan; täydennä tietojen
+> **Tila:** Runko, aloitettu 2026-12-07, päivitetty 2026-12-17 (EC100:n vesipuolelle ei ohitusta), 2026-12-09 (tyhjennys-T merivaihteen jäähdyttimen jälkeen), 2026-12-08 (myös ulostulo, EC100:n paikka ja lämpötila-anturien tarkennus). Mitat ovat ulkohalkaisijoita. Merivesilinjoja suunnitellaan; täydennä tietojen
 > karttuessa.
 
 Merivesipumppu ja piirin jäähdyttimet: ks. [vessel/README.md](../vessel/README.md).
@@ -29,19 +29,19 @@ vesilinjan yläpuolella, muu putkisto pitkälti sen alapuolella. Seuraukset [arv
   (EC100:n tarkka korkeus **⚠ tarkista**). Itsestään tyhjenevä asennus ei silloin tule kyseeseen.
 - Pumppu on vesilinjan alapuolella, joten se saa veden ilman imukorkeutta.
 
-**Päättämättä:** pakosarjan T-haaran paikka, hydrauliöljynjäähdyttimen (EC100) paikka ja
-ohituslinjat.
+**Päätetty:** EC100:n paikka linjan loppupäässä ennen laitaa [omistaja 2026-12-08]; vesipuolelle
+ei ohitusta (päätös 2026-12-17). **Päättämättä:** pakosarjan T-haaran lopullinen paikka.
 
 **Järjestys paluulinjassa** [omistaja 2026-12-08: helpointa on tuoda pakosarjan T-haara heti
 merivaihteen jäähdyttimen jälkeen; arvio alla, ei vielä päätös]:
 
-**moottori → merivaihteen jäähdytin → pakosarjan T-haara → EC100 (ja sen ohitus) → laita**
+**moottori → merivaihteen jäähdytin → pakosarjan T-haara → EC100 (ei ohitusta, päätös 2026-12-17) → laita**
 
 | Kohta | Paikka | Arvio [arvio] |
 |---|---|---|
 | a) Pakosarjan T-haara | **Heti merivaihteen jäähdyttimen jälkeen** [omistaja 2026-12-08] | Käy hyvin. Merivaihteen jäähdytin saa edelleen vain päähaaran veden ilman pakosarjan lämpöä |
 | b) EC100 | **T-haaran jälkeen**, viimeisenä ennen laitaa | EC100 saa koko pumpun tuoton ja mukana pakosarjan lämpimän veden, ks. alla |
-| c) Ohitus | **Uuden jäähdyttimen kanssa ohitusta ei tarvita** (omistajat hankkivat luultavasti uuden [omistaja 2026-12-08]; arvio). Jos ohitus silti tehdään: yksi ohitus, vain EC100:n ympäri: T:t 54 × 42 × 54 mm, 42 mm:n kupariputki ja 1 1/2":n pronssinen palloventtiili (normaalisti kiinni). Ei sulkuventtiilejä jäähdyttimien linjaan | Mikään venttiilin asento ei voi katkaista koneen jäähdytysvettä. Merivaihteen jäähdytintä ei ohiteta: se on vaihteen vakio-osa 44 mm:n yhteillä, ja ohitettuna vaihde jäisi ilman jäähdytystä. Mitoitus: [oil-cooling](../hydraulics/design/oil-cooling.md#merivesi) |
+| c) Ohitus | **Ei ohitusta (päätös 2026-12-17).** Uuden jäähdyttimen kanssa ohitusta ei tarvita [omistaja 2026-12-17; arvio 2026-12-08]. Jos ohitus lisätään myöhemmin: yksi ohitus, vain EC100:n ympäri: T:t 54 × 42 × 54 mm, 42 mm:n kupariputki ja 1 1/2":n pronssinen palloventtiili (normaalisti kiinni). Ei sulkuventtiilejä jäähdyttimien linjaan | Mikään venttiilin asento ei voi katkaista koneen jäähdytysvettä. Merivaihteen jäähdytintä ei ohiteta: se on vaihteen vakio-osa 44 mm:n yhteillä, ja ohitettuna vaihde jäisi ilman jäähdytystä. Mitoitus: [oil-cooling](../hydraulics/design/oil-cooling.md#merivesi) |
 
 Huomioita [arvio, laskelma]:
 
@@ -50,7 +50,7 @@ Huomioita [arvio, laskelma]:
   - Tyhjäkäynnillä noin 75 l/min on lähellä 1-vetoisen suositeltua minimiä (85 l/min), mikä on
     keulapotkurin käytön kannalta hyvä.
   - 1800 rpm:llä noin 190 l/min ylittää rajan 170 l/min noin 10 %. Tämä on jo hyväksytty
-    (päätös 2026-12-07). Ylityksen voi välttää pitämällä ohitusventtiiliä matka-ajossa raollaan.
+    (päätös 2026-12-07). Ohitusta ei tehdä (päätös 2026-12-17), joten ylitys hyväksytään sellaisenaan.
   - Pakosarjan vesi lämmittää EC100:lle tulevaa vettä; määrä **⚠ ei tiedossa**. Matka-ajossa
     hydrauliikan lämpökuorma on alle 1 kW, joten sillä ei ole merkitystä, ja tyhjäkäynnillä
     pakosarjan lämpö on pieni.
@@ -136,7 +136,7 @@ osoitin. Suositus [arvio; hinnat ja painetasot **⚠ ei tiedossa**]:
 | Pohjaventtiilin rakenne (alhaalta ylös) | **Groco IBVF-2000** -laippa, jossa **Groco TH-2000** -läpivienti; sen päällä **Groco IBV-2000** -palloventtiili, jonka lähdössä on **2":n sisäpuolinen NPT-kierre**. Tuotteiden tietoja ei ole tarkistettu valmistajan sivuilta | [omistaja 2026-12-08] |
 | Huoltosyötön T-haara pohjaventtiilin päälle | Venttiilin lähtöön tehdään **T-haara huoltosyöttöä varten** (makea vesi, glykoli jne.). T:n läpimenosta jatketaan **2":n letkukaralla** ja joustavalla letkulla raakavesisuodattimelle. Osat löytyvät luultavasti omasta takaa, paitsi 2":n letkukara. Osaluettelo ja huomiot: ks. [Huoltosyöttö](#huoltosyöttö-pohjaventtiilin-t-haara) | [omistaja 2026-12-08] |
 | Merivesiläpivienti → tulolinja 2" | Läpivientiin tarvitaan **letkuyhde 2":n letkulle** (kirjattu sanelusta "Merviasi läpivientiin"; tulkittu meriveden tulon läpivienniksi, **⚠ tarkista**). Läpiviennin kierre **2" NPT** [omistaja 2026-12-07]. Sopiva letkuyhde: **Groco PTH-2000** [omistaja 2026-12-07]. NPT on amerikkalainen kartiokierre: eurooppalaiset veneosat ovat yleensä BSP-kierteisiä (2": 11 kierrettä/tuuma, NPT 11,5), eivätkä ne tiivisty keskenään, joten letkuyhteen pitää olla nimenomaan 2" NPT -ulkokierteinen [arvio]. Materiaaliksi pronssi tai DZR-messinki (ei tavallista messinkiä, joka sinkkikatoaa meressä) [arvio]. **Kierre tiivistetään pellavalla ja putkikitillä** (omasta takaa) [omistaja 2026-12-08]: ohut kerros pellavaa myötäpäivään, ensimmäinen kierre paljaaksi, pellavalle tarkoitettu kitti (esim. Unipak, Fermit), maltillinen kiristys, koska kartiokierre ja vedessä turpoava pellava voivat haljaista pronssiosan; liitos tarkistetaan vesillelaskun jälkeen [arvio] | [omistaja 2026-12-07], [omistaja 2026-12-08] |
-| Hydrauliöljyn jäähdytin Bowman EC100 | **Sarjaan merivesipäälinjaan**, koko virtaus jäähdyttimen läpi; rinnakkaishaaraa ei tehdä (päätös 2026-12-07). 1-vetoinen; nykyiset valurautakannet romutetaan (päätös 2026-12-07), uusien kansien vesiyhteen koko **⚠ ei tiedossa**. **Paikka: merivesilinjan loppupää, juuri ennen laidan ulostuloa** [omistaja 2026-12-08]; putkisto on tässä kohdassa pitkälti vesilinjan alapuolella [omistaja 2026-12-08], joten jäähdytin on ulostuloa alempana, pysyy sammutettuna täynnä vettä ja tyhjennetään talveksi [arvio]. Mahdollinen hätäohitus: 1 1/2":n (vähintään 1 1/4") palloventtiili jäähdyttimen ympäri, päättämättä [laskelma]. Ks. [oil-cooling](../hydraulics/design/oil-cooling.md#merivesi) | [omistaja 2026-12-07], [omistaja 2026-12-08] |
+| Hydrauliöljyn jäähdytin Bowman EC100 | **Sarjaan merivesipäälinjaan**, koko virtaus jäähdyttimen läpi; rinnakkaishaaraa ei tehdä (päätös 2026-12-07). 1-vetoinen; nykyiset valurautakannet romutetaan (päätös 2026-12-07), uusien kansien vesiyhteen koko **⚠ ei tiedossa**. **Paikka: merivesilinjan loppupää, juuri ennen laidan ulostuloa** [omistaja 2026-12-08]; putkisto on tässä kohdassa pitkälti vesilinjan alapuolella [omistaja 2026-12-08], joten jäähdytin on ulostuloa alempana, pysyy sammutettuna täynnä vettä ja tyhjennetään talveksi [arvio]. Vesipuolelle ei tehdä ohitusta (päätös 2026-12-17). Ks. [oil-cooling](../hydraulics/design/oil-cooling.md#merivesi) | [omistaja 2026-12-07], [omistaja 2026-12-08] |
 | Meriveden ulostulo | Vesi johdetaan **54 mm:n kupariputkella laidan läpi ulos, arviolta noin 40 cm vesilinjan yläpuolelle** [omistaja 2026-12-08, arvio]. Linjan loppupää on 54 mm:n kupariputkea; letkua käytetään vain lyhyinä pätkinä liitoksissa. **Ulostulossa ei ole sulkuventtiiliä eikä takaiskuventtiiliä**, pelkkä suora putki ulos. Pakosarjan 1":n lähtö yhtyy samaan putkeen. Huom. [yleistieto, arvio]: noin 40 cm:n korkeudella ulostulo jää veden alle vain kovassa aallokossa tai suuressa kallistumassa, joten sulkuventtiili ei ole välttämätön; riski on pieni, kunhan liitosletkuissa on kaksi kiristintä ja ne tarkistetaan kausittain. Sulkuventtiili ulostulossa olisi lisävarmistus, mutta kiinni unohtuessaan se katkaisisi koneen jäähdytysveden | [omistaja 2026-12-08] |
 | Pakosarjan lähtö (1") → kupariputki 54 mm | Pakosarjalta tuleva linja liitetään **T-haaralla** 54 mm:n kupariputkeen (sanelun "THR:llä" tarkoitti T-haaraa [omistaja 2026-12-08]). Käytetään **valmista supistavaa T:tä** (54 mm × noin 1") [omistaja 2026-12-08] | [omistaja 2026-12-07] |
 | Tyhjennys merivaihteen jäähdyttimen jälkeen | Jäähdyttimen jälkeen putki kääntyy ylöspäin. **Mutkan tilalle tulee T-haara**, jonka pohjaan kierresovite tyhjennystä varten (talvisäilytys) [omistaja 2026-12-09]. Toteutus [arvio]: T:n läpimeno pystyyn (alas tyhjennys, ylös nouseva putki), haara vaakaan jäähdyttimeltä tulevalle putkelle. Tyhjennyksen koko vähintään 3/4", mieluummin 1", ettei hiekka ja kasvusto tuki sitä; sovitteeseen **palloventtiili ja tulppa** (pronssi tai DZR-messinki, ei tavallista messinkiä). T:n painehäviö on noin 1,3 m/s:n nopeudella (150 l/min, 54 mm) vain noin 0,01 bar suurempi kuin mutkan [laskelma]. **Turvallisuus:** kohta on vesilinjan alapuolella ja yhteydessä mereen pumpun kautta, kun pohjaventtiili on auki, joten tyhjennys avataan vain pohjaventtiili kiinni (kilpi venttiilin viereen) | [omistaja 2026-12-09] |
@@ -319,7 +319,7 @@ Huomioita [arvio]:
 
 - [x] Pakosarjan lähdön koko: 1" ulkohalkaisija [omistaja 2026-12-07]
 - [x] Minne pakosarjalta lähtevä vesi johdetaan: **laidan läpi**, pakosarjan 1":n lähtö yhtyy samaan 54 mm:n kupariputkeen, joka johtaa ulos hieman vesilinjan yläpuolelle (ei märkäpakoa) [omistaja 2026-12-08]
-- [ ] Päätä paluulinjan järjestys: helpoin merivaihteen jäähdytin → pakosarjan T-haara → EC100 ohituksineen → laita [omistaja 2026-12-08], ks. [Linjan kulku](#linjan-kulku-karkea-suunnitelma-2026-12-08)
+- [ ] Päätä paluulinjan järjestys: helpoin merivaihteen jäähdytin → pakosarjan T-haara → EC100 (ei ohitusta, päätös 2026-12-17) → laita [omistaja 2026-12-08], ks. [Linjan kulku](#linjan-kulku-karkea-suunnitelma-2026-12-08)
 - [ ] Virtauksen jako päähaaran ja pakosarjan 1":n haaran kesken
 - [ ] Meriveden lämpenemä koneen läpi kuormalla (merivaihteen jäähdyttimelle ja EC100:lle tulevan veden lämpötila)
 - [x] Veden reitti: suodatin → polttoaineenjäähdytin → pumppu → päähaara (lämmönvaihdin → merivaihteen jäähdytin) ja 1":n haara (pakosarja) → paluulinja [omistaja 2026-12-08]
