@@ -265,6 +265,16 @@ Kysyttäessä kerrotaan tyyppikilven koodi **3249-2 (7/88)**, runko EC100 ja ett
 1-vetoiset merivesikannet (pronssi), joiden vesiliitäntä on mahdollisimman suuri. Tori.fi:ssä ei 2026-12-07 ollut EC100:aan sopivia
 kansia.
 
+**Käytetty ehdokas, Tori.fi 2026-12-19:** [ilmoitus 22100582](https://www.tori.fi/22100582)
+(useita jäähdyttimiä, hinnat alkaen 70 €; kuva 6). Yksi on Bowman EC-sarjaa: vaipassa valumerkintä
+**EC1** (Vegan jäähdyttimessä EC10), **pronssiset päätykannet suorilla letkuyhteillä** ilman
+näkyviä väliseiniä (todennäköisesti 1-vetoinen merivesiversio) ja oikean puoleisessa kannessa
+tulppa [kuva, arvio]. Kuvan mittasuhteista rungon pituus on noin 2 × halkaisija, eli Ø84 mm:llä
+noin 170 mm, mikä viittaa EC100-kokoon eikä EC80:een [arvio kuvasta, perspektiivi vääristää].
+Jos koko täsmää, kannet tai koko jäähdytin sopisivat Vegalle. Kysyttävä myyjältä: kilven koodi,
+rungon pituus ilman kansia (Vegan 185 mm), vaipan halkaisija, öljyliitäntöjen kierre (Vegan
+3/4" BSP), vesiyhteiden ulkohalkaisija, putkien kunto ja hinta.
+
 ## Asennustapa: paluulinja vai erillinen piiri
 
 | | Paluulinjaan (suositus) | Erillinen sivuvirtapiiri sähköpumpulla |
