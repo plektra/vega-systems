@@ -87,14 +87,15 @@ osoitin. Suositus [arvio; hinnat ja painetasot **⚠ ei tiedossa**]:
   kappale [omistaja 2026-12-08]. Paineanturi tulee siksi päähaaraan heti kappaleen jälkeen; paine
   on siinä käytännössä sama kuin pumpun lähdössä [arvio]. Jos pumpun tai haaroituksen rungossa
   on valmis tulpattu kierreaukko, anturin voi kytkeä siihen (**⚠ tarkista**).
-- **Valmis paikka koneessa, haku 2026-12-25** [hakutulosten tiivistelmät, **⚠ tarkista** veneellä]:
-  vahvistettua paineenmittausaukkoa merivesipuolelta ei löytynyt. Paras ehdokas on **koneen
-  lämmönvaihtimen sinkkianoditulpan reikä**: 3126B:n lämmönvaihtimessa on lähteen mukaan 3 anodia
-  (6L2283), tulpan kierre luultavasti 1/4" NPT
-  ([Anode Outlet](https://www.anodeoutlet.co.uk/blog/caterpillar-3126b-engine-anodes/),
-  [Boatzincs](https://boatzincs.com/6l2283-oem-zinc/)). Anodia ei poisteta anturin tieltä, vaan
-  reikään tulisi T-sovite, johon mahtuvat sekä anodi että anturi [arvio]. Reiän pitää olla
-  meriveden tulopuolella.
+- **Valmis paikka koneessa, haku 2026-12-25:** vahvistettua paineenmittausaukkoa merivesipuolelta
+  ei löytynyt. Paras ehdokas on **koneen lämmönvaihtimen sinkkianoditulpan reikä**. Caterpillarin
+  3116/3126-ohjeen mukaan anoditulppia on lämmönvaihtimessa 3, jälkijäähdyttimessä 5 (vain 3126) ja
+  pakokäyrässä 1, ja anodit on merkitty punaisella
+  [ohje [Caterpillar SEBU6100, s. 91](https://oxfordyachtagency.com/wp-content/uploads/2018/08/3116_Maintenance.pdf)].
+  Vegan 3126B voi poiketa tästä (**⚠ tarkista**). Tulpan kierre on lämmönvaihtimessa luultavasti
+  1/4" NPT ([Boatzincs](https://boatzincs.com/6l2283-oem-zinc/), hakutuloksen tiivistelmä,
+  **⚠ tarkista**). Anodia ei poisteta anturin tieltä, vaan reikään tulisi T-sovite, johon mahtuvat
+  sekä anodi että anturi [arvio]. Reiän pitää olla lämmönvaihtimen meriveden tulopäässä.
 - Imupuolen anturi ei yksin riitä: pumppu on vesilinjan alapuolella, joten imupaineen muutokset
   ovat pieniä, ja rikkoutunut impelleri näkyy siinä heikosti. Siksi paineanturi pumpun jälkeen on
   ensisijainen [arvio].
