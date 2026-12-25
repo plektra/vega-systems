@@ -98,15 +98,17 @@ osoitin. Suositus [arvio; hinnat ja painetasot **⚠ ei tiedossa**]:
   sekä anodi että anturi [arvio]. Reiän pitää olla lämmönvaihtimen meriveden tulopäässä.
 - **Alipaineanturin T-kappale, haku 2026-12-25:** suodattimessa ei ole valmista kierrettä
   [omistaja 2026-12-25]. Oletus: suodattimen ja polttoaineenjäähdyttimen välisen letkun
-  sisähalkaisija on 54 mm [omistaja 2026-12-25, oletus]. Ehdotus [arvio]: **Geberit Mapress Kupari
-  -puristus-T 54 × 1/2" sisäkierre × 54 mm** ja sen päihin lyhyet pätkät omaa 54 mm:n
-  kupariputkea, joiden päälle letku kiristetään. Hinta noin 55 €
-  ([Talotuote](https://talotuote.fi/c11101/geberit-puristus-t-yhteet),
-  [Geberit](https://catalog.geberit.fi/fi-FI/product/PRO_103270); hakutuloksen tiivistelmä,
-  **⚠ tarkista**). Liitos tehdään puristustyökalulla, ei juottamalla (kumitiiviste). Soveltuvuus
-  merivedelle ja alipaineelle **⚠ tarkista** Geberitiltä. Juotettavaa 54 × 1/2" -kierre-T:tä ei
-  löytynyt; vaihtoehto on juotettava supistava T 54 × 22 × 54 ja 22 mm × 1/2" -kierreyhde. Sama
-  T käy myös paineanturille pumpun jälkeiseen 54 mm:n kupariputkeen.
+  sisähalkaisija on 54 mm [omistaja 2026-12-25, oletus]. **Puristusliittimiä ei käytetä**
+  [omistaja 2026-12-25]. Ehdotus [arvio]: **juotettava supistava kupari-T 54 × 22 × 54 mm**, haaraan
+  22 mm × 1/2" sisäkierre -juotosyhde punametallista (esim. Viega 94270G) ja T:n päihin lyhyet
+  pätkät omaa 54 mm:n kupariputkea, joiden päälle letku kiristetään. Osat juotetaan irrallaan
+  ennen letkujen asennusta. T:n hinta noin 7–28 £ Isossa-Britanniassa
+  ([Direct Plumbing Supplies](https://directplumbingsupplies.com/product/54mm-x-54mm-x-22mm-end-feed-branch-reducing-tee) 6,95 £,
+  [BES](https://www.bes.co.uk/end-feed-reducing-tee-54mm-x-54mm-x-22mm-10007/) 19,21 £) tai 69,90 €
+  Suomessa ([Putkiliike24](https://www.putkiliike24.fi/osasto/t-haarat/) "CU T-haara 54x22x54
+  3-muhvi"; onko se juotettava, **⚠ tarkista**). Hinnat hakutulosten tiivistelmistä 2026-12-25,
+  **⚠ tarkista**; kierreyhteen hinta **⚠ ei tiedossa**. Sama T käy myös paineanturille pumpun
+  jälkeiseen 54 mm:n kupariputkeen.
 - Imupuolen anturi ei yksin riitä: pumppu on vesilinjan alapuolella, joten imupaineen muutokset
   ovat pieniä, ja rikkoutunut impelleri näkyy siinä heikosti. Siksi paineanturi pumpun jälkeen on
   ensisijainen [arvio].
@@ -356,7 +358,7 @@ Huomioita [arvio]:
 - [x] Läpiviennin kierteen tiivistys: pellava ja putkikitti, omasta takaa [omistaja 2026-12-08]
 - [ ] Hanki letkuyhde merivesiläpivientiin: **Groco PTH-2000** sopii läpivientiin [omistaja 2026-12-07]. Tuotteen tietoja (materiaali, kierre, letkukoko) ei tarkistettu valmistajan sivulta, koska sivu ei auennut istunnossa; varmista ennen tilausta, että se on 2" NPT × 2":n letku
 - [ ] Huoltosyötön T-haara: tarkista omien osien kierteet (NPT vai BSP) ja materiaali; valitse haaran koko, sulkuventtiili ja tulppa; letkukara tulee T:n läpimenoon venttiilin sijaan [omistaja 2026-12-08]
-- [ ] Hanki **2 kpl** 90° kupariputken käyriä 54 mm:n kupariputkelle (juotettava tai puristettava; ei 2":n eli 50,8 mm:n käyriä [arvio], **⚠ tarkista** putken ulkohalkaisija) **moottorilta tulevan putken ja merivaihteen jäähdyttimen väliseen osuuteen** [omistaja 2026-12-09]. Historia: alun perin 4 kpl [omistaja 2026-12-07], yksi korvattu silikonisella 90° supistuskäyrällä jäähdyttimen tulopuolella [omistaja 2026-12-08], nyt 2 kpl "näillä näkymin" [omistaja 2026-12-09]
+- [ ] Hanki **2 kpl** 90° kupariputken käyriä 54 mm:n kupariputkelle (juotettava, ei puristusliittimiä [omistaja 2026-12-25]; ei 2":n eli 50,8 mm:n käyriä [arvio], **⚠ tarkista** putken ulkohalkaisija) **moottorilta tulevan putken ja merivaihteen jäähdyttimen väliseen osuuteen** [omistaja 2026-12-09]. Historia: alun perin 4 kpl [omistaja 2026-12-07], yksi korvattu silikonisella 90° supistuskäyrällä jäähdyttimen tulopuolella [omistaja 2026-12-08], nyt 2 kpl "näillä näkymin" [omistaja 2026-12-09]
 - [ ] Hanki tyhjennys-T (ellei löydy omasta takaa **⚠ tarkista**): 54 mm:n juotettava kupari-T (haara alas), haaraan juotettava kierresovite (vähintään 3/4"), pronssinen tai DZR-palloventtiili ja tulppa
 - [ ] Hanki 45/54-supistusletkut: 2 kpl suoria ja 1 kpl 90° käyrä (silikoni, merivaihteen öljynjäähdyttimen tulopuolelle) ja niihin kiristimet (2 kpl kumpaankin päähän, A4)
 - [x] Kupariputken (54 mm) hankinta: putkea on omasta takaa [omistaja 2026-12-08]
