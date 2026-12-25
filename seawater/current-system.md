@@ -87,6 +87,14 @@ osoitin. Suositus [arvio; hinnat ja painetasot **⚠ ei tiedossa**]:
   kappale [omistaja 2026-12-08]. Paineanturi tulee siksi päähaaraan heti kappaleen jälkeen; paine
   on siinä käytännössä sama kuin pumpun lähdössä [arvio]. Jos pumpun tai haaroituksen rungossa
   on valmis tulpattu kierreaukko, anturin voi kytkeä siihen (**⚠ tarkista**).
+- **Valmis paikka koneessa, haku 2026-12-25** [hakutulosten tiivistelmät, **⚠ tarkista** veneellä]:
+  vahvistettua paineenmittausaukkoa merivesipuolelta ei löytynyt. Paras ehdokas on **koneen
+  lämmönvaihtimen sinkkianoditulpan reikä**: 3126B:n lämmönvaihtimessa on lähteen mukaan 3 anodia
+  (6L2283), tulpan kierre luultavasti 1/4" NPT
+  ([Anode Outlet](https://www.anodeoutlet.co.uk/blog/caterpillar-3126b-engine-anodes/),
+  [Boatzincs](https://boatzincs.com/6l2283-oem-zinc/)). Anodia ei poisteta anturin tieltä, vaan
+  reikään tulisi T-sovite, johon mahtuvat sekä anodi että anturi [arvio]. Reiän pitää olla
+  meriveden tulopuolella.
 - Imupuolen anturi ei yksin riitä: pumppu on vesilinjan alapuolella, joten imupaineen muutokset
   ovat pieniä, ja rikkoutunut impelleri näkyy siinä heikosti. Siksi paineanturi pumpun jälkeen on
   ensisijainen [arvio].
@@ -343,6 +351,7 @@ Huomioita [arvio]:
 - [x] Joustoletku läpiviennistä raakavesisuodattimelle: on omasta takaa [omistaja 2026-12-08]
 - [ ] Raakavesisuodattimen malli ja liitäntäkoot
 - [ ] Tarkista, tukeeko HALMET DS18B20-antureita (1-Wire)
+- [ ] **Veneellä:** kuvaa merivesipumppu, haaroituskappale ja lämmönvaihtimen päädyt; onko niissä tulpattuja reikiä paineanturille, ja mikä on kierre
 - [ ] Päätä merivesilinjan valvonta: paineanturi päähaaran alkuun, alipaineanturi imupuolelle ja kaksi pinta-lämpötila-anturia (paluulinja ja imupuoli), ks. [Valvonta](#valvonta-ehdotus-2026-12-08-ei-päätetty)
 - [x] Kupariputken käyttökohde: merivesilinjan loppupää, joka johtaa laidan läpi ulos; pakosarjan lähtö liitetään siihen [omistaja 2026-12-08]
 - [x] Pakosarjan lähdön liitos kupariputkeen: T-haara [omistaja 2026-12-08]
