@@ -96,6 +96,17 @@ osoitin. Suositus [arvio; hinnat ja painetasot **⚠ ei tiedossa**]:
   1/4" NPT ([Boatzincs](https://boatzincs.com/6l2283-oem-zinc/), hakutuloksen tiivistelmä,
   **⚠ tarkista**). Anodia ei poisteta anturin tieltä, vaan reikään tulisi T-sovite, johon mahtuvat
   sekä anodi että anturi [arvio]. Reiän pitää olla lämmönvaihtimen meriveden tulopäässä.
+- **Alipaineanturin T-kappale, haku 2026-12-25:** suodattimessa ei ole valmista kierrettä
+  [omistaja 2026-12-25]. Oletus: suodattimen ja polttoaineenjäähdyttimen välisen letkun
+  sisähalkaisija on 54 mm [omistaja 2026-12-25, oletus]. Ehdotus [arvio]: **Geberit Mapress Kupari
+  -puristus-T 54 × 1/2" sisäkierre × 54 mm** ja sen päihin lyhyet pätkät omaa 54 mm:n
+  kupariputkea, joiden päälle letku kiristetään. Hinta noin 55 €
+  ([Talotuote](https://talotuote.fi/c11101/geberit-puristus-t-yhteet),
+  [Geberit](https://catalog.geberit.fi/fi-FI/product/PRO_103270); hakutuloksen tiivistelmä,
+  **⚠ tarkista**). Liitos tehdään puristustyökalulla, ei juottamalla (kumitiiviste). Soveltuvuus
+  merivedelle ja alipaineelle **⚠ tarkista** Geberitiltä. Juotettavaa 54 × 1/2" -kierre-T:tä ei
+  löytynyt; vaihtoehto on juotettava supistava T 54 × 22 × 54 ja 22 mm × 1/2" -kierreyhde. Sama
+  T käy myös paineanturille pumpun jälkeiseen 54 mm:n kupariputkeen.
 - Imupuolen anturi ei yksin riitä: pumppu on vesilinjan alapuolella, joten imupaineen muutokset
   ovat pieniä, ja rikkoutunut impelleri näkyy siinä heikosti. Siksi paineanturi pumpun jälkeen on
   ensisijainen [arvio].
@@ -353,6 +364,7 @@ Huomioita [arvio]:
 - [ ] Raakavesisuodattimen malli ja liitäntäkoot
 - [ ] Tarkista, tukeeko HALMET DS18B20-antureita (1-Wire)
 - [ ] **Veneellä:** kuvaa merivesipumppu, haaroituskappale ja lämmönvaihtimen päädyt; onko niissä tulpattuja reikiä paineanturille, ja mikä on kierre
+- [ ] Mittaa suodattimen jälkeisen letkun sisähalkaisija (oletus 54 mm [omistaja 2026-12-25]). Jos myös läpiviennin joustoletku on 54 mm, 2":n (50,8 mm) letkulle tehty Groco PTH-2000 voi olla sille väljä: vertaa karan ulkohalkaisijaan ennen tilausta
 - [ ] Päätä merivesilinjan valvonta: paineanturi päähaaran alkuun, alipaineanturi imupuolelle ja kaksi pinta-lämpötila-anturia (paluulinja ja imupuoli), ks. [Valvonta](#valvonta-ehdotus-2026-12-08-ei-päätetty)
 - [x] Kupariputken käyttökohde: merivesilinjan loppupää, joka johtaa laidan läpi ulos; pakosarjan lähtö liitetään siihen [omistaja 2026-12-08]
 - [x] Pakosarjan lähdön liitos kupariputkeen: T-haara [omistaja 2026-12-08]
