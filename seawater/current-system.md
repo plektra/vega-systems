@@ -109,6 +109,18 @@ osoitin. Suositus [arvio; hinnat ja painetasot **⚠ ei tiedossa**]:
   3-muhvi"; onko se juotettava, **⚠ tarkista**). Hinnat hakutulosten tiivistelmistä 2026-12-25,
   **⚠ tarkista**; kierreyhteen hinta **⚠ ei tiedossa**. Sama T käy myös paineanturille pumpun
   jälkeiseen 54 mm:n kupariputkeen.
+- **Anturin valinta (2026-12-25)** [arvio]: kiinalainen 4–20 mA -anturi riittää valvontaan, jos
+  vesikosketuksen materiaalit ovat kunnossa ja anturin edessä on sulkuventtiili. Vaatimukset:
+  suhteellinen paine **−1…+1 bar** imupuolelle (alue 0…x bar ei mittaa alipainetta) ja 0…2,5 tai
+  0…4 bar pumpun jälkeen; 2-johtiminen, syöttö 12–30 V DC; tarkkuus ≤ 0,5 % (imupuolella noin
+  0,01 bar); G1/4; vähintään IP65. Kalvo ja kierreosa **316L, ei 304**. Myös 316L on altis piste- ja
+  rakokorroosiolle merivedessä, joten se on kulutusosa; titaani tai Hastelloy kestää paremmin
+  ([Honeywell](https://prod-edam.honeywell.com/content/dam/honeywell-edam/pmt/hps/products/pmc/field-instruments/smartline-pressure-transmitters/pmt-hps-34-st-07-02.pdf),
+  hakutuloksen tiivistelmä). Ehdokas: SENDO SENSOR, 316L-kalvo, 12–30 V, IP65, alueet mm. −1…0 ja
+  −1…+3 bar ([AliExpress](https://www.aliexpress.us/item/2251832477896853.html); hinta
+  **⚠ ei tiedossa**, sivua ei avattu). HALMETin analogiatulot mittaavat jännitettä tai vastusta
+  ([ohje](https://docs.hatlabs.fi/halmet/hardware/)), joten tarvitaan mittavastus: 150 Ω antaa
+  0,6–3,0 V [laskelma]; tulon 10 mA:n virtalähde pidetään pois päältä.
 - Imupuolen anturi ei yksin riitä: pumppu on vesilinjan alapuolella, joten imupaineen muutokset
   ovat pieniä, ja rikkoutunut impelleri näkyy siinä heikosti. Siksi paineanturi pumpun jälkeen on
   ensisijainen [arvio].
