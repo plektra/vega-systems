@@ -1,6 +1,6 @@
 # NMEA 2000 ja CAN-väylät: laiteluettelo ja luotettava väylä
 
-> **Tila:** Selvitys ja laiteluettelon ensimmäinen versio, aloitettu 2026-11-07, päivitetty 2026-12-08 (kierrosanturi on jo asennettu, haaroitus; pakokaasun lämpötila-anturi, N-20c), 2026-11-13 (vaihteen paineanturit; 2026-11-08: Pi:n CAN-HAT, ei koneen väylää, Cerbo GX MK2, 12 V harkinnassa). **Mitään ei ole
+> **Tila:** Selvitys ja laiteluettelon ensimmäinen versio, aloitettu 2026-11-07, päivitetty 2026-12-26 (yhteinen anturilisäkortti, S1:n alusta), 2026-12-08 (kierrosanturi on jo asennettu, haaroitus; pakokaasun lämpötila-anturi, N-20c), 2026-11-13 (vaihteen paineanturit; 2026-11-08: Pi:n CAN-HAT, ei koneen väylää, Cerbo GX MK2, 12 V harkinnassa). **Mitään ei ole
 > päätetty.** Luettelossa on omistajien kertomat laitteet, muiden dokumenttien jo suunnittelemat
 > anturit ja Clauden ehdotukset; sarake *Tila* kertoo, kumpi on kyseessä. Luettelo täydentyy, kun
 > laitteita valitaan.
@@ -375,8 +375,8 @@ Ehdotus [arvio], ei päätetty. **Periaatteet:**
 3. **Syöttö maadoituksen mukaan** (kohta 5.5a): *väylä* = kelluvat anturit, syöttö väylästä;
    *24 V* = runkoon tai akkuun kytketyt anturit tai 4–20 mA, syöttö veneen 24 V:sta omalla
    sulakkeella, CAN-puoli erotettu.
-4. **Alusta:** HALMET koneelle ja säiliöille, SH-ESP32 muille, tarvittaessa oma lisäkortti
-   (kohta 3.10). **ESP32-PDM:ssä ei ole 4–20 mA- eikä vapaita analogiatuloja** (vain 4 kytkintuloa,
+4. **Alusta:** SH-ESP32 ja tarvittaessa oma lisäkortti (kohta 3.10), HALMET säiliöille (koneen
+   osalta muutettu 2026-12-26, ks. *Yhteinen anturilisäkortti*). **ESP32-PDM:ssä ei ole 4–20 mA- eikä vapaita analogiatuloja** (vain 4 kytkintuloa,
    NTC ja oma syöttöjännite, [ESP32-PDM ARCHITECTURE](https://github.com/plektra/ESP32-PDM/blob/main/docs/ARCHITECTURE.md)),
    joten PDM:t hoitavat lähdöt ja paneelikytkimet, eivätkä ne lue antureita.
 
@@ -387,7 +387,7 @@ Sijainnit, joita ei vielä tiedetä (säiliöt, keittiö, hytit, ohjausventtiili
 
 | Node | Alusta | Sijainti | Syöttö | Anturit ja tulot | Ohjaukset ja lähdöt | Tila |
 |---|---|---|---|---|---|---|
-| **S1 Kone** (N-03) | HALMET (tai SH-ESP32 ja lisäkortti) | konehuone, koneen kylki | 24 V (koneen anturit ovat koneen rungossa) | kierrokset (nykyisen vauhtipyörän kotelon anturin signaali haaroitettuna, 126 hammasta); öljynpaine; jäähdytysnesteen lämpötila; vaihteiston öljynpaine ja -lämpötila (N-20); merivesivirtauksen tai impellerin hälytys (N-20); pakokaasun lämpötila (N-20, termopari vaatii vahvistimen lisäkortille); päivätankin pinta (N-40), jos tankki on konehuoneessa **⚠** | – | ehdotus |
+| **S1 Kone** (N-03) | SH-ESP32 ja yhteinen lisäkortti (HALMETin 4 analogiatuloa eivät riitä, ks. alla) | konehuone, koneen kylki | 24 V (koneen anturit ovat koneen rungossa) | kierrokset (nykyisen vauhtipyörän kotelon anturin signaali haaroitettuna, 126 hammasta); öljynpaine; jäähdytysnesteen lämpötila; vaihteiston öljynpaine ja -lämpötila (N-20); merivesivirtauksen tai impellerin hälytys (N-20); pakokaasun lämpötila (N-20, termopari vaatii vahvistimen lisäkortille); päivätankin pinta (N-40), jos tankki on konehuoneessa **⚠** | – | ehdotus |
 | **S2 Hydrauliikka** | SH-ESP32 ja oma lisäkortti (4 × 4–20 mA, digitaalitulot) | konehuone, hydrauliikkasäiliön ja PVG 32:n lähellä **⚠** | 24 V (4–20 mA -silmukat) | 3B1 öljyn lämpötila; 2B1 P2:n imupaine; 2B2 P2:n lähtöpaine; 1B2 ohjauspaine; öljynpinta; suodattimen paine-erokytkin; PVEH:n vikasignaali; P3-varapumpun käynti (kontaktorin apukosketin) | – (lähdöt hydrauliikan PDM:llä, alla) | ehdotus |
 | **S3 Sähkö** (node2 uudistettuna tai SH-ESP32) | node2 / SH-ESP32 | konehuone, pääjakelu (PJ) | 24 V **TK-kiskosta**, jotta mittaus toimii, vaikka käyttöakusto kytkeytyy irti | käynnistysakkujen jännite (N-22); TK-kiskon molempien syöttöjen jännitteet (N-23); pilssi- ja ylävesihälyttimen kosketin (N-24), jos pilssi on lähellä **⚠**; akkujen lämpötilat (DS18B20) | – | ehdotus; node2 olemassa |
 | **node1** (N-30) | oma (ISO1044) | konehuone | nykyinen | konehuoneen lämpötila, kosteus ja ilmanpaine; kotelon lämpötila; Raspberry Pi:n virran tila | releet (3 × DC, AC); Pi:n sammutus | olemassa |
@@ -395,6 +395,32 @@ Sijainnit, joita ei vielä tiedetä (säiliöt, keittiö, hytit, ohjausventtiili
 | **S5 Asuintilat ja lämmitys** | SH-ESP32 | asuintilojen keskellä **⚠** | väylä (kelluvat anturit) | hyttien ja salongin lämpötilat (1-Wire-ketju, N-31); lämmityksen meno- ja paluuveden lämpötila; savu- ja häkävaroittimien koskettimet (N-34); kaasuhälyttimen kosketin ja magneettiventtiilin tila (N-33), jos keittiö on lähellä **⚠** | – (puhallinkonvektorit KH-07 PDM:llä) | ehdotus |
 | **S6 Säiliöt** | HALMET | säiliöiden lähellä **⚠**; yhdistetään S1:een tai S5:een, jos säiliöt ovat lähellä | 24 V (säiliöanturit ovat yleensä runkoon kytkettyjä vastusantureita) | käyttövesi (N-41); harmaavesisumppu ja septi (N-42); polttoaine (N-40), jos ei S1:ssä | – | ehdotus |
 | **S7 GNSS** (korvaa node3:n kokeilun) | SH-ESP32 (UART UM982:lle) | komentosilta, katon alla antennien lähellä | 24 V (antennien koaksiaalivaippa on moduulin maassa, ja antennit kiinnitetään teräskattoon) | UM982: sijainti, nopeus, aika, suunta, kääntymisnopeus; RTK-korjaukset (RTCM) sisään verkon kautta | – | omistajan suunnitelma |
+
+#### Yhteinen anturilisäkortti nodeille S1 ja S2 (ehdotus 2026-12-26, ei päätetty)
+
+Kysymys [omistaja 2026-12-26]: kannattaako suunnitella oma ESP32-pohjainen node. Suositus [arvio]:
+**oma node kyllä, oma ohjainkortti ei.** Pohjana SH-ESP32, ja siihen **yksi oma lisäkortti, jota
+käytetään sekä S1:ssä että S2:ssa**.
+
+**Miksi HALMET ei riitä S1:een:** siinä on 4 analogiatuloa
+([ohje](https://docs.hatlabs.fi/halmet/hardware/), hakutuloksen tiivistelmä). Suunnitellut
+analogiset mittaukset [laskelma]: koneen öljynpaine ja jäähdytysneste (2), vaihteiston öljynpaine
+ja -lämpötila (2), merivesilinjan paine ja alipaine (2) sekä vaihteen kytkinpaineet eteen ja
+taakse (2), eli 8. Lisäksi termopari, 1-Wire-lämpötilat ja kierrossignaali.
+
+| Lisäkortin osa | Käyttö |
+|---|---|
+| 8 analogiatuloa (2 × ADS1115), kanavittain valittavissa 4–20 mA (150 Ω) tai jännite/vastus, suojaus | paineet ja lämpötilat |
+| MAX31855 (kalustetaan vain S1:een) | pakokaasun lämpötila |
+| 1-Wire-liitin | DS18B20: meriveden meno- ja paluulämpötila |
+| Suojattu pulssitulo | kierrokset (S1) |
+| 2–4 digitaalituloa | paine-erokytkin, vikasignaalit (S2) |
+| 24 V:n syöttö antureille omalla sulakkeella, ruuvi- tai pistoliittimet | 4–20 mA -silmukat |
+
+- **Vaihe 1:** koekytkentä valmiilla ADS1115- ja MAX31855-moduuleilla yhden tai kahden anturin
+  kanssa. **Vaihe 2:** piirilevy vasta, kun anturit on valittu ja mittaukset toimivat.
+- **Vikatilanne:** noden vika vie vain mittaukset. Koneen omat mittarit ja jäähdytysnesteen
+  hälytys pysyvät noden ulkopuolella ja itsenäisinä.
 
 #### ESP32-PDM-kortit (lähdöt ja paneelikytkimet)
 
@@ -799,6 +825,7 @@ käyttöönottoa.**
 - [ ] Liitetäänkö Cerbo N2K:hon (MK2:n portti 1) vai vain verkon kautta Signal K:hon.
 - [ ] Muunnin 24→12 V: malli, hinta ja erotus (ehdokkaat kohdassa 5.1).
 - [ ] Navigointitietokone (N-07): tietokone, näyttö ja paikka; liittyykö OpenCPN väylään suoraan vai vain Signal K:n kautta
+- [ ] **Omistajat:** tehdäänkö S1:lle ja S2:lle yhteinen lisäkortti SH-ESP32:n päälle (suositus 2026-12-26, kohta 3.11)
 - [ ] Nodejaon sijainnit (kohta 3.11): säiliöt, keittiö (kaasuhälytin), hytit, PVG 32 ja hydrauliikkasäiliö, pilssihälytin
 - [ ] Laitteiden mallit ja LEN-arvot: GNSS (valmis vai `node3`), AIS B, tuulianturi,
   peräsinkulma-anturi, polttoainemittarit.
